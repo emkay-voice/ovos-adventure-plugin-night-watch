@@ -1,0 +1,1147 @@
+{
+ "format": 1,
+ "id": "night-watch",
+ "start": "guardroom",
+ "win": "office",
+ "music": {
+  "style": "blues",
+  "tempo": 60,
+  "parts": [
+   "bass",
+   "piano",
+   "strings"
+  ],
+  "volume": 0.2
+ },
+ "win_music": {
+  "style": "pop",
+  "tempo": 120,
+  "volume": 0.35
+ },
+ "lives": 3,
+ "max_points": 70,
+ "voices": {
+  "radio": {
+   "picture": "radio_on",
+   "off": "radio_off",
+   "at": [
+    700,
+    14,
+    84
+   ],
+   "rooms": "*",
+   "chatter": [
+    "radio_1",
+    "radio_2",
+    "radio_3",
+    "radio_4",
+    "radio_5"
+   ],
+   "every": 5
+  }
+ },
+ "rooms": {
+  "guardroom": {
+   "exits": {
+    "entrance": {},
+    "canteen": {},
+    "cloakroom": {}
+   }
+  },
+  "canteen": {
+   "exits": {
+    "guardroom": {}
+   }
+  },
+  "cloakroom": {
+   "exits": {
+    "guardroom": {}
+   }
+  },
+  "giftshop": {
+   "exits": {
+    "entrance": {}
+   }
+  },
+  "office": {
+   "exits": {},
+   "win": true
+  },
+  "entrance": {
+   "exits": {
+    "guardroom": {},
+    "egypt": {
+     "locked": "trex_calm",
+     "locked_say": "trex_blocks"
+    },
+    "giftshop": {}
+   },
+   "music": {
+    "style": "swing",
+    "tempo": 96,
+    "volume": 0.2
+   }
+  },
+  "egypt": {
+   "exits": {
+    "entrance": {},
+    "vikinghall": {
+     "locked": "mummy_calm",
+     "locked_say": "mummy_blocks"
+    }
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 60,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   }
+  },
+  "vikinghall": {
+   "exits": {
+    "egypt": {},
+    "wax": {
+     "locked": "vikings_calm",
+     "locked_say": "vikings_blocks"
+    }
+   },
+   "music": {
+    "style": "swing",
+    "tempo": 96,
+    "volume": 0.2
+   }
+  },
+  "wax": {
+   "exits": {
+    "vikinghall": {},
+    "stoneage": {
+     "locked": "waxworks_calm",
+     "locked_say": "waxworks_blocks"
+    }
+   },
+   "music": {
+    "style": "swing",
+    "tempo": 96,
+    "volume": 0.2
+   }
+  },
+  "stoneage": {
+   "exits": {
+    "wax": {},
+    "knighthall": {
+     "locked": "caveman_calm",
+     "locked_say": "caveman_blocks"
+    }
+   },
+   "music": {
+    "style": "blues",
+    "tempo": 60,
+    "parts": [
+     "bass",
+     "piano",
+     "strings"
+    ],
+    "volume": 0.2
+   },
+   "dark": true,
+   "dark_say": "cave_dark"
+  },
+  "knighthall": {
+   "exits": {
+    "stoneage": {},
+    "napoleonhall": {
+     "locked": "knights_calm",
+     "locked_say": "knights_blocks"
+    }
+   },
+   "music": {
+    "style": "swing",
+    "tempo": 96,
+    "volume": 0.2
+   }
+  },
+  "napoleonhall": {
+   "exits": {
+    "knighthall": {},
+    "space": {
+     "locked": "napoleon_calm",
+     "locked_say": "napoleon_blocks"
+    }
+   },
+   "music": {
+    "style": "swing",
+    "tempo": 96,
+    "volume": 0.2
+   }
+  },
+  "space": {
+   "exits": {
+    "napoleonhall": {},
+    "tigerhall": {
+     "locked": "astronaut_calm",
+     "locked_say": "astronaut_blocks"
+    }
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "tigerhall": {
+   "exits": {
+    "space": {},
+    "insects": {
+     "locked": "tiger_calm",
+     "locked_say": "tiger_blocks"
+    }
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "insects": {
+   "exits": {
+    "tigerhall": {},
+    "aquarium": {
+     "locked": "bees_calm",
+     "locked_say": "bees_blocks"
+    }
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "aquarium": {
+   "exits": {
+    "insects": {},
+    "gallery": {
+     "locked": "octopus_calm",
+     "locked_say": "octopus_blocks"
+    }
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "gallery": {
+   "exits": {
+    "aquarium": {},
+    "machines": {
+     "locked": "painting_calm",
+     "locked_say": "painting_blocks"
+    }
+   },
+   "music": {
+    "style": "bossa",
+    "tempo": 66,
+    "parts": [
+     "bass",
+     "guitar",
+     "piano"
+    ],
+    "volume": 0.2
+   }
+  },
+  "machines": {
+   "exits": {
+    "gallery": {},
+    "polar": {
+     "locked": "engine_calm",
+     "locked_say": "engine_blocks"
+    }
+   },
+   "music": {
+    "style": "funk",
+    "tempo": 92,
+    "volume": 0.2
+   }
+  },
+  "polar": {
+   "exits": {
+    "machines": {},
+    "office": {
+     "locked": "polarbear_calm",
+     "locked_say": "polarbear_blocks"
+    }
+   },
+   "music": {
+    "style": "waltz",
+    "tempo": 84,
+    "volume": 0.2
+   }
+  }
+ },
+ "items": {
+  "flashlight": {
+   "in": "guardroom",
+   "take": true,
+   "light": true,
+   "at": [
+    80,
+    380,
+    90
+   ]
+  },
+  "whistle": {
+   "in": "guardroom",
+   "take": true,
+   "at": [
+    200,
+    400,
+    60
+   ]
+  },
+  "lostbox": {
+   "in": "guardroom",
+   "at": [
+    560,
+    330,
+    160
+   ]
+  },
+  "comic": {
+   "in": "guardroom",
+   "take": true,
+   "at": [
+    600,
+    280,
+    70
+   ]
+  },
+  "compass": {
+   "in": "guardroom",
+   "take": true,
+   "at": [
+    680,
+    290,
+    60
+   ]
+  },
+  "harmonica": {
+   "in": "guardroom",
+   "take": true,
+   "at": [
+    520,
+    290,
+    70
+   ]
+  },
+  "director_note": {
+   "in": "guardroom",
+   "at": [
+    330,
+    230,
+    80
+   ]
+  },
+  "sandwich": {
+   "in": "canteen",
+   "take": true,
+   "at": [
+    150,
+    330,
+    90
+   ]
+  },
+  "biscuit": {
+   "in": "canteen",
+   "take": true,
+   "at": [
+    280,
+    340,
+    60
+   ]
+  },
+  "ice": {
+   "in": "canteen",
+   "take": true,
+   "at": [
+    560,
+    300,
+    80
+   ]
+  },
+  "gum": {
+   "in": "canteen",
+   "take": true,
+   "at": [
+    380,
+    345,
+    50
+   ]
+  },
+  "bone": {
+   "in": "canteen",
+   "take": true,
+   "at": [
+    450,
+    330,
+    90
+   ]
+  },
+  "umbrella": {
+   "in": "cloakroom",
+   "take": true,
+   "at": [
+    130,
+    250,
+    110
+   ]
+  },
+  "scarf": {
+   "in": "cloakroom",
+   "take": true,
+   "at": [
+    300,
+    230,
+    90
+   ]
+  },
+  "yarn": {
+   "in": "cloakroom",
+   "take": true,
+   "at": [
+    470,
+    360,
+    70
+   ]
+  },
+  "rope": {
+   "in": "cloakroom",
+   "take": true,
+   "at": [
+    620,
+    300,
+    100
+   ]
+  },
+  "map": {
+   "in": "entrance",
+   "take": true,
+   "at": [
+    130,
+    360,
+    70
+   ]
+  },
+  "guidebook": {
+   "in": "entrance",
+   "take": true,
+   "at": [
+    220,
+    360,
+    70
+   ]
+  },
+  "ball": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    110,
+    370,
+    60
+   ]
+  },
+  "duck": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    210,
+    290,
+    60
+   ]
+  },
+  "snowglobe": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    320,
+    280,
+    70
+   ]
+  },
+  "trumpet": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    430,
+    290,
+    90
+   ]
+  },
+  "flag": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    540,
+    270,
+    80
+   ]
+  },
+  "glowstick": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    640,
+    290,
+    70
+   ]
+  },
+  "magnet": {
+   "in": "giftshop",
+   "take": true,
+   "at": [
+    700,
+    380,
+    60
+   ]
+  },
+  "trex": {
+   "in": "entrance",
+   "at": [
+    430,
+    120,
+    300
+   ]
+  },
+  "mummy": {
+   "in": "egypt",
+   "at": [
+    480,
+    170,
+    230
+   ]
+  },
+  "vikings": {
+   "in": "vikinghall",
+   "at": [
+    400,
+    200,
+    300
+   ]
+  },
+  "waxworks": {
+   "in": "wax",
+   "at": [
+    420,
+    160,
+    260
+   ]
+  },
+  "caveman": {
+   "in": "stoneage",
+   "at": [
+    470,
+    170,
+    230
+   ]
+  },
+  "knights": {
+   "in": "knighthall",
+   "at": [
+    400,
+    150,
+    300
+   ]
+  },
+  "napoleon": {
+   "in": "napoleonhall",
+   "at": [
+    480,
+    170,
+    220
+   ]
+  },
+  "astronaut": {
+   "in": "space",
+   "at": [
+    470,
+    90,
+    220
+   ]
+  },
+  "tiger": {
+   "in": "tigerhall",
+   "at": [
+    420,
+    230,
+    280
+   ]
+  },
+  "bees": {
+   "in": "insects",
+   "at": [
+    440,
+    120,
+    260
+   ]
+  },
+  "octopus": {
+   "in": "aquarium",
+   "at": [
+    430,
+    150,
+    280
+   ]
+  },
+  "painting": {
+   "in": "gallery",
+   "at": [
+    430,
+    80,
+    250
+   ]
+  },
+  "engine": {
+   "in": "machines",
+   "at": [
+    400,
+    160,
+    320
+   ]
+  },
+  "polarbear": {
+   "in": "polar",
+   "at": [
+    420,
+    170,
+    290
+   ]
+  }
+ },
+ "actions": [
+  {
+   "look": "lostbox",
+   "say": "lostbox_look"
+  },
+  {
+   "look": "director_note",
+   "say": "note_read"
+  },
+  {
+   "use": "flashlight",
+   "on": "*",
+   "say": "flashlight_no"
+  },
+  {
+   "use": "bone",
+   "on": "trex",
+   "unless": "trex_calm",
+   "remove": "bone",
+   "set": "trex_calm",
+   "say": "trex_bone",
+   "points": 5
+  },
+  {
+   "use": "ball",
+   "on": "trex",
+   "unless": "trex_calm",
+   "remove": "ball",
+   "set": "trex_calm",
+   "say": "trex_ball",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "trex",
+   "unless": "trex_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "trex_fail",
+   "move": "guardroom"
+  },
+  {
+   "use": "yarn",
+   "on": "mummy",
+   "unless": "mummy_calm",
+   "remove": "yarn",
+   "set": "mummy_calm",
+   "say": "mummy_yarn",
+   "points": 5
+  },
+  {
+   "use": "comic",
+   "on": "mummy",
+   "unless": "mummy_calm",
+   "remove": "comic",
+   "set": "mummy_calm",
+   "say": "mummy_comic",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "mummy",
+   "unless": "mummy_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "mummy_fail",
+   "move": "entrance"
+  },
+  {
+   "use": "compass",
+   "on": "vikings",
+   "unless": "vikings_calm",
+   "remove": "compass",
+   "set": "vikings_calm",
+   "say": "vikings_compass",
+   "points": 5
+  },
+  {
+   "use": "map",
+   "on": "vikings",
+   "unless": "vikings_calm",
+   "remove": "map",
+   "set": "vikings_calm",
+   "say": "vikings_map",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "vikings",
+   "unless": "vikings_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "vikings_fail",
+   "move": "egypt"
+  },
+  {
+   "use": "ice",
+   "on": "waxworks",
+   "unless": "waxworks_calm",
+   "remove": "ice",
+   "set": "waxworks_calm",
+   "say": "waxworks_ice",
+   "points": 5
+  },
+  {
+   "use": "umbrella",
+   "on": "waxworks",
+   "unless": "waxworks_calm",
+   "remove": "umbrella",
+   "set": "waxworks_calm",
+   "say": "waxworks_umbrella",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "waxworks",
+   "unless": "waxworks_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "waxworks_fail",
+   "move": "vikinghall"
+  },
+  {
+   "use": "glowstick",
+   "on": "caveman",
+   "unless": "caveman_calm",
+   "remove": "glowstick",
+   "set": "caveman_calm",
+   "say": "caveman_glowstick",
+   "points": 5
+  },
+  {
+   "use": "harmonica",
+   "on": "caveman",
+   "unless": "caveman_calm",
+   "remove": "harmonica",
+   "set": "caveman_calm",
+   "say": "caveman_harmonica",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "caveman",
+   "unless": "caveman_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "caveman_fail",
+   "move": "wax"
+  },
+  {
+   "use": "guidebook",
+   "on": "knights",
+   "unless": "knights_calm",
+   "remove": "guidebook",
+   "set": "knights_calm",
+   "say": "knights_guidebook",
+   "points": 5
+  },
+  {
+   "use": "trumpet",
+   "on": "knights",
+   "unless": "knights_calm",
+   "remove": "trumpet",
+   "set": "knights_calm",
+   "say": "knights_trumpet",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "knights",
+   "unless": "knights_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "knights_fail",
+   "move": "stoneage"
+  },
+  {
+   "use": "map",
+   "on": "napoleon",
+   "unless": "napoleon_calm",
+   "remove": "map",
+   "set": "napoleon_calm",
+   "say": "napoleon_map",
+   "points": 5
+  },
+  {
+   "use": "flag",
+   "on": "napoleon",
+   "unless": "napoleon_calm",
+   "remove": "flag",
+   "set": "napoleon_calm",
+   "say": "napoleon_flag",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "napoleon",
+   "unless": "napoleon_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "napoleon_fail",
+   "move": "knighthall"
+  },
+  {
+   "use": "rope",
+   "on": "astronaut",
+   "unless": "astronaut_calm",
+   "remove": "rope",
+   "set": "astronaut_calm",
+   "say": "astronaut_rope",
+   "points": 5
+  },
+  {
+   "use": "magnet",
+   "on": "astronaut",
+   "unless": "astronaut_calm",
+   "remove": "magnet",
+   "set": "astronaut_calm",
+   "say": "astronaut_magnet",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "astronaut",
+   "unless": "astronaut_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "astronaut_fail",
+   "move": "napoleonhall"
+  },
+  {
+   "use": "sandwich",
+   "on": "tiger",
+   "unless": "tiger_calm",
+   "remove": "sandwich",
+   "set": "tiger_calm",
+   "say": "tiger_sandwich",
+   "points": 5
+  },
+  {
+   "use": "biscuit",
+   "on": "tiger",
+   "unless": "tiger_calm",
+   "remove": "biscuit",
+   "set": "tiger_calm",
+   "say": "tiger_biscuit",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "tiger",
+   "unless": "tiger_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "tiger_fail",
+   "move": "space"
+  },
+  {
+   "use": "scarf",
+   "on": "bees",
+   "unless": "bees_calm",
+   "remove": "scarf",
+   "set": "bees_calm",
+   "say": "bees_scarf",
+   "points": 5
+  },
+  {
+   "use": "whistle",
+   "on": "bees",
+   "unless": "bees_calm",
+   "remove": "whistle",
+   "set": "bees_calm",
+   "say": "bees_whistle",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "bees",
+   "unless": "bees_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "bees_fail",
+   "move": "tigerhall"
+  },
+  {
+   "use": "duck",
+   "on": "octopus",
+   "unless": "octopus_calm",
+   "remove": "duck",
+   "set": "octopus_calm",
+   "say": "octopus_duck",
+   "points": 5
+  },
+  {
+   "use": "snowglobe",
+   "on": "octopus",
+   "unless": "octopus_calm",
+   "remove": "snowglobe",
+   "set": "octopus_calm",
+   "say": "octopus_snowglobe",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "octopus",
+   "unless": "octopus_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "octopus_fail",
+   "move": "insects"
+  },
+  {
+   "use": "comic",
+   "on": "painting",
+   "unless": "painting_calm",
+   "remove": "comic",
+   "set": "painting_calm",
+   "say": "painting_comic",
+   "points": 5
+  },
+  {
+   "use": "harmonica",
+   "on": "painting",
+   "unless": "painting_calm",
+   "remove": "harmonica",
+   "set": "painting_calm",
+   "say": "painting_harmonica",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "painting",
+   "unless": "painting_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "painting_fail",
+   "move": "aquarium"
+  },
+  {
+   "use": "gum",
+   "on": "engine",
+   "unless": "engine_calm",
+   "remove": "gum",
+   "set": "engine_calm",
+   "say": "engine_gum",
+   "points": 5
+  },
+  {
+   "use": "ice",
+   "on": "engine",
+   "unless": "engine_calm",
+   "remove": "ice",
+   "set": "engine_calm",
+   "say": "engine_ice",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "engine",
+   "unless": "engine_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "engine_fail",
+   "move": "gallery"
+  },
+  {
+   "use": "snowglobe",
+   "on": "polarbear",
+   "unless": "polarbear_calm",
+   "remove": "snowglobe",
+   "set": "polarbear_calm",
+   "say": "polarbear_snowglobe",
+   "points": 5
+  },
+  {
+   "use": "ice",
+   "on": "polarbear",
+   "unless": "polarbear_calm",
+   "remove": "ice",
+   "set": "polarbear_calm",
+   "say": "polarbear_ice",
+   "points": 5
+  },
+  {
+   "use": "*",
+   "on": "polarbear",
+   "unless": "polarbear_calm",
+   "remove": "*",
+   "fail": true,
+   "say": "polarbear_fail",
+   "move": "machines"
+  }
+ ],
+ "hints": [
+  {
+   "unless": "has:flashlight",
+   "say": [
+    "hint_start",
+    "hint_flashlight"
+   ]
+  },
+  {
+   "needs": "in:entrance",
+   "unless": "trex_calm",
+   "say": [
+    "hint_trex",
+    "hint_trex_2"
+   ]
+  },
+  {
+   "needs": "in:egypt",
+   "unless": "mummy_calm",
+   "say": [
+    "hint_mummy",
+    "hint_mummy_2"
+   ]
+  },
+  {
+   "needs": "in:vikinghall",
+   "unless": "vikings_calm",
+   "say": [
+    "hint_vikings",
+    "hint_vikings_2"
+   ]
+  },
+  {
+   "needs": "in:wax",
+   "unless": "waxworks_calm",
+   "say": [
+    "hint_waxworks",
+    "hint_waxworks_2"
+   ]
+  },
+  {
+   "needs": "in:stoneage",
+   "unless": "caveman_calm",
+   "say": [
+    "hint_caveman",
+    "hint_caveman_2"
+   ]
+  },
+  {
+   "needs": "in:knighthall",
+   "unless": "knights_calm",
+   "say": [
+    "hint_knights",
+    "hint_knights_2"
+   ]
+  },
+  {
+   "needs": "in:napoleonhall",
+   "unless": "napoleon_calm",
+   "say": [
+    "hint_napoleon",
+    "hint_napoleon_2"
+   ]
+  },
+  {
+   "needs": "in:space",
+   "unless": "astronaut_calm",
+   "say": [
+    "hint_astronaut",
+    "hint_astronaut_2"
+   ]
+  },
+  {
+   "needs": "in:tigerhall",
+   "unless": "tiger_calm",
+   "say": [
+    "hint_tiger",
+    "hint_tiger_2"
+   ]
+  },
+  {
+   "needs": "in:insects",
+   "unless": "bees_calm",
+   "say": [
+    "hint_bees",
+    "hint_bees_2"
+   ]
+  },
+  {
+   "needs": "in:aquarium",
+   "unless": "octopus_calm",
+   "say": [
+    "hint_octopus",
+    "hint_octopus_2"
+   ]
+  },
+  {
+   "needs": "in:gallery",
+   "unless": "painting_calm",
+   "say": [
+    "hint_painting",
+    "hint_painting_2"
+   ]
+  },
+  {
+   "needs": "in:machines",
+   "unless": "engine_calm",
+   "say": [
+    "hint_engine",
+    "hint_engine_2"
+   ]
+  },
+  {
+   "needs": "in:polar",
+   "unless": "polarbear_calm",
+   "say": [
+    "hint_polarbear",
+    "hint_polarbear_2"
+   ]
+  },
+  {
+   "say": [
+    "hint_onward"
+   ]
+  }
+ ]
+}

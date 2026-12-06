@@ -1,0 +1,812 @@
+{
+ "title": "Nattevagten",
+ "names": [
+  "nattevagten",
+  "nattevagt",
+  "en nat på museet",
+  "nat på museet",
+  "museet"
+ ],
+ "about": "Din første nat som nattevagt på museet – og ved midnat vågner udstillingerne. Kom gennem alle fjorten sale til direktørens kontor inden morgen, med den rigtige ting til hver af dem.",
+ "intro": [
+  "Det er din første nat som nattevagt på Det Store Museum. Direktøren er gået hjem, dørene er låst, og salene er mørke og stille.",
+  "Så slår uret tolv. Et sted rasler en knogle. Et sted begynder en tromme at slå. Museet vågner.",
+  "På skrivebordet i vagtstuen ligger en seddel fra direktøren, og radioen på væggen knitrer."
+ ],
+ "win": [
+  "Du skubber døren til direktørens kontor op, netop som solens første stråle falder ind gennem vinduet. Bag dig bliver fjorten sale stille: T. rex'en krøller sig sammen, mumien gaber, isbjørnen drømmer om is.",
+  "På skrivebordet ligger en nøgle i et bånd og et kort: \"Velkommen til nattevagten. Du har fået jobbet.\" Radioen knitrer en sidste gang: \"Godt gået, grønskolling. Samme tid i morgen?\""
+ ],
+ "lose": [
+  "Det var din sidste chance. Udstillingerne jager dig hele vejen ud af museet og låser døren bag dig. Ude på trappen står solen op. Måske en anden nat."
+ ],
+ "room.guardroom.name": "vagtstuen",
+ "room.guardroom.names": [
+  "vagtstuen",
+  "vagtstue",
+  "vagtrummet",
+  "vagternes kontor"
+ ],
+ "room.guardroom.description": "Vagtstuen: et lille rum med et skrivebord, en stol, en række skærme og en radio på væggen. I hjørnet står kassen med glemte sager.",
+ "room.canteen.name": "kantinen",
+ "room.canteen.names": [
+  "kantinen",
+  "kantine",
+  "køkkenet",
+  "caféen"
+ ],
+ "room.canteen.description": "Personalets kantine. Et køleskab brummer, en fryser rimer, og nogen har glemt deres madpakke på bordet.",
+ "room.cloakroom.name": "garderoben",
+ "room.cloakroom.names": [
+  "garderoben",
+  "garderobe",
+  "frakkerummet"
+ ],
+ "room.cloakroom.description": "Garderoben, fuld af ting folk har glemt: frakker, hatte, en paraply, et halvt halstørklæde.",
+ "room.giftshop.name": "butikken",
+ "room.giftshop.names": [
+  "butikken",
+  "butik",
+  "museumsbutikken",
+  "souvenirbutikken"
+ ],
+ "room.giftshop.description": "Museets butik. Hylder med legetøj, souvenirs og ting, ingen har brug for – i nat har du måske.",
+ "room.office.name": "direktørens kontor",
+ "room.office.names": [
+  "direktørens kontor",
+  "kontoret",
+  "direktørkontoret"
+ ],
+ "room.office.description": "Direktørens kontor.",
+ "room.entrance.name": "forhallen",
+ "room.entrance.names": [
+  "forhallen",
+  "forhal",
+  "indgangen",
+  "indgangshallen",
+  "dinosaursalen",
+  "den store hal"
+ ],
+ "room.entrance.description": "Den store forhal med marmorgulv og billetskranke. I midten, under kuplen, står skelettet af en Tyrannosaurus rex.",
+ "room.egypt.name": "Egyptensalen",
+ "room.egypt.names": [
+  "egyptensalen",
+  "egypten",
+  "den egyptiske sal",
+  "pyramidesalen"
+ ],
+ "room.egypt.description": "Den egyptiske sal, varm og sandet, med malede vægge og en stensarkofag med låget skubbet til side.",
+ "room.vikinghall.name": "vikingesalen",
+ "room.vikinghall.names": [
+  "vikingesalen",
+  "vikingsalen",
+  "vikingernes sal"
+ ],
+ "room.vikinghall.description": "Vikingesalen. Et langskib med et dragehoved fylder rummet, og runde skjolde hænger langs siden.",
+ "room.wax.name": "vokskabinettet",
+ "room.wax.names": [
+  "vokskabinettet",
+  "vokskabinet",
+  "voksmuseet",
+  "vokssalen"
+ ],
+ "room.wax.description": "Salen med voksfigurer: konger, sangere, videnskabsfolk og fodboldspillere, så livagtige at det er uhyggeligt. Store lamper lyser på dem.",
+ "room.stoneage.name": "stenalderhulen",
+ "room.stoneage.names": [
+  "stenalderhulen",
+  "hulen",
+  "stenaldersalen"
+ ],
+ "room.stoneage.description": "En hule bygget inde i museet, med malerier af bisoner og mammutter på klippevæggene og et ildsted uden ild.",
+ "room.knighthall.name": "riddersalen",
+ "room.knighthall.names": [
+  "riddersalen",
+  "ridderhallen",
+  "rustningssalen"
+ ],
+ "room.knighthall.description": "Riddersalen med bannere, sværd på væggene og rustninger i en lang række.",
+ "room.napoleonhall.name": "kejserens sal",
+ "room.napoleonhall.names": [
+  "kejserens sal",
+  "napoleons sal",
+  "historiesalen"
+ ],
+ "room.napoleonhall.description": "En sal med gamle kort, kanoner og uniformer. En lille mand med en stor hat står på en trækasse for enden.",
+ "room.space.name": "rumsalen",
+ "room.space.names": [
+  "rumsalen",
+  "rummet",
+  "rumfartssalen",
+  "raketsalen"
+ ],
+ "room.space.description": "Rumsalen: en raket, en månesten og en himmel fuld af malede stjerner. Her er helt stille – bortset fra astronauten.",
+ "room.tigerhall.name": "istidssalen",
+ "room.tigerhall.names": [
+  "istidssalen",
+  "tigersalen",
+  "sabeltigersalen"
+ ],
+ "room.tigerhall.description": "Istidssalen med en uldhåret mammut, et kæmpedovendyr – og en sabeltiger, der slikker sig om munden.",
+ "room.insects.name": "insektsalen",
+ "room.insects.names": [
+  "insektsalen",
+  "insekterne",
+  "biesalen"
+ ],
+ "room.insects.description": "Insektsalen: glasmontrer med biller og sommerfugle, og i midten en kæmpe model af en bikube. Den summer.",
+ "room.aquarium.name": "akvariet",
+ "room.aquarium.names": [
+  "akvariet",
+  "akvarium",
+  "havsalen",
+  "fiskesalen"
+ ],
+ "room.aquarium.description": "Akvariet, blåt og grønt og fuldt af bobler. I det største bassin bor en blæksprutte.",
+ "room.gallery.name": "kunstsalen",
+ "room.gallery.names": [
+  "kunstsalen",
+  "galleriet",
+  "malerisalen"
+ ],
+ "room.gallery.description": "Kunstsalen med malerier i forgyldte rammer. En dame på et maleri ved døren ser på dig med et gådefuldt smil.",
+ "room.machines.name": "maskinhallen",
+ "room.machines.names": [
+  "maskinhallen",
+  "maskinerne",
+  "dampsalen"
+ ],
+ "room.machines.description": "Den gamle maskinhal, fuld af hjul, stempler og rør. En kæmpe dampmaskine står i midten.",
+ "room.polar.name": "polarsalen",
+ "room.polar.names": [
+  "polarsalen",
+  "arktissalen",
+  "nordpolssalen",
+  "issalen"
+ ],
+ "room.polar.description": "Polarsalen, hvid og blå, med et isbjerg af gips og en isbjørn på toppen.",
+ "item.flashlight.name": "lommelygten",
+ "item.flashlight.names": [
+  "lommelygten",
+  "lommelygte",
+  "lygten",
+  "lygte"
+ ],
+ "item.flashlight.description": "Din vagt-lommelygte. Kraftig, og god til mørke steder.",
+ "item.flashlight.here": "En lommelygte ligger på skrivebordet.",
+ "item.whistle.name": "fløjten",
+ "item.whistle.names": [
+  "fløjten",
+  "fløjte",
+  "vagtfløjten"
+ ],
+ "item.whistle.description": "En blank vagtfløjte. Den er meget høj.",
+ "item.whistle.here": "En fløjte hænger på en krog.",
+ "item.lostbox.name": "kassen med glemte sager",
+ "item.lostbox.names": [
+  "kassen med glemte sager",
+  "glemte sager",
+  "kassen",
+  "kasse",
+  "glemmekassen"
+ ],
+ "item.lostbox.description": "En kasse med ting, gæsterne har glemt.",
+ "item.comic.name": "tegneserien",
+ "item.comic.names": [
+  "tegneserien",
+  "tegneserie",
+  "tegneseriebladet"
+ ],
+ "item.comic.description": "En tegneserie om en kat, der vil være pirat. Den er meget sjov.",
+ "item.comic.here": "En tegneserie ligger i kassen med glemte sager.",
+ "item.compass.name": "kompasset",
+ "item.compass.names": [
+  "kompasset",
+  "kompas"
+ ],
+ "item.compass.description": "Et gammelt messingkompas. Nålen peger altid mod nord.",
+ "item.compass.here": "Et kompas ligger i kassen med glemte sager.",
+ "item.harmonica.name": "mundharmonikaen",
+ "item.harmonica.names": [
+  "mundharmonikaen",
+  "mundharmonika"
+ ],
+ "item.harmonica.description": "En lille mundharmonika. Den spiller en sød, søvnig melodi.",
+ "item.harmonica.here": "En mundharmonika ligger i kassen med glemte sager.",
+ "item.director_note.name": "direktørens seddel",
+ "item.director_note.names": [
+  "direktørens seddel",
+  "sedlen",
+  "seddel",
+  "brevet"
+ ],
+ "item.director_note.description": "En seddel med pæn håndskrift.",
+ "item.director_note.here": "En seddel fra direktøren ligger på skrivebordet.",
+ "item.sandwich.name": "sandwichen",
+ "item.sandwich.names": [
+  "sandwichen",
+  "sandwich",
+  "madpakken",
+  "madpakke"
+ ],
+ "item.sandwich.description": "En stor sandwich med skinke. Nogens frokost.",
+ "item.sandwich.here": "Nogens glemte sandwich ligger på bordet.",
+ "item.biscuit.name": "hundekiksen",
+ "item.biscuit.names": [
+  "hundekiksen",
+  "hundekiks",
+  "kiksen",
+  "kiks"
+ ],
+ "item.biscuit.description": "En knogleformet hundekiks. Til museets vagthund, der gik på pension for mange år siden.",
+ "item.biscuit.here": "En pakke hundekiks ligger på hylden.",
+ "item.ice.name": "isterningerne",
+ "item.ice.names": [
+  "isterningerne",
+  "isterninger",
+  "isen",
+  "is",
+  "en pose is"
+ ],
+ "item.ice.description": "En pose isterninger. Kold, kold, kold.",
+ "item.ice.here": "En pose isterninger ligger i fryseren.",
+ "item.gum.name": "tyggegummiet",
+ "item.gum.names": [
+  "tyggegummiet",
+  "tyggegummi"
+ ],
+ "item.gum.description": "En pakke tyggegummi. Meget klistret, når det er tygget.",
+ "item.gum.here": "En pakke tyggegummi ligger ved kassen.",
+ "item.bone.name": "suppeknoglen",
+ "item.bone.names": [
+  "suppeknoglen",
+  "suppeknogle",
+  "knoglen",
+  "knogle",
+  "kødbenet"
+ ],
+ "item.bone.description": "En stor suppeknogle fra kokkens gryde.",
+ "item.bone.here": "En stor suppeknogle ligger ved komfuret.",
+ "item.umbrella.name": "paraplyen",
+ "item.umbrella.names": [
+  "paraplyen",
+  "paraply"
+ ],
+ "item.umbrella.description": "En stor sort paraply. Den åbner med et svup.",
+ "item.umbrella.here": "En paraply står i hjørnet.",
+ "item.scarf.name": "halstørklædet",
+ "item.scarf.names": [
+  "halstørklædet",
+  "halstørklæde",
+  "tørklædet"
+ ],
+ "item.scarf.description": "Et langt, blødt, stribet halstørklæde.",
+ "item.scarf.here": "Et langt halstørklæde hænger på en knage.",
+ "item.yarn.name": "garnnøglet",
+ "item.yarn.names": [
+  "garnnøglet",
+  "garnnøgle",
+  "garnet",
+  "garn",
+  "uldgarnet"
+ ],
+ "item.yarn.description": "Et stort nøgle hvidt garn. Nogen sad og strikkede.",
+ "item.yarn.here": "Et garnnøgle ligger på disken.",
+ "item.rope.name": "rebet",
+ "item.rope.names": [
+  "rebet",
+  "reb",
+  "det lange reb"
+ ],
+ "item.rope.description": "Et langt, stærkt reb.",
+ "item.rope.here": "Et bundt reb hænger på en krog.",
+ "item.map.name": "kortet",
+ "item.map.names": [
+  "kortet",
+  "kort",
+  "museumskortet",
+  "oversigtskortet"
+ ],
+ "item.map.description": "Et kort over hele museet med et lille kryds: \"Du er her.\"",
+ "item.map.here": "Et kort over museet ligger på billetskranken.",
+ "item.guidebook.name": "guidebogen",
+ "item.guidebook.names": [
+  "guidebogen",
+  "guidebog",
+  "bogen",
+  "museumsguiden"
+ ],
+ "item.guidebook.description": "Museets guidebog. På siden om ridderne har nogen understreget et ord: \"Excalibur\".",
+ "item.guidebook.here": "En guidebog ligger på billetskranken.",
+ "item.ball.name": "bolden",
+ "item.ball.names": [
+  "bolden",
+  "bold",
+  "gummibolden",
+  "hoppebolden"
+ ],
+ "item.ball.description": "En rød hoppebold.",
+ "item.ball.here": "En gummibold ligger i en kurv.",
+ "item.duck.name": "badeanden",
+ "item.duck.names": [
+  "badeanden",
+  "badeand",
+  "anden",
+  "gummianden"
+ ],
+ "item.duck.description": "En gul badeand. Den piber.",
+ "item.duck.here": "En badeand sidder på en hylde.",
+ "item.snowglobe.name": "snekuglen",
+ "item.snowglobe.names": [
+  "snekuglen",
+  "snekugle",
+  "kuglen"
+ ],
+ "item.snowglobe.description": "En snekugle med en lille isbjørn indeni. Ryst den, så sner det.",
+ "item.snowglobe.here": "En snekugle står på en hylde.",
+ "item.trumpet.name": "legetøjstrompeten",
+ "item.trumpet.names": [
+  "legetøjstrompeten",
+  "legetøjstrompet",
+  "trompeten",
+  "trompet"
+ ],
+ "item.trumpet.description": "En blank legetøjstrompet. Den spiller en fanfare: ta-ta-taaa!",
+ "item.trumpet.here": "En legetøjstrompet hænger på væggen.",
+ "item.flag.name": "det lille flag",
+ "item.flag.names": [
+  "det lille flag",
+  "flaget",
+  "flag",
+  "det hvide flag",
+  "hvidt flag"
+ ],
+ "item.flag.description": "Et lille hvidt flag på en pind, sådan et man vifter med, når man giver op.",
+ "item.flag.here": "Et lille hvidt flag står i en krukke.",
+ "item.glowstick.name": "lysstaven",
+ "item.glowstick.names": [
+  "lysstaven",
+  "lysstav",
+  "knæklyset",
+  "knæklys"
+ ],
+ "item.glowstick.description": "En grøn lysstav. Bøj den, så lyser den i timevis.",
+ "item.glowstick.here": "En lysstav ligger i en skål.",
+ "item.magnet.name": "magneten",
+ "item.magnet.names": [
+  "magneten",
+  "magnet",
+  "den store magnet"
+ ],
+ "item.magnet.description": "En stor hesteskomagnet. Den trækker i alt af jern.",
+ "item.magnet.here": "En stor magnet sidder på kassen.",
+ "item.trex.name": "T. rex'en",
+ "item.trex.names": [
+  "t rex",
+  "t rex'en",
+  "t rexen",
+  "tyrannosaurus",
+  "tyrannosaurussen",
+  "dinosauren",
+  "dinosaur",
+  "skelettet",
+  "rex"
+ ],
+ "item.trex.description": "T. rex'en er vågen! Den hopper fra fod til fod, logrer med sin knoglehale og snuser til dig. Den ligner en meget stor hundehvalp, der vil lege.",
+ "item.trex.here": "Skelettet af en T. rex tårner sig op i hallen.",
+ "item.mummy.name": "mumien",
+ "item.mummy.names": [
+  "mumien",
+  "mumie",
+  "faraoen",
+  "farao"
+ ],
+ "item.mummy.description": "Mumien er ved at vikle sig ud, bandage for bandage, og brokker sig. \"Tre tusind år i en kasse,\" klager den. \"Så kedeligt. Og nu går jeg op i limningen!\"",
+ "item.mummy.here": "En mumie står ved sarkofagen.",
+ "item.vikings.name": "vikingerne",
+ "item.vikings.names": [
+  "vikingerne",
+  "vikinger",
+  "vikingen",
+  "viking",
+  "besætningen"
+ ],
+ "item.vikings.description": "Vikingerne er vågne og leder efter noget at plyndre – dig. Men de ser lidt fortabte ud. \"Hvilken vej er hjem?\" mumler en. \"Jeg troede, det var den vej.\"",
+ "item.vikings.here": "Vikinger står på langskibet.",
+ "item.waxworks.name": "voksfigurerne",
+ "item.waxworks.names": [
+  "voksfigurerne",
+  "voksfigurer",
+  "voksfiguren",
+  "figurerne"
+ ],
+ "item.waxworks.description": "Voksfigurerne er vågne – og smelter under de varme lamper! En konges næse hænger. \"Hjælp!\" råber de. \"Få det til at stoppe!\"",
+ "item.waxworks.here": "Voksfigurerne står på deres række.",
+ "item.caveman.name": "hulemanden",
+ "item.caveman.names": [
+  "hulemanden",
+  "huleboeren",
+  "neandertaleren",
+  "neandertaler"
+ ],
+ "item.caveman.description": "En hulemand med en kølle, der ryster i hjørnet. Han er ikke vred – han er bange for mørket, og han svinger køllen efter alt, der bevæger sig.",
+ "item.caveman.here": "En hulemand sidder sammenkrøbet ved det kolde ildsted.",
+ "item.knights.name": "ridderne",
+ "item.knights.names": [
+  "ridderne",
+  "riddere",
+  "ridderen",
+  "rustningerne",
+  "rustningen"
+ ],
+ "item.knights.description": "Ridderne har krydset deres sværd foran døren. \"Holdt!\" siger den første. \"Ingen kommer forbi uden løsenet – eller kongens fanfare!\"",
+ "item.knights.here": "Ridderne står på række tværs over døråbningen.",
+ "item.napoleon.name": "kejseren",
+ "item.napoleon.names": [
+  "kejseren",
+  "kejser",
+  "napoleon",
+  "den lille mand",
+  "generalen"
+ ],
+ "item.napoleon.description": "Den lille kejser med den store hat planlægger at erobre museet. \"Først kantinen,\" siger han, \"så butikken. Så verden!\" Han lader dig ikke komme igennem sine linjer.",
+ "item.napoleon.here": "Den lille kejser står på sin kasse.",
+ "item.astronaut.name": "astronauten",
+ "item.astronaut.names": [
+  "astronauten",
+  "astronaut",
+  "rumfareren"
+ ],
+ "item.astronaut.description": "Astronauten er gået løs og svæver væk, mens hun langsomt drejer rundt. \"Houston, vi har et problem!\" Hendes jernstøvler er lige uden for rækkevidde – og det samme er kontakten til døren.",
+ "item.astronaut.here": "En astronaut svæver under loftet.",
+ "item.tiger.name": "sabeltigeren",
+ "item.tiger.names": [
+  "sabeltigeren",
+  "sabeltiger",
+  "tigeren",
+  "tiger"
+ ],
+ "item.tiger.description": "Sabeltigeren er sulten. Meget sulten. Den har været sulten i ti tusind år, og den ser på dig, som om du var et mellemmåltid.",
+ "item.tiger.here": "En sabeltiger lusker frem og tilbage foran døren.",
+ "item.bees.name": "bierne",
+ "item.bees.names": [
+  "bierne",
+  "bier",
+  "bien",
+  "bikuben",
+  "kuben",
+  "sværmen"
+ ],
+ "item.bees.description": "Bierne fra modelkuben er vågne og summer i en stor, vred sky foran døren. De vil vises vejen hjem.",
+ "item.bees.here": "En sværm bier summer omkring kuben.",
+ "item.octopus.name": "blæksprutten",
+ "item.octopus.names": [
+  "blæksprutten",
+  "blæksprutte"
+ ],
+ "item.octopus.description": "Blæksprutten har rakt ud af bassinet og viklet en arm om dørhåndtaget. Med de andre syv leger den – den keder sig, og den vil have noget at holde.",
+ "item.octopus.here": "Blæksprutten svæver i sit bassin.",
+ "item.painting.name": "damen på maleriet",
+ "item.painting.names": [
+  "damen på maleriet",
+  "maleriet",
+  "damen",
+  "mona"
+ ],
+ "item.painting.description": "Damen på maleriet har smilet det samme lille smil i fem hundrede år. \"Jeg åbner ikke døren,\" siger hun, \"medmindre du får mig til at grine. Eller synger noget for mig.\"",
+ "item.painting.here": "Damen på maleriet ser på dig.",
+ "item.engine.name": "dampmaskinen",
+ "item.engine.names": [
+  "dampmaskinen",
+  "dampmaskine",
+  "maskinen",
+  "maskine"
+ ],
+ "item.engine.description": "Dampmaskinen er startet helt af sig selv og bliver varmere og varmere. Damp hvæser ud af en revne i et rør, lige foran døren. Den kan springe!",
+ "item.engine.here": "Dampmaskinen puster og rasler.",
+ "item.polarbear.name": "isbjørnen",
+ "item.polarbear.names": [
+  "isbjørnen",
+  "isbjørn",
+  "bjørnen",
+  "bjørn"
+ ],
+ "item.polarbear.description": "Isbjørnen er vågen, alt for varm og meget gnaven. Den spærrer den sidste dør. \"Her er aldrig koldt på det her museum,\" brummer den. \"Jeg savner sneen.\"",
+ "item.polarbear.here": "Isbjørnen sidder på toppen af isbjerget.",
+ "exit.guardroom.entrance.names": [
+  "ud",
+  "døren",
+  "hallens dør"
+ ],
+ "exit.guardroom.entrance.here": "En dør fører ud til forhallen.",
+ "exit.guardroom.canteen.names": [
+  "kantinedøren"
+ ],
+ "exit.guardroom.canteen.here": "En dør fører til kantinen.",
+ "exit.guardroom.cloakroom.names": [
+  "garderobedøren"
+ ],
+ "exit.guardroom.cloakroom.here": "En dør fører til garderoben.",
+ "exit.canteen.guardroom.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.canteen.guardroom.here": "Døren fører tilbage til vagtstuen.",
+ "exit.cloakroom.guardroom.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.cloakroom.guardroom.here": "Døren fører tilbage til vagtstuen.",
+ "exit.giftshop.entrance.names": [
+  "tilbage",
+  "ud"
+ ],
+ "exit.giftshop.entrance.here": "Døren fører tilbage til forhallen.",
+ "exit.entrance.guardroom.names": [
+  "tilbage"
+ ],
+ "exit.entrance.guardroom.here": "En lille dør fører tilbage til vagtstuen.",
+ "exit.entrance.egypt.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.entrance.egypt.here": "En bue med en pyramide fører videre til Egyptensalen.",
+ "exit.entrance.giftshop.names": [
+  "butiksdøren"
+ ],
+ "exit.entrance.giftshop.here": "En glasdør fører til butikken.",
+ "exit.egypt.entrance.names": [
+  "tilbage"
+ ],
+ "exit.egypt.entrance.here": "Vejen tilbage fører til forhallen.",
+ "exit.egypt.vikinghall.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.egypt.vikinghall.here": "En dør med udskårne drager fører videre til vikingesalen.",
+ "exit.vikinghall.egypt.names": [
+  "tilbage"
+ ],
+ "exit.vikinghall.egypt.here": "Vejen tilbage fører til Egyptensalen.",
+ "exit.vikinghall.wax.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.vikinghall.wax.here": "Et rødt tæppe fører videre til vokskabinettet.",
+ "exit.wax.vikinghall.names": [
+  "tilbage"
+ ],
+ "exit.wax.vikinghall.here": "Vejen tilbage fører til vikingesalen.",
+ "exit.wax.stoneage.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.wax.stoneage.here": "En klippeåbning fører videre ind i en mørk hule.",
+ "exit.stoneage.wax.names": [
+  "tilbage"
+ ],
+ "exit.stoneage.wax.here": "Vejen tilbage fører til vokskabinettet.",
+ "exit.stoneage.knighthall.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.stoneage.knighthall.here": "En borgport fører videre til riddersalen.",
+ "exit.knighthall.stoneage.names": [
+  "tilbage"
+ ],
+ "exit.knighthall.stoneage.here": "Vejen tilbage fører til hulen.",
+ "exit.knighthall.napoleonhall.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.knighthall.napoleonhall.here": "En dør med gyldne ørne fører videre til kejserens sal.",
+ "exit.napoleonhall.knighthall.names": [
+  "tilbage"
+ ],
+ "exit.napoleonhall.knighthall.here": "Vejen tilbage fører til riddersalen.",
+ "exit.napoleonhall.space.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.napoleonhall.space.here": "En rund luge fører videre til rumsalen.",
+ "exit.space.napoleonhall.names": [
+  "tilbage"
+ ],
+ "exit.space.napoleonhall.here": "Vejen tilbage fører til kejserens sal.",
+ "exit.space.tigerhall.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.space.tigerhall.here": "En frostklædt dør fører videre til istidssalen.",
+ "exit.tigerhall.space.names": [
+  "tilbage"
+ ],
+ "exit.tigerhall.space.here": "Vejen tilbage fører til rumsalen.",
+ "exit.tigerhall.insects.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.tigerhall.insects.here": "En dør med en mariehøne fører videre til insektsalen.",
+ "exit.insects.tigerhall.names": [
+  "tilbage"
+ ],
+ "exit.insects.tigerhall.here": "Vejen tilbage fører til istidssalen.",
+ "exit.insects.aquarium.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.insects.aquarium.here": "En blå dør fører videre til akvariet.",
+ "exit.aquarium.insects.names": [
+  "tilbage"
+ ],
+ "exit.aquarium.insects.here": "Vejen tilbage fører til insektsalen.",
+ "exit.aquarium.gallery.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.aquarium.gallery.here": "En gylden dør fører videre til kunstsalen.",
+ "exit.gallery.aquarium.names": [
+  "tilbage"
+ ],
+ "exit.gallery.aquarium.here": "Vejen tilbage fører til akvariet.",
+ "exit.gallery.machines.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.gallery.machines.here": "En jerndør fører videre til maskinhallen.",
+ "exit.machines.gallery.names": [
+  "tilbage"
+ ],
+ "exit.machines.gallery.here": "Vejen tilbage fører til kunstsalen.",
+ "exit.machines.polar.names": [
+  "frem",
+  "videre",
+  "næste sal",
+  "den næste sal"
+ ],
+ "exit.machines.polar.here": "En hvid dør fører videre til polarsalen.",
+ "exit.polar.machines.names": [
+  "tilbage"
+ ],
+ "exit.polar.machines.here": "Vejen tilbage fører til maskinhallen.",
+ "exit.polar.office.names": [
+  "frem",
+  "videre",
+  "den sidste dør",
+  "direktørens dør"
+ ],
+ "exit.polar.office.here": "Den sidste dør med et messingskilt fører til direktørens kontor.",
+ "flag.entrance:trex_calm": "T. rex'en ligger krøllet sammen som en hund, glad og træt.",
+ "flag.egypt:mummy_calm": "Mumien hviler stille i sin sarkofag.",
+ "flag.vikinghall:vikings_calm": "Vikingerne har travlt og er glade på deres skib.",
+ "flag.wax:waxworks_calm": "Voksfigurerne står kølige og stille på deres række.",
+ "flag.stoneage:caveman_calm": "Hulemanden er rolig nu.",
+ "flag.knighthall:knights_calm": "Riddernes sværd er sænket.",
+ "flag.napoleonhall:napoleon_calm": "Kejseren har travlt med sine planer.",
+ "flag.space:astronaut_calm": "Astronauten står trygt på gulvet.",
+ "flag.tigerhall:tiger_calm": "Tigeren spinder på gulvet.",
+ "flag.insects:bees_calm": "Bierne summer stille i deres kube.",
+ "flag.aquarium:octopus_calm": "Blæksprutten leger glad i sit bassin.",
+ "flag.gallery:painting_calm": "Damen på maleriet smiler bredt.",
+ "flag.machines:engine_calm": "Dampmaskinen er stille og kølig.",
+ "flag.polar:polarbear_calm": "Isbjørnen sover på sit isbjerg.",
+ "say.astronaut_blocks": "Astronauten svæver lige over dørens kontakt. Du kan ikke nå den, og hun kan ikke komme ned.",
+ "say.astronaut_fail": "Den svæver væk, uden for rækkevidde – og det samme gør astronauten, der støder dig i hovedet på vejen. Svimmel vakler du tilbage.",
+ "say.astronaut_magnet": "Du holder den store magnet op. Klink! Astronautens jernstøvler bliver trukket ned, og hun lander på gulvet med et bump. \"Et lille skridt,\" siger hun og åbner døren for dig.",
+ "say.astronaut_rope": "Du kaster rebet op til astronauten. Hun griber det, og du trækker hende forsigtigt ned. \"Tak, jordkontrol!\" Hun klikker støvlerne fast i gulvet og åbner døren for dig.",
+ "say.bees_blocks": "De vrede bier summer i en tæt sky foran døren. Du kan ikke komme igennem.",
+ "say.bees_fail": "Det kan bierne slet ikke lide. Bzzzz! Hele skyen kommer efter dig, og du løber tilbage og vifter med armene.",
+ "say.bees_scarf": "Du vifter langsomt med det lange halstørklæde, frem og tilbage som et flag. Bierne følger det – hele vejen tilbage i kuben. Summ... summ... stille.",
+ "say.bees_whistle": "Du blæser i fløjten – én lang tone. Bierne står stille i luften, vender og flyver hjem i kuben på en pæn række, som en skoleklasse, når klokken ringer.",
+ "say.cave_dark": "Hulen er bælgmørk. Du går ikke derind uden lys.",
+ "say.caveman_blocks": "Hulemanden svinger køllen efter hver skygge. Du kan ikke komme forbi ham.",
+ "say.caveman_fail": "Hulemanden ved ikke, hvad det er – og det, han ikke kender, slår han på. Bonk! Du løber ud af hulen igen.",
+ "say.caveman_glowstick": "Du bøjer lysstaven, og den lyser grønt. Hulemandens øjne bliver store. \"Ooh!\" Han tager den, holder den tæt og smiler. Med sit eget lys er han ikke bange mere.",
+ "say.caveman_harmonica": "Du spiller en stille melodi på mundharmonikaen. Hulemanden holder op med at svinge køllen, lytter og sætter sig langsomt ned. Da melodien er slut, snorker han ved det kolde ildsted.",
+ "say.engine_blocks": "Varm damp hvæser ud af det revnede rør, lige tværs over døren. Du kan ikke komme forbi.",
+ "say.engine_fail": "Maskinen hvæser og rasler og blæser en sky af sod i ansigtet på dig. Hostende løber du tilbage.",
+ "say.engine_gum": "Du tygger tyggegummiet og klistrer det over revnen i røret. Hvæsen stopper. Maskinen puster, sagtner farten og standser med et glad suk.",
+ "say.engine_ice": "Du kaster isterningerne ind i maskinen. Hvæsss! En stor sky damp, og maskinen køler af, sagtner og standser.",
+ "say.flashlight_no": "Du lyser på den med lommelygten. Den blinker, men ellers sker der ikke noget. Behold hellere lommelygten – du får brug for den.",
+ "say.hint_astronaut": "Astronauten svæver væk. Få hende ned.",
+ "say.hint_astronaut_2": "Brug rebet eller magneten på astronauten.",
+ "say.hint_bees": "Bierne vil vises vejen hjem.",
+ "say.hint_bees_2": "Brug halstørklædet eller fløjten på bierne.",
+ "say.hint_caveman": "Hulemanden er bange for mørket – eller han skal falde til ro.",
+ "say.hint_caveman_2": "Brug lysstaven eller mundharmonikaen på hulemanden.",
+ "say.hint_engine": "Maskinen er for varm, og der siver damp ud af en revne.",
+ "say.hint_engine_2": "Brug tyggegummiet eller isterningerne på dampmaskinen.",
+ "say.hint_flashlight": "Tag lommelygten – og kig i kassen med glemte sager, i kantinen, i garderoben og i butikken. Du får brug for mange ting.",
+ "say.hint_knights": "Ridderne vil have et løsen – eller kongens fanfare.",
+ "say.hint_knights_2": "Brug guidebogen eller trompeten på ridderne.",
+ "say.hint_mummy": "Mumien keder sig, og den er ved at gå op.",
+ "say.hint_mummy_2": "Brug garnnøglet eller tegneserien på mumien.",
+ "say.hint_napoleon": "Kejseren vil planlægge sin erobring – eller vinde.",
+ "say.hint_napoleon_2": "Brug kortet eller det hvide flag på kejseren.",
+ "say.hint_octopus": "Blæksprutten keder sig og vil have noget at holde.",
+ "say.hint_octopus_2": "Brug badeanden eller snekuglen på blæksprutten.",
+ "say.hint_onward": "Gå frem til den næste sal.",
+ "say.hint_painting": "Damen på maleriet vil grine – eller høre en sang.",
+ "say.hint_painting_2": "Brug tegneserien eller mundharmonikaen på maleriet.",
+ "say.hint_polarbear": "Isbjørnen savner sneen.",
+ "say.hint_polarbear_2": "Brug snekuglen eller isterningerne på isbjørnen.",
+ "say.hint_start": "Læs direktørens seddel på skrivebordet.",
+ "say.hint_tiger": "Tigeren er sulten.",
+ "say.hint_tiger_2": "Brug sandwichen eller hundekiksen på tigeren.",
+ "say.hint_trex": "T. rex'en vil bare lege. Hvad kan en hundehvalp lide at jage?",
+ "say.hint_trex_2": "Brug knoglen eller bolden på T. rex'en.",
+ "say.hint_vikings": "Vikingerne er faret vild. De skal finde vej.",
+ "say.hint_vikings_2": "Brug kompasset eller kortet på vikingerne.",
+ "say.hint_waxworks": "Voksfigurerne smelter under de varme lamper.",
+ "say.hint_waxworks_2": "Brug isterningerne eller paraplyen på voksfigurerne.",
+ "say.knights_blocks": "\"Holdt!\" siger ridderne og krydser deres sværd. \"Ingen kommer forbi!\"",
+ "say.knights_fail": "\"Det er ikke løsenet!\" råber ridderne, og de kommer klirrende efter dig. Du løber tilbage, så hurtigt du kan.",
+ "say.knights_guidebook": "Du læser op fra guidebogen: \"Excalibur!\" Ridderne sænker straks sværdene. \"Passér, ven,\" siger den første, og de træder tilbage mod væggen.",
+ "say.knights_trumpet": "Du blæser i legetøjstrompeten: ta-ta-taaa! Ridderne står ret. \"Kongens fanfare!\" De marcherer af sted på en pæn række for at finde kongen.",
+ "say.lostbox_look": "I kassen med glemte sager: en tegneserie, et kompas og en mundharmonika. Tag hvad du vil – ingen er kommet tilbage efter dem.",
+ "say.mummy_blocks": "Mumien står i vejen, brokker sig og slæber bandager efter sig. Den lader dig ikke komme forbi.",
+ "say.mummy_comic": "Du giver mumien tegneserien. Den begynder at læse – og griner, et tørt, støvet grin. \"En kat, der vil være pirat!\" Den sætter sig i sin sarkofag og læser og glemmer alt om dig.",
+ "say.mummy_fail": "Mumien ser på den, snuser og smider den over skulderen. \"Kedeligt!\" Den kommer efter dig med armene strakt frem, og du løber tilbage, hvor du kom fra.",
+ "say.mummy_yarn": "Du giver mumien garnnøglet. \"Åh! Lige hvad jeg manglede!\" Den vikler sig ind igen, pænt og stramt, og lægger sig i sin sarkofag i tusind år mere.",
+ "say.napoleon_blocks": "\"Ingen kommer gennem mine linjer!\" siger den lille kejser. Hans tinsoldater spærrer døren.",
+ "say.napoleon_fail": "\"Et angreb!\" råber kejseren. \"Storm!\" Hans soldater jager dig tilbage, hvor du kom fra.",
+ "say.napoleon_flag": "Du vifter med det lille hvide flag. \"Du overgiver dig? Fremragende!\" Kejseren er så glad for sin sejr, at han vinker dig igennem som en æresgæst.",
+ "say.napoleon_map": "Du giver kejseren kortet. Hans øjne lyser op. \"Et kort over hele museet!\" Han sætter sig på sin kasse for at planlægge sit felttog – og han planlægger til den lyse morgen.",
+ "say.note_read": "\"Kære nye nattevagt. Tingene på det her museum bliver lidt... livlige om natten. Kom til mit kontor inden morgen, så er jobbet dit. Hver udstilling vil have noget – find det, der gør den rolig. Og husk: Det, du giver væk, får du ikke igen. Held og lykke! Direktøren.\"",
+ "say.octopus_blocks": "Blæksprutten holder fast i dørhåndtaget. Den vil ikke give slip.",
+ "say.octopus_duck": "Du giver blæksprutten badeanden. Den klemmer den – pip! – og klemmer igen, henrykt. Den slipper dørhåndtaget for at lege med sit nye legetøj.",
+ "say.octopus_fail": "Blæksprutten griber den, taber den og sprøjter blæk ud over dig. Splat! Blindet famler du dig tilbage.",
+ "say.octopus_snowglobe": "Du giver blæksprutten snekuglen. Den ryster den med tre arme og ser sneen falde, helt hypnotiseret. Den slipper dørhåndtaget uden at lægge mærke til det.",
+ "say.painting_blocks": "\"Ikke før du får mig til at grine,\" siger damen på maleriet. \"Eller synger.\" Døren forbliver lukket.",
+ "say.painting_comic": "Du holder tegneserien op, så damen kan læse. Side for side vokser hendes lille smil – til hun bryder ud i latter. \"En piratkat! Åh, fem hundrede år, og endelig en vittighed!\" Døren klikker op.",
+ "say.painting_fail": "Damen på maleriet holder op med at smile. \"Hvor kedeligt,\" siger hun, og alle malerierne i salen begynder at råbe ad dig. Du løber tilbage med hænderne for ørerne.",
+ "say.painting_harmonica": "Du spiller en melodi for damen på mundharmonikaen. Hun lukker øjnene og nynner med. \"Hvor dejligt. Ingen har sunget for mig i fem hundrede år.\" Døren klikker op.",
+ "say.polarbear_blocks": "Den gnavne isbjørn sidder foran den sidste dør. Den brummer, når du kommer tæt på.",
+ "say.polarbear_fail": "Isbjørnen brøler – det er slet ikke koldt! Den jager dig hele vejen tilbage.",
+ "say.polarbear_ice": "Du hælder isterningerne ud over isbjørnens hoved. \"Ahh! Koldt! Dejligt!\" Den ruller rundt på gipsisbjerget, glad endelig, og lader dig komme forbi.",
+ "say.polarbear_snowglobe": "Du giver isbjørnen snekuglen. Den ryster den og ser på den lille bjørn i sneen. \"Hjem,\" hvisker den, krammer kuglen og falder i søvn med et smil.",
+ "say.radio_1": "Radioen knitrer. \"Det er gamle Bertha, dagvagten. Hold lommelygten tæt, grønskolling.\"",
+ "say.radio_2": "\"Husk,\" knitrer radioen, \"hver udstilling vil have noget. Og der er aldrig nok til alle.\"",
+ "say.radio_3": "\"Pas på T. rex'en,\" siger radioen. \"Den er egentlig bare en stor hundehvalp.\"",
+ "say.radio_4": "\"Butikken har alt muligt brugbart skrammel,\" knitrer radioen. \"Sig ikke til direktøren, at jeg sagde det.\"",
+ "say.radio_5": "\"Hvis det går galt, så løb,\" siger radioen. \"Men du får kun tre chancer. Så smider de dig ud.\"",
+ "say.tiger_biscuit": "Du giver tigeren hundekiksen. Den knaser den, spinder og ruller om på ryggen. Hvem vidste, at sabeltigre kunne lide hundekiks?",
+ "say.tiger_blocks": "Sabeltigeren går frem og tilbage foran døren og slikker sig om munden. Det skal du hellere lade være med.",
+ "say.tiger_fail": "Tigeren snuser til den og knurrer – det er ikke mad! Den springer, og du løber tilbage hurtigere, end du nogensinde har løbet.",
+ "say.tiger_sandwich": "Du kaster sandwichen. Tigeren sluger den i én bid, slikker sine knurhår og lægger sig til at spinde som en meget stor kat.",
+ "say.trex_ball": "Du kaster bolden. Boing, boing! T. rex'en jager den rundt i hele hallen, fanger den og lægger sig, træt og glad, med bolden mellem tænderne. Vejen er fri.",
+ "say.trex_blocks": "T. rex'en hopper rundt foran buen og logrer med halen. Den lader dig ikke komme forbi – den vil lege først!",
+ "say.trex_bone": "Du kaster suppeknoglen. T. rex'en jager den tværs over hallen med et glad brøl, kommer tilbage med den – og lægger sig så som en hund og gnaver i den. Vejen er fri.",
+ "say.trex_fail": "T. rex'en snuser til den, snapper den – og vil have mere! Den jagter dig med et glad brøl, og du løber hele vejen tilbage.",
+ "say.vikings_blocks": "Vikingerne løfter deres skjolde og råber. Du kan ikke komme forbi langskibet.",
+ "say.vikings_compass": "Du giver vikingehøvdingen kompasset. Han stirrer på nålen. \"Nord! Hjem er mod nord!\" Vikingerne jubler, hopper i skibet og begynder at ro – på stedet, glade, resten af natten.",
+ "say.vikings_fail": "Vikingerne griber den. \"Bytte!\" råber de – og vil have mere. De jager dig tilbage med skjoldene bankende.",
+ "say.vikings_map": "Du viser vikingerne kortet. \"Se – havet er den vej,\" siger du og peger mod akvariet. Vikingerne jubler og sætter sig til at planlægge en lang rejse. De planlægger hele natten.",
+ "say.waxworks_blocks": "Voksfigurerne drypper ud over hele gulvet foran tæppet. Det er for glat til at komme forbi.",
+ "say.waxworks_fail": "Det hjælper ikke spor – og nu er de varme, klistrede voksfigurer sure på dig. De kommer dryppende efter dig, og du glider og skøjter hele vejen tilbage.",
+ "say.waxworks_ice": "Du deler isterningerne ud. Voksfigurerne holder dem mod ansigtet og sukker lettet. Næser bliver faste, hager holder op med at glide. De stiller sig tilbage på række, kølige og taknemmelige.",
+ "say.waxworks_umbrella": "Du slår paraplyen op mellem lamperne og voksfigurerne. I skyggen køler de straks af. \"Ah, det er bedre,\" siger kongen og retter på sin næse."
+}

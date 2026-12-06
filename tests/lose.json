@@ -1,0 +1,32 @@
+{
+ "da-DK": {
+  "tre forkerte": [
+   "tag lommelygten",
+   "tag tegneserien",
+   "tag kompasset",
+   "gå til forhallen",
+   "tag kortet",
+   "brug kortet på t rex'en",
+   "gå til forhallen",
+   "brug lommelygten på t rex'en",
+   "brug tegneserien på t rex'en",
+   "gå til forhallen",
+   "brug kompasset på t rex'en"
+  ]
+ },
+ "en-US": {
+  "three wrong": [
+   "take the flashlight",
+   "take the comic",
+   "take the compass",
+   "go to the entrance hall",
+   "take the map",
+   "use the map on the t rex",
+   "go to the entrance hall",
+   "use the flashlight on the t rex",
+   "use the comic on the t rex",
+   "go to the entrance hall",
+   "use the compass on the t rex"
+  ]
+ }
+}
