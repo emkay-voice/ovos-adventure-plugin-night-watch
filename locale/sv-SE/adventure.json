@@ -1,0 +1,816 @@
+{
+ "title": "Nattvakten",
+ "names": [
+  "nattvakten",
+  "nattvakt",
+  "en natt på museet",
+  "natt på museet",
+  "museet"
+ ],
+ "about": "Din första natt som nattvakt på museet – och vid midnatt vaknar utställningarna. Ta dig genom alla fjorton salar till direktörens kontor före morgonen, med rätt sak till var och en av dem.",
+ "intro": [
+  "Det är din första natt som nattvakt på Det stora museet. Direktören har gått hem, dörrarna är låsta och salarna är mörka och tysta.",
+  "Då slår klockan tolv. Någonstans skramlar ett ben. Någonstans börjar en trumma slå. Museet vaknar.",
+  "På skrivbordet i vaktrummet ligger en lapp från direktören, och radion på väggen sprakar."
+ ],
+ "win": [
+  "Du skjuter upp dörren till direktörens kontor precis när solens första stråle faller in genom fönstret. Bakom dig blir fjorton salar tysta: T. rexen kryper ihop, mumien gäspar, isbjörnen drömmer om is.",
+  "På skrivbordet ligger en nyckel i ett band och ett kort: \"Välkommen till nattvakten. Du har fått jobbet.\" Radion sprakar en sista gång: \"Bra jobbat, gröngöling. Samma tid i morgon?\""
+ ],
+ "lose": [
+  "Det var din sista chans. Utställningarna jagar dig hela vägen ut ur museet och låser dörren bakom dig. Ute på trappan går solen upp. Kanske en annan natt."
+ ],
+ "room.guardroom.name": "vaktrummet",
+ "room.guardroom.names": [
+  "vaktrummet",
+  "vaktrum",
+  "vakternas kontor"
+ ],
+ "room.guardroom.description": "Vaktrummet: ett litet rum med ett skrivbord, en stol, en rad skärmar och en radio på väggen. I hörnet står lådan med borttappade saker.",
+ "room.canteen.name": "personalmatsalen",
+ "room.canteen.names": [
+  "personalmatsalen",
+  "matsalen",
+  "kantinen",
+  "köket",
+  "kaféet"
+ ],
+ "room.canteen.description": "Personalens matsal. Ett kylskåp brummar, en frys rimfrostar, och någon har glömt sin matlåda på bordet.",
+ "room.cloakroom.name": "garderoben",
+ "room.cloakroom.names": [
+  "garderoben",
+  "garderob",
+  "kapprummet"
+ ],
+ "room.cloakroom.description": "Garderoben, full av saker folk har glömt: rockar, hattar, ett paraply, en halv halsduk.",
+ "room.giftshop.name": "butiken",
+ "room.giftshop.names": [
+  "butiken",
+  "butik",
+  "museibutiken",
+  "souvenirbutiken"
+ ],
+ "room.giftshop.description": "Museets butik. Hyllor med leksaker, souvenirer och saker ingen behöver – i natt gör du kanske det.",
+ "room.office.name": "direktörens kontor",
+ "room.office.names": [
+  "direktörens kontor",
+  "kontoret",
+  "direktörskontoret"
+ ],
+ "room.office.description": "Direktörens kontor.",
+ "room.entrance.name": "entréhallen",
+ "room.entrance.names": [
+  "entréhallen",
+  "entrehallen",
+  "entrén",
+  "ingången",
+  "dinosauriesalen",
+  "den stora hallen"
+ ],
+ "room.entrance.description": "Den stora entréhallen med marmorgolv och biljettdisk. I mitten, under kupolen, står skelettet av en Tyrannosaurus rex.",
+ "room.egypt.name": "Egyptensalen",
+ "room.egypt.names": [
+  "egyptensalen",
+  "egypten",
+  "den egyptiska salen",
+  "pyramidsalen"
+ ],
+ "room.egypt.description": "Den egyptiska salen, varm och sandig, med målade väggar och en stensarkofag med locket skjutet åt sidan.",
+ "room.vikinghall.name": "vikingasalen",
+ "room.vikinghall.names": [
+  "vikingasalen",
+  "vikingsalen",
+  "vikingarnas sal"
+ ],
+ "room.vikinghall.description": "Vikingasalen. Ett långskepp med ett drakhuvud fyller rummet, och runda sköldar hänger längs sidan.",
+ "room.wax.name": "vaxkabinettet",
+ "room.wax.names": [
+  "vaxkabinettet",
+  "vaxkabinett",
+  "vaxmuseet",
+  "vaxsalen"
+ ],
+ "room.wax.description": "Salen med vaxfigurer: kungar, sångare, forskare och fotbollsspelare, så verklighetstrogna att det är läskigt. Stora lampor lyser på dem.",
+ "room.stoneage.name": "stenåldersgrottan",
+ "room.stoneage.names": [
+  "stenåldersgrottan",
+  "grottan",
+  "stenålderssalen"
+ ],
+ "room.stoneage.description": "En grotta byggd inne i museet, med målningar av bisonoxar och mammutar på bergväggarna och en eldstad utan eld.",
+ "room.knighthall.name": "riddarsalen",
+ "room.knighthall.names": [
+  "riddarsalen",
+  "riddarhallen",
+  "rustningssalen"
+ ],
+ "room.knighthall.description": "Riddarsalen med fanor, svärd på väggarna och rustningar på en lång rad.",
+ "room.napoleonhall.name": "kejsarens sal",
+ "room.napoleonhall.names": [
+  "kejsarens sal",
+  "napoleons sal",
+  "historiesalen"
+ ],
+ "room.napoleonhall.description": "En sal med gamla kartor, kanoner och uniformer. En liten man med en stor hatt står på en trälåda längst in.",
+ "room.space.name": "rymdsalen",
+ "room.space.names": [
+  "rymdsalen",
+  "rymden",
+  "raketsalen"
+ ],
+ "room.space.description": "Rymdsalen: en raket, en månsten och en himmel full av målade stjärnor. Här är alldeles tyst – utom astronauten.",
+ "room.tigerhall.name": "istidssalen",
+ "room.tigerhall.names": [
+  "istidssalen",
+  "tigersalen",
+  "sabeltandssalen"
+ ],
+ "room.tigerhall.description": "Istidssalen med en ullhårig mammut, ett jättesengångare – och en sabeltandad tiger som slickar sig om munnen.",
+ "room.insects.name": "insektssalen",
+ "room.insects.names": [
+  "insektssalen",
+  "insekterna",
+  "bisalen"
+ ],
+ "room.insects.description": "Insektssalen: glasmontrar med skalbaggar och fjärilar, och i mitten en jättemodell av en bikupa. Den surrar.",
+ "room.aquarium.name": "akvariet",
+ "room.aquarium.names": [
+  "akvariet",
+  "akvarium",
+  "havssalen",
+  "fisksalen"
+ ],
+ "room.aquarium.description": "Akvariet, blått och grönt och fullt av bubblor. I den största bassängen bor en bläckfisk.",
+ "room.gallery.name": "konstsalen",
+ "room.gallery.names": [
+  "konstsalen",
+  "galleriet",
+  "målningssalen"
+ ],
+ "room.gallery.description": "Konstsalen med tavlor i förgyllda ramar. En dam på en tavla vid dörren ser på dig med ett gåtfullt leende.",
+ "room.machines.name": "maskinhallen",
+ "room.machines.names": [
+  "maskinhallen",
+  "maskinerna",
+  "ångsalen"
+ ],
+ "room.machines.description": "Den gamla maskinhallen, full av hjul, kolvar och rör. En jättelik ångmaskin står i mitten.",
+ "room.polar.name": "polarsalen",
+ "room.polar.names": [
+  "polarsalen",
+  "arktissalen",
+  "nordpolssalen",
+  "issalen"
+ ],
+ "room.polar.description": "Polarsalen, vit och blå, med ett isberg av gips och en isbjörn på toppen.",
+ "item.flashlight.name": "ficklampan",
+ "item.flashlight.names": [
+  "ficklampan",
+  "ficklampa",
+  "lampan",
+  "lampa"
+ ],
+ "item.flashlight.description": "Din vaktficklampa. Kraftig, och bra på mörka ställen.",
+ "item.flashlight.here": "En ficklampa ligger på skrivbordet.",
+ "item.whistle.name": "visselpipan",
+ "item.whistle.names": [
+  "visselpipan",
+  "visselpipa",
+  "pipan",
+  "vaktpipan"
+ ],
+ "item.whistle.description": "En blank vaktvisselpipa. Den är väldigt hög.",
+ "item.whistle.here": "En visselpipa hänger på en krok.",
+ "item.lostbox.name": "lådan med borttappade saker",
+ "item.lostbox.names": [
+  "lådan med borttappade saker",
+  "borttappade saker",
+  "hittegods",
+  "lådan",
+  "låda"
+ ],
+ "item.lostbox.description": "En låda med saker som besökare har glömt.",
+ "item.comic.name": "serietidningen",
+ "item.comic.names": [
+  "serietidningen",
+  "serietidning",
+  "serien"
+ ],
+ "item.comic.description": "En serietidning om en katt som vill bli pirat. Den är väldigt rolig.",
+ "item.comic.here": "En serietidning ligger i lådan med borttappade saker.",
+ "item.compass.name": "kompassen",
+ "item.compass.names": [
+  "kompassen",
+  "kompass"
+ ],
+ "item.compass.description": "En gammal mässingskompass. Nålen pekar alltid mot norr.",
+ "item.compass.here": "En kompass ligger i lådan med borttappade saker.",
+ "item.harmonica.name": "munspelet",
+ "item.harmonica.names": [
+  "munspelet",
+  "munspel"
+ ],
+ "item.harmonica.description": "Ett litet munspel. Det spelar en söt, sömnig melodi.",
+ "item.harmonica.here": "Ett munspel ligger i lådan med borttappade saker.",
+ "item.director_note.name": "direktörens lapp",
+ "item.director_note.names": [
+  "direktörens lapp",
+  "lappen",
+  "lapp",
+  "brevet"
+ ],
+ "item.director_note.description": "En lapp med prydlig handstil.",
+ "item.director_note.here": "En lapp från direktören ligger på skrivbordet.",
+ "item.sandwich.name": "smörgåsen",
+ "item.sandwich.names": [
+  "smörgåsen",
+  "smörgås",
+  "mackan",
+  "macka",
+  "matlådan"
+ ],
+ "item.sandwich.description": "En stor smörgås med skinka. Någons lunch.",
+ "item.sandwich.here": "Någons glömda smörgås ligger på bordet.",
+ "item.biscuit.name": "hundkexet",
+ "item.biscuit.names": [
+  "hundkexet",
+  "hundkex",
+  "kexet",
+  "kex"
+ ],
+ "item.biscuit.description": "Ett benformat hundkex. Till museets vakthund, som gick i pension för många år sedan.",
+ "item.biscuit.here": "Ett paket hundkex ligger på hyllan.",
+ "item.ice.name": "isbitarna",
+ "item.ice.names": [
+  "isbitarna",
+  "isbitar",
+  "isen",
+  "is",
+  "en påse is"
+ ],
+ "item.ice.description": "En påse isbitar. Kallt, kallt, kallt.",
+ "item.ice.here": "En påse isbitar ligger i frysen.",
+ "item.gum.name": "tuggummit",
+ "item.gum.names": [
+  "tuggummit",
+  "tuggummi"
+ ],
+ "item.gum.description": "Ett paket tuggummi. Väldigt kladdigt när det är tuggat.",
+ "item.gum.here": "Ett paket tuggummi ligger vid kassan.",
+ "item.bone.name": "soppbenet",
+ "item.bone.names": [
+  "soppbenet",
+  "soppben",
+  "benet",
+  "ben",
+  "köttbenet"
+ ],
+ "item.bone.description": "Ett stort soppben från kockens gryta.",
+ "item.bone.here": "Ett stort soppben ligger vid spisen.",
+ "item.umbrella.name": "paraplyet",
+ "item.umbrella.names": [
+  "paraplyet",
+  "paraply"
+ ],
+ "item.umbrella.description": "Ett stort svart paraply. Det öppnas med ett svisch.",
+ "item.umbrella.here": "Ett paraply står i hörnet.",
+ "item.scarf.name": "halsduken",
+ "item.scarf.names": [
+  "halsduken",
+  "halsduk",
+  "sjalen"
+ ],
+ "item.scarf.description": "En lång, mjuk, randig halsduk.",
+ "item.scarf.here": "En lång halsduk hänger på en krok.",
+ "item.yarn.name": "garnnystanet",
+ "item.yarn.names": [
+  "garnnystanet",
+  "garnnystan",
+  "nystanet",
+  "garnet",
+  "garn",
+  "ullgarnet"
+ ],
+ "item.yarn.description": "Ett stort nystan vitt garn. Någon satt och stickade.",
+ "item.yarn.here": "Ett garnnystan ligger på disken.",
+ "item.rope.name": "repet",
+ "item.rope.names": [
+  "repet",
+  "rep",
+  "det långa repet"
+ ],
+ "item.rope.description": "Ett långt, starkt rep.",
+ "item.rope.here": "En rulle rep hänger på en krok.",
+ "item.map.name": "kartan",
+ "item.map.names": [
+  "kartan",
+  "karta",
+  "museikartan",
+  "översiktskartan"
+ ],
+ "item.map.description": "En karta över hela museet med ett litet kryss: \"Du är här.\"",
+ "item.map.here": "En karta över museet ligger på biljettdisken.",
+ "item.guidebook.name": "guideboken",
+ "item.guidebook.names": [
+  "guideboken",
+  "guidebok",
+  "boken",
+  "museiguiden"
+ ],
+ "item.guidebook.description": "Museets guidebok. På sidan om riddarna har någon strukit under ett ord: \"Excalibur\".",
+ "item.guidebook.here": "En guidebok ligger på biljettdisken.",
+ "item.ball.name": "bollen",
+ "item.ball.names": [
+  "bollen",
+  "boll",
+  "gummibollen",
+  "studsbollen"
+ ],
+ "item.ball.description": "En röd studsboll.",
+ "item.ball.here": "En gummiboll ligger i en korg.",
+ "item.duck.name": "badankan",
+ "item.duck.names": [
+  "badankan",
+  "badanka",
+  "ankan",
+  "gummiankan"
+ ],
+ "item.duck.description": "En gul badanka. Den piper.",
+ "item.duck.here": "En badanka sitter på en hylla.",
+ "item.snowglobe.name": "snöglobet",
+ "item.snowglobe.names": [
+  "snöglobet",
+  "snöglob",
+  "snökulan",
+  "snökula",
+  "globen"
+ ],
+ "item.snowglobe.description": "En snöglob med en liten isbjörn inuti. Skaka den, så snöar det.",
+ "item.snowglobe.here": "En snöglob står på en hylla.",
+ "item.trumpet.name": "leksakstrumpeten",
+ "item.trumpet.names": [
+  "leksakstrumpeten",
+  "leksakstrumpet",
+  "trumpeten",
+  "trumpet"
+ ],
+ "item.trumpet.description": "En blank leksakstrumpet. Den spelar en fanfar: ta-ta-taaa!",
+ "item.trumpet.here": "En leksakstrumpet hänger på väggen.",
+ "item.flag.name": "den lilla flaggan",
+ "item.flag.names": [
+  "den lilla flaggan",
+  "flaggan",
+  "flagga",
+  "den vita flaggan",
+  "vit flagga"
+ ],
+ "item.flag.description": "En liten vit flagga på en pinne, sådan man viftar med när man ger upp.",
+ "item.flag.here": "En liten vit flagga står i en burk.",
+ "item.glowstick.name": "lysstaven",
+ "item.glowstick.names": [
+  "lysstaven",
+  "lysstav",
+  "knicklyset",
+  "knicklys"
+ ],
+ "item.glowstick.description": "En grön lysstav. Böj den, så lyser den i timmar.",
+ "item.glowstick.here": "En lysstav ligger i en skål.",
+ "item.magnet.name": "magneten",
+ "item.magnet.names": [
+  "magneten",
+  "magnet",
+  "den stora magneten"
+ ],
+ "item.magnet.description": "En stor hästskomagnet. Den drar i allt av järn.",
+ "item.magnet.here": "En stor magnet sitter på kassan.",
+ "item.trex.name": "T. rexen",
+ "item.trex.names": [
+  "t rex",
+  "t rexen",
+  "tyrannosaurus",
+  "tyrannosaurien",
+  "dinosaurien",
+  "dinosaurie",
+  "skelettet",
+  "rex"
+ ],
+ "item.trex.description": "T. rexen är vaken! Den hoppar från fot till fot, viftar med sin benstjärt och nosar på dig. Den ser ut som en väldigt stor valp som vill leka.",
+ "item.trex.here": "Skelettet av en T. rex tornar upp sig i hallen.",
+ "item.mummy.name": "mumien",
+ "item.mummy.names": [
+  "mumien",
+  "mumie",
+  "faraon",
+  "farao"
+ ],
+ "item.mummy.description": "Mumien håller på att linda av sig, bandage för bandage, och muttrar. \"Tre tusen år i en låda,\" klagar den. \"Så tråkigt. Och nu går jag upp i sömmarna!\"",
+ "item.mummy.here": "En mumie står vid sarkofagen.",
+ "item.vikings.name": "vikingarna",
+ "item.vikings.names": [
+  "vikingarna",
+  "vikingar",
+  "vikingen",
+  "viking",
+  "besättningen"
+ ],
+ "item.vikings.description": "Vikingarna är vakna och letar efter något att plundra – dig. Men de ser lite vilsna ut. \"Vilket håll är hem?\" muttrar en. \"Jag trodde det var åt det hållet.\"",
+ "item.vikings.here": "Vikingar står på långskeppet.",
+ "item.waxworks.name": "vaxfigurerna",
+ "item.waxworks.names": [
+  "vaxfigurerna",
+  "vaxfigurer",
+  "vaxfiguren",
+  "figurerna"
+ ],
+ "item.waxworks.description": "Vaxfigurerna är vakna – och smälter under de varma lamporna! En kungs näsa hänger. \"Hjälp!\" ropar de. \"Få det att sluta!\"",
+ "item.waxworks.here": "Vaxfigurerna står på sin rad.",
+ "item.caveman.name": "grottmannen",
+ "item.caveman.names": [
+  "grottmannen",
+  "grottman",
+  "neandertalaren",
+  "neandertalare"
+ ],
+ "item.caveman.description": "En grottman med en klubba, darrande i hörnet. Han är inte arg – han är rädd för mörkret, och han svingar klubban mot allt som rör sig.",
+ "item.caveman.here": "En grottman sitter hopkrupen vid den kalla eldstaden.",
+ "item.knights.name": "riddarna",
+ "item.knights.names": [
+  "riddarna",
+  "riddare",
+  "riddaren",
+  "rustningarna",
+  "rustningen"
+ ],
+ "item.knights.description": "Riddarna har korsat sina svärd framför dörren. \"Halt!\" säger den första. \"Ingen kommer förbi utan lösenordet – eller kungens fanfar!\"",
+ "item.knights.here": "Riddarna står på rad tvärs över dörröppningen.",
+ "item.napoleon.name": "kejsaren",
+ "item.napoleon.names": [
+  "kejsaren",
+  "kejsare",
+  "napoleon",
+  "den lille mannen",
+  "generalen"
+ ],
+ "item.napoleon.description": "Den lille kejsaren med den stora hatten planerar att erövra museet. \"Först matsalen,\" säger han, \"sedan butiken. Sedan världen!\" Han släpper inte igenom dig genom sina linjer.",
+ "item.napoleon.here": "Den lille kejsaren står på sin låda.",
+ "item.astronaut.name": "astronauten",
+ "item.astronaut.names": [
+  "astronauten",
+  "astronaut",
+  "rymdfararen"
+ ],
+ "item.astronaut.description": "Astronauten har lossnat och svävar iväg medan hon sakta snurrar runt. \"Houston, vi har ett problem!\" Hennes järnstövlar är precis utom räckhåll – och det är strömbrytaren till dörren också.",
+ "item.astronaut.here": "En astronaut svävar under taket.",
+ "item.tiger.name": "sabeltandstigern",
+ "item.tiger.names": [
+  "sabeltandstigern",
+  "sabeltandstiger",
+  "tigern",
+  "tiger"
+ ],
+ "item.tiger.description": "Sabeltandstigern är hungrig. Väldigt hungrig. Den har varit hungrig i tiotusen år, och den ser på dig som om du vore ett mellanmål.",
+ "item.tiger.here": "En sabeltandad tiger smyger fram och tillbaka framför dörren.",
+ "item.bees.name": "bina",
+ "item.bees.names": [
+  "bina",
+  "bin",
+  "biet",
+  "bikupan",
+  "kupan",
+  "svärmen"
+ ],
+ "item.bees.description": "Bina från modellkupan är vakna och surrar i ett stort, argt moln framför dörren. De vill bli visade vägen hem.",
+ "item.bees.here": "En svärm bin surrar runt kupan.",
+ "item.octopus.name": "bläckfisken",
+ "item.octopus.names": [
+  "bläckfisken",
+  "bläckfisk"
+ ],
+ "item.octopus.description": "Bläckfisken har sträckt sig ur bassängen och lindat en arm runt dörrhandtaget. Med de sju andra leker den – den har tråkigt och vill ha något att hålla i.",
+ "item.octopus.here": "Bläckfisken svävar i sin bassäng.",
+ "item.painting.name": "damen på tavlan",
+ "item.painting.names": [
+  "damen på tavlan",
+  "tavlan",
+  "målningen",
+  "damen",
+  "mona"
+ ],
+ "item.painting.description": "Damen på tavlan har log samma lilla leende i femhundra år. \"Jag öppnar inte dörren,\" säger hon, \"om du inte får mig att skratta. Eller sjunger något för mig.\"",
+ "item.painting.here": "Damen på tavlan ser på dig.",
+ "item.engine.name": "ångmaskinen",
+ "item.engine.names": [
+  "ångmaskinen",
+  "ångmaskin",
+  "maskinen",
+  "maskin"
+ ],
+ "item.engine.description": "Ångmaskinen har startat helt av sig själv och blir varmare och varmare. Ånga väser ut ur en spricka i ett rör, rakt framför dörren. Den kan sprängas!",
+ "item.engine.here": "Ångmaskinen puffar och skramlar.",
+ "item.polarbear.name": "isbjörnen",
+ "item.polarbear.names": [
+  "isbjörnen",
+  "isbjörn",
+  "björnen",
+  "björn"
+ ],
+ "item.polarbear.description": "Isbjörnen är vaken, alldeles för varm och väldigt grinig. Den spärrar den sista dörren. \"Det är aldrig kallt på det här museet,\" morrar den. \"Jag saknar snön.\"",
+ "item.polarbear.here": "Isbjörnen sitter på toppen av isberget.",
+ "exit.guardroom.entrance.names": [
+  "ut",
+  "dörren",
+  "hallens dörr"
+ ],
+ "exit.guardroom.entrance.here": "En dörr leder ut till entréhallen.",
+ "exit.guardroom.canteen.names": [
+  "matsalsdörren"
+ ],
+ "exit.guardroom.canteen.here": "En dörr leder till personalmatsalen.",
+ "exit.guardroom.cloakroom.names": [
+  "garderobsdörren"
+ ],
+ "exit.guardroom.cloakroom.here": "En dörr leder till garderoben.",
+ "exit.canteen.guardroom.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.canteen.guardroom.here": "Dörren leder tillbaka till vaktrummet.",
+ "exit.cloakroom.guardroom.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.cloakroom.guardroom.here": "Dörren leder tillbaka till vaktrummet.",
+ "exit.giftshop.entrance.names": [
+  "tillbaka",
+  "ut"
+ ],
+ "exit.giftshop.entrance.here": "Dörren leder tillbaka till entréhallen.",
+ "exit.entrance.guardroom.names": [
+  "tillbaka"
+ ],
+ "exit.entrance.guardroom.here": "En liten dörr leder tillbaka till vaktrummet.",
+ "exit.entrance.egypt.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.entrance.egypt.here": "En båge med en pyramid leder vidare till Egyptensalen.",
+ "exit.entrance.giftshop.names": [
+  "butiksdörren"
+ ],
+ "exit.entrance.giftshop.here": "En glasdörr leder till butiken.",
+ "exit.egypt.entrance.names": [
+  "tillbaka"
+ ],
+ "exit.egypt.entrance.here": "Vägen tillbaka leder till entréhallen.",
+ "exit.egypt.vikinghall.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.egypt.vikinghall.here": "En dörr med utskurna drakar leder vidare till vikingasalen.",
+ "exit.vikinghall.egypt.names": [
+  "tillbaka"
+ ],
+ "exit.vikinghall.egypt.here": "Vägen tillbaka leder till Egyptensalen.",
+ "exit.vikinghall.wax.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.vikinghall.wax.here": "En röd ridå leder vidare till vaxkabinettet.",
+ "exit.wax.vikinghall.names": [
+  "tillbaka"
+ ],
+ "exit.wax.vikinghall.here": "Vägen tillbaka leder till vikingasalen.",
+ "exit.wax.stoneage.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.wax.stoneage.here": "En bergöppning leder vidare in i en mörk grotta.",
+ "exit.stoneage.wax.names": [
+  "tillbaka"
+ ],
+ "exit.stoneage.wax.here": "Vägen tillbaka leder till vaxkabinettet.",
+ "exit.stoneage.knighthall.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.stoneage.knighthall.here": "En borgport leder vidare till riddarsalen.",
+ "exit.knighthall.stoneage.names": [
+  "tillbaka"
+ ],
+ "exit.knighthall.stoneage.here": "Vägen tillbaka leder till grottan.",
+ "exit.knighthall.napoleonhall.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.knighthall.napoleonhall.here": "En dörr med gyllene örnar leder vidare till kejsarens sal.",
+ "exit.napoleonhall.knighthall.names": [
+  "tillbaka"
+ ],
+ "exit.napoleonhall.knighthall.here": "Vägen tillbaka leder till riddarsalen.",
+ "exit.napoleonhall.space.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.napoleonhall.space.here": "En rund lucka leder vidare till rymdsalen.",
+ "exit.space.napoleonhall.names": [
+  "tillbaka"
+ ],
+ "exit.space.napoleonhall.here": "Vägen tillbaka leder till kejsarens sal.",
+ "exit.space.tigerhall.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.space.tigerhall.here": "En frostig dörr leder vidare till istidssalen.",
+ "exit.tigerhall.space.names": [
+  "tillbaka"
+ ],
+ "exit.tigerhall.space.here": "Vägen tillbaka leder till rymdsalen.",
+ "exit.tigerhall.insects.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.tigerhall.insects.here": "En dörr med en nyckelpiga leder vidare till insektssalen.",
+ "exit.insects.tigerhall.names": [
+  "tillbaka"
+ ],
+ "exit.insects.tigerhall.here": "Vägen tillbaka leder till istidssalen.",
+ "exit.insects.aquarium.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.insects.aquarium.here": "En blå dörr leder vidare till akvariet.",
+ "exit.aquarium.insects.names": [
+  "tillbaka"
+ ],
+ "exit.aquarium.insects.here": "Vägen tillbaka leder till insektssalen.",
+ "exit.aquarium.gallery.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.aquarium.gallery.here": "En gyllene dörr leder vidare till konstsalen.",
+ "exit.gallery.aquarium.names": [
+  "tillbaka"
+ ],
+ "exit.gallery.aquarium.here": "Vägen tillbaka leder till akvariet.",
+ "exit.gallery.machines.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.gallery.machines.here": "En järndörr leder vidare till maskinhallen.",
+ "exit.machines.gallery.names": [
+  "tillbaka"
+ ],
+ "exit.machines.gallery.here": "Vägen tillbaka leder till konstsalen.",
+ "exit.machines.polar.names": [
+  "framåt",
+  "vidare",
+  "nästa sal",
+  "den nästa salen"
+ ],
+ "exit.machines.polar.here": "En vit dörr leder vidare till polarsalen.",
+ "exit.polar.machines.names": [
+  "tillbaka"
+ ],
+ "exit.polar.machines.here": "Vägen tillbaka leder till maskinhallen.",
+ "exit.polar.office.names": [
+  "framåt",
+  "vidare",
+  "den sista dörren",
+  "direktörens dörr"
+ ],
+ "exit.polar.office.here": "Den sista dörren med en mässingsskylt leder till direktörens kontor.",
+ "flag.entrance:trex_calm": "T. rexen ligger hopkrupen som en hund, glad och trött.",
+ "flag.egypt:mummy_calm": "Mumien vilar stilla i sin sarkofag.",
+ "flag.vikinghall:vikings_calm": "Vikingarna är upptagna och glada på sitt skepp.",
+ "flag.wax:waxworks_calm": "Vaxfigurerna står svala och stilla på sin rad.",
+ "flag.stoneage:caveman_calm": "Grottmannen är lugn nu.",
+ "flag.knighthall:knights_calm": "Riddarnas svärd är sänkta.",
+ "flag.napoleonhall:napoleon_calm": "Kejsaren är upptagen med sina planer.",
+ "flag.space:astronaut_calm": "Astronauten står tryggt på golvet.",
+ "flag.tigerhall:tiger_calm": "Tigern spinner på golvet.",
+ "flag.insects:bees_calm": "Bina surrar stilla i sin kupa.",
+ "flag.aquarium:octopus_calm": "Bläckfisken leker glatt i sin bassäng.",
+ "flag.gallery:painting_calm": "Damen på tavlan ler brett.",
+ "flag.machines:engine_calm": "Ångmaskinen är tyst och sval.",
+ "flag.polar:polarbear_calm": "Isbjörnen sover på sitt isberg.",
+ "say.astronaut_blocks": "Astronauten svävar precis ovanför dörrens strömbrytare. Du når den inte, och hon kommer inte ner.",
+ "say.astronaut_fail": "Den svävar iväg, utom räckhåll – och det gör astronauten också, som stöter till dig i huvudet på vägen. Yr vinglar du tillbaka.",
+ "say.astronaut_magnet": "Du håller upp den stora magneten. Klink! Astronautens järnstövlar dras nedåt, och hon landar på golvet med en duns. \"Ett litet steg,\" säger hon och öppnar dörren åt dig.",
+ "say.astronaut_rope": "Du kastar upp repet till astronauten. Hon fångar det, och du drar försiktigt ner henne. \"Tack, markkontroll!\" Hon klickar fast stövlarna i golvet och öppnar dörren åt dig.",
+ "say.bees_blocks": "De arga bina surrar i ett tätt moln framför dörren. Du kommer inte igenom.",
+ "say.bees_fail": "Det gillar bina inte alls. Bzzzz! Hela molnet kommer efter dig, och du springer tillbaka och viftar med armarna.",
+ "say.bees_scarf": "Du viftar långsamt med den långa halsduken, fram och tillbaka som en flagga. Bina följer den – hela vägen tillbaka in i kupan. Surr... surr... tyst.",
+ "say.bees_whistle": "Du blåser i visselpipan – en lång ton. Bina stannar i luften, vänder och flyger hem in i kupan på en prydlig rad, som en skolklass när det ringer.",
+ "say.cave_dark": "Grottan är kolsvart. Du går inte in där utan ljus.",
+ "say.caveman_blocks": "Grottmannen svingar klubban mot varje skugga. Du kommer inte förbi honom.",
+ "say.caveman_fail": "Grottmannen vet inte vad det är – och det han inte känner igen slår han på. Bonk! Du springer ut ur grottan igen.",
+ "say.caveman_glowstick": "Du böjer lysstaven, och den lyser grönt. Grottmannens ögon blir stora. \"Ooh!\" Han tar den, håller den tätt och ler. Med ett eget ljus är han inte rädd längre.",
+ "say.caveman_harmonica": "Du spelar en stilla melodi på munspelet. Grottmannen slutar svinga klubban, lyssnar och sätter sig sakta ner. När melodin är slut snarkar han vid den kalla eldstaden.",
+ "say.engine_blocks": "Het ånga väser ut ur det spruckna röret, rakt tvärs över dörren. Du kommer inte förbi.",
+ "say.engine_fail": "Maskinen väser och skramlar och blåser ett moln av sot i ansiktet på dig. Hostande springer du tillbaka.",
+ "say.engine_gum": "Du tuggar tuggummit och klistrar det över sprickan i röret. Väsandet slutar. Maskinen puffar, saktar in och stannar med en nöjd suck.",
+ "say.engine_ice": "Du kastar in isbitarna i maskinen. Fssss! Ett stort moln av ånga, och maskinen svalnar, saktar in och stannar.",
+ "say.flashlight_no": "Du lyser på den med ficklampan. Den blinkar, men annars händer ingenting. Behåll hellre ficklampan – du kommer att behöva den.",
+ "say.hint_astronaut": "Astronauten svävar iväg. Få ner henne.",
+ "say.hint_astronaut_2": "Använd repet eller magneten på astronauten.",
+ "say.hint_bees": "Bina vill bli visade vägen hem.",
+ "say.hint_bees_2": "Använd halsduken eller visselpipan på bina.",
+ "say.hint_caveman": "Grottmannen är rädd för mörkret – eller så behöver han lugna sig.",
+ "say.hint_caveman_2": "Använd lysstaven eller munspelet på grottmannen.",
+ "say.hint_engine": "Maskinen är för varm, och ånga läcker ut ur en spricka.",
+ "say.hint_engine_2": "Använd tuggummit eller isbitarna på ångmaskinen.",
+ "say.hint_flashlight": "Ta ficklampan – och titta i lådan med borttappade saker, i personalmatsalen, i garderoben och i butiken. Du kommer att behöva många saker.",
+ "say.hint_knights": "Riddarna vill ha ett lösenord – eller kungens fanfar.",
+ "say.hint_knights_2": "Använd guideboken eller trumpeten på riddarna.",
+ "say.hint_mummy": "Mumien har tråkigt, och den går upp i sömmarna.",
+ "say.hint_mummy_2": "Använd garnnystanet eller serietidningen på mumien.",
+ "say.hint_napoleon": "Kejsaren vill planera sin erövring – eller vinna.",
+ "say.hint_napoleon_2": "Använd kartan eller den vita flaggan på kejsaren.",
+ "say.hint_octopus": "Bläckfisken har tråkigt och vill ha något att hålla i.",
+ "say.hint_octopus_2": "Använd badankan eller snöglobet på bläckfisken.",
+ "say.hint_onward": "Gå vidare till nästa sal.",
+ "say.hint_painting": "Damen på tavlan vill skratta – eller höra en sång.",
+ "say.hint_painting_2": "Använd serietidningen eller munspelet på tavlan.",
+ "say.hint_polarbear": "Isbjörnen saknar snön.",
+ "say.hint_polarbear_2": "Använd snöglobet eller isbitarna på isbjörnen.",
+ "say.hint_start": "Läs direktörens lapp på skrivbordet.",
+ "say.hint_tiger": "Tigern är hungrig.",
+ "say.hint_tiger_2": "Använd smörgåsen eller hundkexet på tigern.",
+ "say.hint_trex": "T. rexen vill bara leka. Vad gillar en valp att jaga?",
+ "say.hint_trex_2": "Använd benet eller bollen på T. rexen.",
+ "say.hint_vikings": "Vikingarna har gått vilse. De måste hitta vägen.",
+ "say.hint_vikings_2": "Använd kompassen eller kartan på vikingarna.",
+ "say.hint_waxworks": "Vaxfigurerna smälter under de varma lamporna.",
+ "say.hint_waxworks_2": "Använd isbitarna eller paraplyet på vaxfigurerna.",
+ "say.knights_blocks": "\"Halt!\" säger riddarna och korsar sina svärd. \"Ingen kommer förbi!\"",
+ "say.knights_fail": "\"Det är inte lösenordet!\" ropar riddarna, och de kommer skramlande efter dig. Du springer tillbaka så fort du kan.",
+ "say.knights_guidebook": "Du läser ur guideboken: \"Excalibur!\" Riddarna sänker genast svärden. \"Passera, vän,\" säger den första, och de kliver tillbaka mot väggen.",
+ "say.knights_trumpet": "Du blåser i leksakstrumpeten: ta-ta-taaa! Riddarna står i givakt. \"Kungens fanfar!\" De marscherar iväg på en prydlig rad för att leta efter kungen.",
+ "say.lostbox_look": "I lådan med borttappade saker: en serietidning, en kompass och ett munspel. Ta vad du vill – ingen har kommit tillbaka efter dem.",
+ "say.mummy_blocks": "Mumien står i vägen, muttrar och släpar bandage efter sig. Den släpper inte förbi dig.",
+ "say.mummy_comic": "Du ger mumien serietidningen. Den börjar läsa – och skrattar, ett torrt, dammigt skratt. \"En katt som vill bli pirat!\" Den sätter sig i sin sarkofag och läser och glömmer allt om dig.",
+ "say.mummy_fail": "Mumien tittar på den, nosar och kastar den över axeln. \"Tråkigt!\" Den kommer efter dig med armarna utsträckta, och du springer tillbaka dit du kom ifrån.",
+ "say.mummy_yarn": "Du ger mumien garnnystanet. \"Åh! Precis vad jag behövde!\" Den lindar in sig igen, prydligt och stramt, och lägger sig i sin sarkofag i tusen år till.",
+ "say.napoleon_blocks": "\"Ingen kommer genom mina linjer!\" säger den lille kejsaren. Hans tennsoldater spärrar dörren.",
+ "say.napoleon_fail": "\"En attack!\" ropar kejsaren. \"Framåt marsch!\" Hans soldater jagar dig tillbaka dit du kom ifrån.",
+ "say.napoleon_flag": "Du viftar med den lilla vita flaggan. \"Du ger upp? Utmärkt!\" Kejsaren är så nöjd med sin seger att han vinkar igenom dig som en hedersgäst.",
+ "say.napoleon_map": "Du ger kejsaren kartan. Hans ögon lyser upp. \"En karta över hela museet!\" Han sätter sig på sin låda för att planera sitt fälttåg – och han planerar ända till morgonen.",
+ "say.note_read": "\"Kära nya nattvakt. Saker på det här museet blir lite... livliga på natten. Ta dig till mitt kontor före morgonen, så är jobbet ditt. Varje utställning vill ha något – hitta det som lugnar den. Och kom ihåg: Det du ger bort får du inte tillbaka. Lycka till! Direktören.\"",
+ "say.octopus_blocks": "Bläckfisken håller hårt i dörrhandtaget. Den vill inte släppa.",
+ "say.octopus_duck": "Du ger bläckfisken badankan. Den klämmer på den – pip! – och klämmer igen, förtjust. Den släpper dörrhandtaget för att leka med sin nya leksak.",
+ "say.octopus_fail": "Bläckfisken griper den, tappar den och sprutar bläck över dig. Splask! Förblindad trevar du dig tillbaka.",
+ "say.octopus_snowglobe": "Du ger bläckfisken snöglobet. Den skakar det med tre armar och ser snön falla, helt hypnotiserad. Den släpper dörrhandtaget utan att ens märka det.",
+ "say.painting_blocks": "\"Inte förrän du får mig att skratta,\" säger damen på tavlan. \"Eller sjunger.\" Dörren förblir stängd.",
+ "say.painting_comic": "Du håller upp serietidningen så att damen kan läsa. Sida för sida växer hennes lilla leende – tills hon brister ut i skratt. \"En piratkatt! Åh, femhundra år och äntligen ett skämt!\" Dörren klickar upp.",
+ "say.painting_fail": "Damen på tavlan slutar le. \"Så tråkigt,\" säger hon, och alla tavlor i salen börjar skrika åt dig. Du springer tillbaka med händerna för öronen.",
+ "say.painting_harmonica": "Du spelar en melodi för damen på munspelet. Hon blundar och nynnar med. \"Så vackert. Ingen har sjungit för mig på femhundra år.\" Dörren klickar upp.",
+ "say.polarbear_blocks": "Den griniga isbjörnen sitter framför den sista dörren. Den morrar när du kommer nära.",
+ "say.polarbear_fail": "Isbjörnen vrålar – det är ju inte alls kallt! Den jagar dig hela vägen tillbaka.",
+ "say.polarbear_ice": "Du häller isbitarna över isbjörnens huvud. \"Ahh! Kallt! Underbart!\" Den rullar runt på gipsisberget, äntligen glad, och släpper förbi dig.",
+ "say.polarbear_snowglobe": "Du ger isbjörnen snöglobet. Den skakar det och tittar på den lilla björnen i snön. \"Hem,\" viskar den, kramar globen och somnar med ett leende.",
+ "say.radio_1": "Radion sprakar. \"Det är gamla Bertha, dagvakten. Håll ficklampan nära, gröngöling.\"",
+ "say.radio_2": "\"Kom ihåg,\" sprakar radion, \"varje utställning vill ha något. Och det räcker aldrig till alla.\"",
+ "say.radio_3": "\"Se upp för T. rexen,\" säger radion. \"Den är egentligen bara en stor valp.\"",
+ "say.radio_4": "\"Butiken har massor av användbart skräp,\" sprakar radion. \"Säg inte till direktören att jag sa det.\"",
+ "say.radio_5": "\"Om det går fel, spring,\" säger radion. \"Men du får bara tre chanser. Sedan kastar de ut dig.\"",
+ "say.tiger_biscuit": "Du ger tigern hundkexet. Den knaprar i sig det, spinner och rullar över på rygg. Vem visste att sabeltandstigrar gillade hundkex?",
+ "say.tiger_blocks": "Sabeltandstigern går fram och tillbaka framför dörren och slickar sig om munnen. Det ska du nog låta bli.",
+ "say.tiger_fail": "Tigern nosar på den och morrar – det är inte mat! Den gör ett språng, och du springer tillbaka fortare än du någonsin har sprungit.",
+ "say.tiger_sandwich": "Du kastar smörgåsen. Tigern slukar den i ett enda tugg, slickar sina morrhår och lägger sig och spinner som en väldigt stor katt.",
+ "say.trex_ball": "Du kastar bollen. Boing, boing! T. rexen jagar den runt i hela hallen, fångar den och lägger sig, trött och glad, med bollen mellan tänderna. Vägen är fri.",
+ "say.trex_blocks": "T. rexen hoppar runt framför bågen och viftar på svansen. Den släpper inte förbi dig – den vill leka först!",
+ "say.trex_bone": "Du kastar soppbenet. T. rexen jagar det tvärs över hallen med ett glatt vrål, kommer tillbaka med det – och lägger sig sedan som en hund och gnager på det. Vägen är fri.",
+ "say.trex_fail": "T. rexen nosar på den, nafsar åt sig den – och vill ha mer! Den jagar dig med ett glatt vrål, och du springer hela vägen tillbaka.",
+ "say.vikings_blocks": "Vikingarna höjer sina sköldar och ropar. Du kommer inte förbi långskeppet.",
+ "say.vikings_compass": "Du ger vikingahövdingen kompassen. Han stirrar på nålen. \"Norr! Hem är norrut!\" Vikingarna jublar, hoppar i skeppet och börjar ro – på stället, glada, resten av natten.",
+ "say.vikings_fail": "Vikingarna griper den. \"Byte!\" ropar de – och vill ha mer. De jagar dig tillbaka med sköldarna dunkande.",
+ "say.vikings_map": "Du visar vikingarna kartan. \"Titta – havet är åt det hållet,\" säger du och pekar mot akvariet. Vikingarna jublar och sätter sig för att planera en lång resa. De planerar hela natten.",
+ "say.waxworks_blocks": "Vaxfigurerna droppar över hela golvet framför ridån. Det är för halt för att ta sig förbi.",
+ "say.waxworks_fail": "Det hjälper inte ett dugg – och nu är de varma, kladdiga vaxfigurerna arga på dig. De kommer droppande efter dig, och du halkar och glider hela vägen tillbaka.",
+ "say.waxworks_ice": "Du delar ut isbitarna. Vaxfigurerna håller dem mot ansiktet och suckar av lättnad. Näsor blir fasta, hakor slutar glida. De ställer sig tillbaka på rad, svala och tacksamma.",
+ "say.waxworks_umbrella": "Du fäller upp paraplyet mellan lamporna och vaxfigurerna. I skuggan svalnar de genast. \"Ah, det var bättre,\" säger kungen och rättar till sin näsa."
+}

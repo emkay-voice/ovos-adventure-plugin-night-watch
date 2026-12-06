@@ -1,4 +1,19 @@
 {
+ "ca-ES": {
+  "tres errors": [
+   "agafa la llanterna",
+   "agafa el còmic",
+   "agafa la brúixola",
+   "ves al vestíbul",
+   "agafa el plànol",
+   "utilitza el plànol amb el t rex",
+   "ves al vestíbul",
+   "utilitza la llanterna amb el t rex",
+   "utilitza el còmic amb el t rex",
+   "ves al vestíbul",
+   "utilitza la brúixola amb el t rex"
+  ]
+ },
  "da-DK": {
   "tre forkerte": [
    "tag lommelygten",
@@ -14,6 +29,21 @@
    "brug kompasset på t rex'en"
   ]
  },
+ "de-DE": {
+  "dreimal falsch": [
+   "nimm die taschenlampe",
+   "nimm das comicheft",
+   "nimm den kompass",
+   "geh in die eingangshalle",
+   "nimm den museumsplan",
+   "benutze den museumsplan am t rex",
+   "geh in die eingangshalle",
+   "benutze die taschenlampe am t rex",
+   "benutze das comicheft am t rex",
+   "geh in die eingangshalle",
+   "benutze den kompass am t rex"
+  ]
+ },
  "en-US": {
   "three wrong": [
    "take the flashlight",
@@ -27,6 +57,156 @@
    "use the comic on the t rex",
    "go to the entrance hall",
    "use the compass on the t rex"
+  ]
+ },
+ "es-ES": {
+  "tres fallos": [
+   "coge la linterna",
+   "coge el cómic",
+   "coge la brújula",
+   "ve al vestíbulo",
+   "coge el plano",
+   "usa el plano con el t rex",
+   "ve al vestíbulo",
+   "usa la linterna con el t rex",
+   "usa el cómic con el t rex",
+   "ve al vestíbulo",
+   "usa la brújula con el t rex"
+  ]
+ },
+ "eu-ES": {
+  "hiru akats": [
+   "hartu linterna",
+   "hartu komikia",
+   "hartu iparrorratza",
+   "joan sarrera aretora",
+   "hartu mapa",
+   "erabili mapa t rexari",
+   "joan sarrera aretora",
+   "erabili linterna t rexari",
+   "erabili komikia t rexari",
+   "joan sarrera aretora",
+   "erabili iparrorratza t rexari"
+  ]
+ },
+ "fr-FR": {
+  "trois erreurs": [
+   "prends la lampe de poche",
+   "prends la bande dessinée",
+   "prends la boussole",
+   "va au hall d'entrée",
+   "prends le plan",
+   "utilise le plan sur le t rex",
+   "va au hall d'entrée",
+   "utilise la lampe de poche sur le t rex",
+   "utilise la bande dessinée sur le t rex",
+   "va au hall d'entrée",
+   "utilise la boussole sur le t rex"
+  ]
+ },
+ "gl-ES": {
+  "tres erros": [
+   "colle a lanterna",
+   "colle o cómic",
+   "colle o compás",
+   "vai ao vestíbulo",
+   "colle o plano",
+   "usa o plano co t rex",
+   "vai ao vestíbulo",
+   "usa a lanterna co t rex",
+   "usa o cómic co t rex",
+   "vai ao vestíbulo",
+   "usa o compás co t rex"
+  ]
+ },
+ "it-IT": {
+  "tre sbagli": [
+   "prendi la torcia",
+   "prendi il fumetto",
+   "prendi la bussola",
+   "vai all'atrio",
+   "prendi la piantina",
+   "usa la piantina sul t rex",
+   "vai all'atrio",
+   "usa la torcia sul t rex",
+   "usa il fumetto sul t rex",
+   "vai all'atrio",
+   "usa la bussola sul t rex"
+  ]
+ },
+ "nb-NO": {
+  "tre gale": [
+   "ta lommelykta",
+   "ta tegneserien",
+   "ta kompasset",
+   "gå til forhallen",
+   "ta kartet",
+   "bruk kartet på t rex en",
+   "gå til forhallen",
+   "bruk lommelykta på t rex en",
+   "bruk tegneserien på t rex en",
+   "gå til forhallen",
+   "bruk kompasset på t rex en"
+  ]
+ },
+ "nl-NL": {
+  "drie keer fout": [
+   "pak de zaklamp",
+   "pak het stripboek",
+   "pak het kompas",
+   "ga naar de hal",
+   "pak de plattegrond",
+   "gebruik de plattegrond op de t rex",
+   "ga naar de hal",
+   "gebruik de zaklamp op de t rex",
+   "gebruik het stripboek op de t rex",
+   "ga naar de hal",
+   "gebruik het kompas op de t rex"
+  ]
+ },
+ "pt-BR": {
+  "três erros": [
+   "pegue a lanterna",
+   "pegue o gibi",
+   "pegue a bússola",
+   "vá para o saguão",
+   "pegue o mapa",
+   "use o mapa no t rex",
+   "vá para o saguão",
+   "use a lanterna no t rex",
+   "use o gibi no t rex",
+   "vá para o saguão",
+   "use a bússola no t rex"
+  ]
+ },
+ "pt-PT": {
+  "três erros": [
+   "apanha a lanterna",
+   "apanha o livro de banda desenhada",
+   "apanha a bússola",
+   "vai para o saguão",
+   "apanha o mapa",
+   "usa o mapa no t rex",
+   "vai para o saguão",
+   "usa a lanterna no t rex",
+   "usa o livro de banda desenhada no t rex",
+   "vai para o saguão",
+   "usa a bússola no t rex"
+  ]
+ },
+ "sv-SE": {
+  "tre fel": [
+   "ta ficklampan",
+   "ta serietidningen",
+   "ta kompassen",
+   "gå till entréhallen",
+   "ta kartan",
+   "använd kartan på t rexen",
+   "gå till entréhallen",
+   "använd ficklampan på t rexen",
+   "använd serietidningen på t rexen",
+   "gå till entréhallen",
+   "använd kompassen på t rexen"
   ]
  }
 }

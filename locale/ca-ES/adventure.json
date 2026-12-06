@@ -1,0 +1,881 @@
+{
+ "title": "La Guàrdia de Nit",
+ "names": [
+  "la guàrdia de nit",
+  "guàrdia de nit",
+  "una nit al museu",
+  "nit al museu",
+  "el museu"
+ ],
+ "about": "La teva primera nit com a vigilant de nit del museu – i a mitjanit les peces exposades es desperten. Travessa les catorze sales fins al despatx de la directora abans de l'alba, amb la cosa adequada per a cadascuna.",
+ "intro": [
+  "És la teva primera nit com a vigilant de nit del Gran Museu. La directora se n'ha anat a casa, les portes estan tancades amb clau i les sales són fosques i silencioses.",
+  "Aleshores el rellotge toca les dotze. En algun lloc cruix un os. En algun lloc comença a sonar un tambor. El museu s'està despertant.",
+  "Sobre la taula de la garita hi ha una nota de la directora, i la ràdio de la paret espetega."
+ ],
+ "win": [
+  "Empenys la porta del despatx de la directora just quan el primer raig de sol entra per la finestra. Darrere teu, catorze sales queden en silenci: el T. rex s'arrauleix, la mòmia badalla, l'ós polar somia amb gel.",
+  "Sobre la taula hi ha una clau amb una cinta i una targeta: «Benvinguda a la guàrdia de nit. La feina és teva.» La ràdio espetega per última vegada: «Ben fet, novata. Demà a la mateixa hora?»"
+ ],
+ "lose": [
+  "Aquesta era la teva última oportunitat. Les peces exposades et persegueixen fins a fora del museu i tanquen la porta amb clau darrere teu. A fora, a l'escalinata, surt el sol. Potser una altra nit."
+ ],
+ "room.guardroom.name": "la garita",
+ "room.guardroom.names": [
+  "garita",
+  "la garita",
+  "la sala de vigilància",
+  "el quarto dels vigilants",
+  "sala de vigilància",
+  "quarto dels vigilants"
+ ],
+ "room.guardroom.description": "La garita: una cambreta amb una taula, una cadira, una filera de pantalles i una ràdio a la paret. En un racó hi ha la caixa d'objectes perduts.",
+ "room.canteen.name": "el menjador",
+ "room.canteen.names": [
+  "menjador",
+  "el menjador",
+  "la cantina",
+  "la cuina",
+  "la cafeteria",
+  "cantina",
+  "cuina",
+  "cafeteria"
+ ],
+ "room.canteen.description": "El menjador del personal. Una nevera brunzeix, un congelador glaça, i algú s'ha deixat el dinar a la taula.",
+ "room.cloakroom.name": "el guarda-roba",
+ "room.cloakroom.names": [
+  "guarda roba",
+  "el guarda roba",
+  "el rober",
+  "rober"
+ ],
+ "room.cloakroom.description": "El guarda-roba, ple de coses que la gent va oblidar: abrics, barrets, un paraigua, mitja bufanda.",
+ "room.giftshop.name": "la botiga",
+ "room.giftshop.names": [
+  "botiga",
+  "la botiga",
+  "la botiga del museu",
+  "la botiga de records",
+  "botiga del museu",
+  "botiga de records"
+ ],
+ "room.giftshop.description": "La botiga del museu. Prestatges de joguines, records i coses que ningú no necessita – aquesta nit, potser tu sí.",
+ "room.office.name": "el despatx de la directora",
+ "room.office.names": [
+  "despatx de la directora",
+  "el despatx de la directora",
+  "el despatx",
+  "despatx"
+ ],
+ "room.office.description": "El despatx de la directora.",
+ "room.entrance.name": "el vestíbul",
+ "room.entrance.names": [
+  "vestíbul",
+  "el vestíbul",
+  "l'entrada",
+  "la sala dels dinosaures",
+  "el gran vestíbul",
+  "entrada",
+  "sala dels dinosaures",
+  "gran vestíbul"
+ ],
+ "room.entrance.description": "El gran vestíbul d'entrada, amb terra de marbre i taquilla. Al mig, sota la cúpula, s'alça l'esquelet d'un Tiranosaure.",
+ "room.egypt.name": "la sala egípcia",
+ "room.egypt.names": [
+  "sala egípcia",
+  "la sala egípcia",
+  "egipte",
+  "la sala de les piràmides",
+  "sala de les piràmides"
+ ],
+ "room.egypt.description": "La sala egípcia, càlida i sorrenca, amb parets pintades i un sarcòfag de pedra amb la tapa apartada.",
+ "room.vikinghall.name": "la sala víking",
+ "room.vikinghall.names": [
+  "sala víking",
+  "la sala víking",
+  "la sala dels víkings",
+  "sala dels víkings"
+ ],
+ "room.vikinghall.description": "La sala víking. Un drakkar amb cap de drac omple la sala, i escuts rodons pengen del seu costat.",
+ "room.wax.name": "el museu de cera",
+ "room.wax.names": [
+  "museu de cera",
+  "el museu de cera",
+  "la sala de cera",
+  "sala de cera"
+ ],
+ "room.wax.description": "La sala de les figures de cera: reis, cantants, científics i futbolistes, tan reals que fan por. Uns grans focus els il·luminen.",
+ "room.stoneage.name": "la cova prehistòrica",
+ "room.stoneage.names": [
+  "cova prehistòrica",
+  "la cova prehistòrica",
+  "la cova",
+  "la sala prehistòrica",
+  "cova",
+  "sala prehistòrica"
+ ],
+ "room.stoneage.description": "Una cova construïda dins del museu, amb pintures de bisons i mamuts a les parets de roca i una llar sense foc.",
+ "room.knighthall.name": "la sala dels cavallers",
+ "room.knighthall.names": [
+  "sala dels cavallers",
+  "la sala dels cavallers",
+  "la sala de les armadures",
+  "sala de les armadures"
+ ],
+ "room.knighthall.description": "La sala dels cavallers, amb estendards, espases a les parets i armadures en una llarga filera.",
+ "room.napoleonhall.name": "la sala de l'emperador",
+ "room.napoleonhall.names": [
+  "sala de l'emperador",
+  "la sala de l'emperador",
+  "la sala de napoleó",
+  "la sala d'història",
+  "sala de napoleó",
+  "sala d'història"
+ ],
+ "room.napoleonhall.description": "Una sala de mapes antics, canons i uniformes. Un homenet amb un gran barret és dret sobre un calaix de fusta al fons.",
+ "room.space.name": "la sala de l'espai",
+ "room.space.names": [
+  "sala de l'espai",
+  "la sala de l'espai",
+  "l'espai",
+  "la sala dels coets",
+  "espai",
+  "sala dels coets"
+ ],
+ "room.space.description": "La sala de l'espai: un coet, una roca lunar i un cel ple d'estrelles pintades. Tot és molt tranquil – excepte l'astronauta.",
+ "room.tigerhall.name": "la sala de la glaciació",
+ "room.tigerhall.names": [
+  "sala de la glaciació",
+  "la sala de la glaciació",
+  "la sala del tigre",
+  "la sala glacial",
+  "sala del tigre",
+  "sala glacial"
+ ],
+ "room.tigerhall.description": "La sala de la glaciació, amb un mamut llanut, un peresós gegant – i un tigre de dents de sabre que es llepa els morros.",
+ "room.insects.name": "la sala dels insectes",
+ "room.insects.names": [
+  "sala dels insectes",
+  "la sala dels insectes",
+  "els insectes",
+  "la sala de les abelles",
+  "insectes",
+  "sala de les abelles"
+ ],
+ "room.insects.description": "La sala dels insectes: vitrines d'escarabats i papallones, i al mig una enorme maqueta de rusc. Brunzeix.",
+ "room.aquarium.name": "l'aquari",
+ "room.aquarium.names": [
+  "aquari",
+  "l'aquari",
+  "la sala del mar",
+  "la sala dels peixos",
+  "sala del mar",
+  "sala dels peixos"
+ ],
+ "room.aquarium.description": "L'aquari, blau i verd i ple de bombolles. Al tanc més gran hi viu un pop.",
+ "room.gallery.name": "la pinacoteca",
+ "room.gallery.names": [
+  "pinacoteca",
+  "la pinacoteca",
+  "la galeria",
+  "la sala de pintura",
+  "galeria",
+  "sala de pintura"
+ ],
+ "room.gallery.description": "La pinacoteca, amb quadres en marcs daurats. Una dama d'un quadre al costat de la porta t'observa amb un somriure misteriós.",
+ "room.machines.name": "la sala de màquines",
+ "room.machines.names": [
+  "sala de màquines",
+  "la sala de màquines",
+  "les màquines",
+  "la sala del vapor",
+  "màquines",
+  "sala del vapor"
+ ],
+ "room.machines.description": "La vella sala de màquines, plena de rodes, pistons i canonades. Al mig hi ha una enorme màquina de vapor.",
+ "room.polar.name": "la sala polar",
+ "room.polar.names": [
+  "sala polar",
+  "la sala polar",
+  "la sala àrtica",
+  "la sala del gel",
+  "sala àrtica",
+  "sala del gel"
+ ],
+ "room.polar.description": "La sala polar, tota blanca i blava, amb un iceberg de guix i un ós polar al damunt.",
+ "item.flashlight.name": "la llanterna",
+ "item.flashlight.names": [
+  "llanterna",
+  "la llanterna",
+  "llum",
+  "el llum"
+ ],
+ "item.flashlight.description": "La teva llanterna de vigilant. Potent, i útil als llocs foscos.",
+ "item.flashlight.here": "Una llanterna és sobre la taula.",
+ "item.whistle.name": "el xiulet",
+ "item.whistle.names": [
+  "xiulet",
+  "el xiulet"
+ ],
+ "item.whistle.description": "Un xiulet de vigilant lluent. Sona molt fort.",
+ "item.whistle.here": "Un xiulet penja d'un ganxo.",
+ "item.lostbox.name": "la caixa d'objectes perduts",
+ "item.lostbox.names": [
+  "caixa d'objectes perduts",
+  "la caixa d'objectes perduts",
+  "objectes perduts",
+  "la caixa",
+  "caixa"
+ ],
+ "item.lostbox.description": "Una caixa de coses que els visitants van oblidar.",
+ "item.comic.name": "el còmic",
+ "item.comic.names": [
+  "còmic",
+  "el còmic",
+  "tebeo",
+  "el tebeo"
+ ],
+ "item.comic.description": "Un còmic sobre un gat que vol ser pirata. És molt divertit.",
+ "item.comic.here": "Un còmic és a la caixa d'objectes perduts.",
+ "item.compass.name": "la brúixola",
+ "item.compass.names": [
+  "brúixola",
+  "la brúixola"
+ ],
+ "item.compass.description": "Una vella brúixola de llautó. L'agulla sempre assenyala el nord.",
+ "item.compass.here": "Una brúixola és a la caixa d'objectes perduts.",
+ "item.harmonica.name": "l'harmònica",
+ "item.harmonica.names": [
+  "harmònica",
+  "l'harmònica"
+ ],
+ "item.harmonica.description": "Una harmònica petita. Toca una melodia dolça i ensonyada.",
+ "item.harmonica.here": "Una harmònica és a la caixa d'objectes perduts.",
+ "item.director_note.name": "la nota de la directora",
+ "item.director_note.names": [
+  "nota de la directora",
+  "la nota de la directora",
+  "la nota",
+  "nota",
+  "la carta",
+  "carta"
+ ],
+ "item.director_note.description": "Una nota amb lletra polida.",
+ "item.director_note.here": "Una nota de la directora és sobre la taula.",
+ "item.sandwich.name": "l'entrepà",
+ "item.sandwich.names": [
+  "entrepà",
+  "l'entrepà",
+  "el dinar",
+  "sandvitx",
+  "dinar"
+ ],
+ "item.sandwich.description": "Un gran entrepà de pernil. El dinar d'algú.",
+ "item.sandwich.here": "L'entrepà oblidat d'algú és sobre la taula.",
+ "item.biscuit.name": "la galeta per a gossos",
+ "item.biscuit.names": [
+  "galeta per a gossos",
+  "la galeta per a gossos",
+  "galeta",
+  "la galeta"
+ ],
+ "item.biscuit.description": "Una galeta per a gossos en forma d'os. Per al gos guardià del museu, que es va jubilar fa anys.",
+ "item.biscuit.here": "Un paquet de galetes per a gossos és al prestatge.",
+ "item.ice.name": "els glaçons",
+ "item.ice.names": [
+  "glaçons",
+  "els glaçons",
+  "gel",
+  "el gel"
+ ],
+ "item.ice.description": "Una bossa de glaçons. Fred, fred, fred.",
+ "item.ice.here": "Una bossa de glaçons és al congelador.",
+ "item.gum.name": "el xiclet",
+ "item.gum.names": [
+  "xiclet",
+  "el xiclet"
+ ],
+ "item.gum.description": "Un paquet de xiclets. Molt enganxós un cop mastegat.",
+ "item.gum.here": "Un paquet de xiclets és al costat de la caixa enregistradora.",
+ "item.bone.name": "l'os de brou",
+ "item.bone.names": [
+  "os de brou",
+  "l'os de brou",
+  "os",
+  "l'os"
+ ],
+ "item.bone.description": "Un gran os de brou de l'olla de la cuinera.",
+ "item.bone.here": "Un gran os de brou és al costat dels fogons.",
+ "item.umbrella.name": "el paraigua",
+ "item.umbrella.names": [
+  "paraigua",
+  "el paraigua"
+ ],
+ "item.umbrella.description": "Un gran paraigua negre. S'obre amb un fuuuf.",
+ "item.umbrella.here": "Un paraigua és recolzat al racó.",
+ "item.scarf.name": "la bufanda",
+ "item.scarf.names": [
+  "bufanda",
+  "la bufanda",
+  "la bufanda llarga",
+  "bufanda llarga"
+ ],
+ "item.scarf.description": "Una bufanda llarga, suau i de ratlles.",
+ "item.scarf.here": "Una bufanda llarga penja d'un penjador.",
+ "item.yarn.name": "el cabdell de llana",
+ "item.yarn.names": [
+  "cabdell de llana",
+  "el cabdell de llana",
+  "cabdell",
+  "el cabdell",
+  "llana",
+  "la llana"
+ ],
+ "item.yarn.description": "Un gran cabdell de llana blanca. Algú feia mitja.",
+ "item.yarn.here": "Un cabdell de llana és sobre el taulell.",
+ "item.rope.name": "la corda",
+ "item.rope.names": [
+  "corda",
+  "la corda",
+  "la corda llarga",
+  "corda llarga"
+ ],
+ "item.rope.description": "Una corda llarga i forta.",
+ "item.rope.here": "Un rotlle de corda penja d'un ganxo.",
+ "item.map.name": "el plànol",
+ "item.map.names": [
+  "plànol",
+  "el plànol",
+  "el plànol del museu",
+  "mapa",
+  "el mapa",
+  "plànol del museu"
+ ],
+ "item.map.description": "Un plànol de tot el museu, amb una creueta: «Vostè és aquí.»",
+ "item.map.here": "Un plànol del museu és a la taquilla.",
+ "item.guidebook.name": "la guia",
+ "item.guidebook.names": [
+  "guia",
+  "la guia",
+  "la guia del museu",
+  "el llibre",
+  "llibre",
+  "guia del museu"
+ ],
+ "item.guidebook.description": "La guia del museu. A la pàgina dels cavallers, algú ha subratllat una paraula: «Excalibur».",
+ "item.guidebook.here": "Una guia del museu és a la taquilla.",
+ "item.ball.name": "la pilota",
+ "item.ball.names": [
+  "pilota",
+  "la pilota",
+  "pilota de goma",
+  "la pilota de goma"
+ ],
+ "item.ball.description": "Una pilota saltadora vermella.",
+ "item.ball.here": "Una pilota de goma és en una cistella.",
+ "item.duck.name": "l'aneguet de goma",
+ "item.duck.names": [
+  "aneguet de goma",
+  "l'aneguet de goma",
+  "aneguet",
+  "l'aneguet",
+  "ànec",
+  "l'ànec"
+ ],
+ "item.duck.description": "Un aneguet de goma groc. Xiscla.",
+ "item.duck.here": "Un aneguet de goma és en un prestatge.",
+ "item.snowglobe.name": "la bola de neu",
+ "item.snowglobe.names": [
+  "bola de neu",
+  "la bola de neu",
+  "bola",
+  "la bola"
+ ],
+ "item.snowglobe.description": "Una bola de neu amb un osset polar a dins. Sacseja-la, i neva.",
+ "item.snowglobe.here": "Una bola de neu és en un prestatge.",
+ "item.trumpet.name": "la trompeta de joguina",
+ "item.trumpet.names": [
+  "trompeta de joguina",
+  "la trompeta de joguina",
+  "trompeta",
+  "la trompeta"
+ ],
+ "item.trumpet.description": "Una trompeta de joguina lluent. Toca una fanfara: ta-ta-taaa!",
+ "item.trumpet.here": "Una trompeta de joguina penja de la paret.",
+ "item.flag.name": "la banderola blanca",
+ "item.flag.names": [
+  "banderola blanca",
+  "la banderola blanca",
+  "banderola",
+  "la banderola",
+  "bandera blanca",
+  "la bandera blanca",
+  "bandera",
+  "la bandera"
+ ],
+ "item.flag.description": "Una banderola blanca en un bastonet, de les que s'agiten quan et rendeixes.",
+ "item.flag.here": "Una banderola blanca és en un pot.",
+ "item.glowstick.name": "la barra lluminosa",
+ "item.glowstick.names": [
+  "barra lluminosa",
+  "la barra lluminosa",
+  "barra",
+  "la barra"
+ ],
+ "item.glowstick.description": "Una barra lluminosa verda. Doblega-la, i brilla durant hores.",
+ "item.glowstick.here": "Una barra lluminosa és en un bol.",
+ "item.magnet.name": "l'imant",
+ "item.magnet.names": [
+  "imant",
+  "l'imant",
+  "l'imant gros",
+  "imant gros"
+ ],
+ "item.magnet.description": "Un gran imant de ferradura. Atrau tot allò que és de ferro.",
+ "item.magnet.here": "Un gran imant és enganxat a la caixa enregistradora.",
+ "item.trex.name": "el T. rex",
+ "item.trex.names": [
+  "t rex",
+  "el t rex",
+  "tiranosaure",
+  "el tiranosaure",
+  "dinosaure",
+  "el dinosaure",
+  "esquelet",
+  "l'esquelet",
+  "rex"
+ ],
+ "item.trex.description": "El T. rex és despert! Salta d'una pota a l'altra, mou la seva cua d'ossos i t'ensuma. Sembla un cadell enorme que vol jugar.",
+ "item.trex.here": "L'esquelet d'un T. rex s'alça sobre el vestíbul.",
+ "item.mummy.name": "la mòmia",
+ "item.mummy.names": [
+  "mòmia",
+  "la mòmia",
+  "faraó",
+  "el faraó"
+ ],
+ "item.mummy.description": "La mòmia s'està desenrotllant, bena a bena, i remuga. «Tres mil anys en una caixa,» es queixa. «Quin avorriment. I ara a sobre em desfaig!»",
+ "item.mummy.here": "Una mòmia és al costat del sarcòfag.",
+ "item.vikings.name": "els víkings",
+ "item.vikings.names": [
+  "víkings",
+  "els víkings",
+  "víking",
+  "el víking",
+  "la tripulació",
+  "tripulació"
+ ],
+ "item.vikings.description": "Els víkings són desperts i busquen alguna cosa per saquejar – tu. Però semblen una mica perduts. «Per on es va a casa?» murmura un. «Em pensava que era per aquí.»",
+ "item.vikings.here": "Uns víkings són al drakkar.",
+ "item.waxworks.name": "les figures de cera",
+ "item.waxworks.names": [
+  "figures de cera",
+  "les figures de cera",
+  "figura de cera",
+  "figures",
+  "les figures"
+ ],
+ "item.waxworks.description": "Les figures de cera són despertes – i es fonen sota els focus calents! El nas d'un rei es despenja. «Socors!» criden. «Que pari!»",
+ "item.waxworks.here": "Les figures de cera són en filera.",
+ "item.caveman.name": "l'home de les cavernes",
+ "item.caveman.names": [
+  "home de les cavernes",
+  "l'home de les cavernes",
+  "cavernícola",
+  "el cavernícola",
+  "neandertal"
+ ],
+ "item.caveman.description": "Un home de les cavernes amb una porra, tremolant en un racó. No està enfadat – té por de la foscor, i agita la porra contra tot el que es mou.",
+ "item.caveman.here": "Un home de les cavernes està ajupit al costat de la llar freda.",
+ "item.knights.name": "els cavallers",
+ "item.knights.names": [
+  "cavallers",
+  "els cavallers",
+  "cavaller",
+  "el cavaller",
+  "armadures",
+  "les armadures"
+ ],
+ "item.knights.description": "Els cavallers han creuat les espases davant de la porta. «Alto!» diu el primer. «Ningú no passa sense la contrasenya – o la fanfara del rei!»",
+ "item.knights.here": "Els cavallers són en filera davant de la porta.",
+ "item.napoleon.name": "l'emperador",
+ "item.napoleon.names": [
+  "emperador",
+  "l'emperador",
+  "napoleó",
+  "l'homenet",
+  "general",
+  "el general",
+  "homenet"
+ ],
+ "item.napoleon.description": "El petit emperador del gran barret planeja conquerir el museu. «Primer el menjador,» diu, «després la botiga. Després el món!» No et deixa travessar les seves línies.",
+ "item.napoleon.here": "El petit emperador és dalt del seu calaix.",
+ "item.astronaut.name": "l'astronauta",
+ "item.astronaut.names": [
+  "astronauta",
+  "l'astronauta"
+ ],
+ "item.astronaut.description": "L'astronauta s'ha deslligat i s'allunya surant, girant a poc a poc. «Houston, tenim un problema!» Les seves botes de ferro són just fora del teu abast – i l'interruptor de la porta també.",
+ "item.astronaut.here": "Una astronauta sura sota el sostre.",
+ "item.tiger.name": "el tigre de dents de sabre",
+ "item.tiger.names": [
+  "tigre de dents de sabre",
+  "el tigre de dents de sabre",
+  "tigre",
+  "el tigre",
+  "smilodon"
+ ],
+ "item.tiger.description": "El tigre de dents de sabre té gana. Molta gana. Fa deu mil anys que té gana, i et mira com si fossis un berenar.",
+ "item.tiger.here": "Un tigre de dents de sabre volta davant de la porta.",
+ "item.bees.name": "les abelles",
+ "item.bees.names": [
+  "abelles",
+  "les abelles",
+  "abella",
+  "rusc",
+  "el rusc",
+  "eixam",
+  "l'eixam"
+ ],
+ "item.bees.description": "Les abelles de la maqueta de rusc són despertes i brunzeixen en un gran núvol enfadat davant de la porta. Volen que algú els ensenyi el camí de casa.",
+ "item.bees.here": "Un eixam d'abelles brunzeix al voltant del rusc.",
+ "item.octopus.name": "el pop",
+ "item.octopus.names": [
+  "pop",
+  "el pop"
+ ],
+ "item.octopus.description": "El pop ha tret un braç del tanc i l'ha enroscat al pom de la porta. Amb els altres set juga – s'avorreix, i vol alguna cosa per agafar.",
+ "item.octopus.here": "El pop sura al seu tanc.",
+ "item.painting.name": "la dama del quadre",
+ "item.painting.names": [
+  "dama del quadre",
+  "la dama del quadre",
+  "quadre",
+  "el quadre",
+  "dama",
+  "la dama",
+  "mona"
+ ],
+ "item.painting.description": "La dama del quadre fa cinc-cents anys que somriu el mateix somriure petit. «No obriré la porta,» diu, «tret que em facis riure. O em cantis alguna cosa.»",
+ "item.painting.here": "La dama del quadre t'observa.",
+ "item.engine.name": "la màquina de vapor",
+ "item.engine.names": [
+  "màquina de vapor",
+  "la màquina de vapor",
+  "màquina",
+  "la màquina"
+ ],
+ "item.engine.description": "La màquina de vapor s'ha engegat tota sola i s'escalfa cada vegada més. El vapor xiula per una esquerda d'un tub, just davant de la porta. Podria rebentar!",
+ "item.engine.here": "La màquina de vapor esbufega i trontolla.",
+ "item.polarbear.name": "l'ós polar",
+ "item.polarbear.names": [
+  "ós polar",
+  "l'ós polar",
+  "ós",
+  "l'ós"
+ ],
+ "item.polarbear.description": "L'ós polar és despert, té massa calor i està molt rondinaire. Bloqueja l'última porta. «En aquest museu mai no fa fred,» rondina. «Enyoro la neu.»",
+ "item.polarbear.here": "L'ós polar és assegut dalt de l'iceberg.",
+ "exit.guardroom.entrance.names": [
+  "fora",
+  "la porta del vestíbul",
+  "porta del vestíbul"
+ ],
+ "exit.guardroom.entrance.here": "Una porta dona al vestíbul.",
+ "exit.guardroom.canteen.names": [
+  "la porta del menjador",
+  "porta del menjador"
+ ],
+ "exit.guardroom.canteen.here": "Una porta porta al menjador.",
+ "exit.guardroom.cloakroom.names": [
+  "la porta del guarda roba",
+  "porta del guarda roba"
+ ],
+ "exit.guardroom.cloakroom.here": "Una porta porta al guarda-roba.",
+ "exit.canteen.guardroom.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.canteen.guardroom.here": "La porta torna a la garita.",
+ "exit.cloakroom.guardroom.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.cloakroom.guardroom.here": "La porta torna a la garita.",
+ "exit.giftshop.entrance.names": [
+  "enrere",
+  "fora"
+ ],
+ "exit.giftshop.entrance.here": "La porta torna al vestíbul.",
+ "exit.entrance.guardroom.names": [
+  "enrere"
+ ],
+ "exit.entrance.guardroom.here": "Una porteta torna a la garita.",
+ "exit.entrance.egypt.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.entrance.egypt.here": "Un arc amb una piràmide porta a la sala egípcia.",
+ "exit.entrance.giftshop.names": [
+  "la porta de la botiga",
+  "porta de la botiga"
+ ],
+ "exit.entrance.giftshop.here": "Una porta de vidre porta a la botiga.",
+ "exit.egypt.entrance.names": [
+  "enrere"
+ ],
+ "exit.egypt.entrance.here": "El camí de tornada porta al vestíbul.",
+ "exit.egypt.vikinghall.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.egypt.vikinghall.here": "Una porta tallada amb dracs porta a la sala víking.",
+ "exit.vikinghall.egypt.names": [
+  "enrere"
+ ],
+ "exit.vikinghall.egypt.here": "El camí de tornada porta a la sala egípcia.",
+ "exit.vikinghall.wax.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.vikinghall.wax.here": "Un teló vermell porta al museu de cera.",
+ "exit.wax.vikinghall.names": [
+  "enrere"
+ ],
+ "exit.wax.vikinghall.here": "El camí de tornada porta a la sala víking.",
+ "exit.wax.stoneage.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.wax.stoneage.here": "Una obertura a la roca porta a una cova fosca.",
+ "exit.stoneage.wax.names": [
+  "enrere"
+ ],
+ "exit.stoneage.wax.here": "El camí de tornada porta al museu de cera.",
+ "exit.stoneage.knighthall.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.stoneage.knighthall.here": "Una porta de castell porta a la sala dels cavallers.",
+ "exit.knighthall.stoneage.names": [
+  "enrere"
+ ],
+ "exit.knighthall.stoneage.here": "El camí de tornada porta a la cova.",
+ "exit.knighthall.napoleonhall.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.knighthall.napoleonhall.here": "Una porta amb àligues daurades porta a la sala de l'emperador.",
+ "exit.napoleonhall.knighthall.names": [
+  "enrere"
+ ],
+ "exit.napoleonhall.knighthall.here": "El camí de tornada porta a la sala dels cavallers.",
+ "exit.napoleonhall.space.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.napoleonhall.space.here": "Una escotilla rodona porta a la sala de l'espai.",
+ "exit.space.napoleonhall.names": [
+  "enrere"
+ ],
+ "exit.space.napoleonhall.here": "El camí de tornada porta a la sala de l'emperador.",
+ "exit.space.tigerhall.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.space.tigerhall.here": "Una porta glaçada porta a la sala de la glaciació.",
+ "exit.tigerhall.space.names": [
+  "enrere"
+ ],
+ "exit.tigerhall.space.here": "El camí de tornada porta a la sala de l'espai.",
+ "exit.tigerhall.insects.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.tigerhall.insects.here": "Una porta amb una marieta porta a la sala dels insectes.",
+ "exit.insects.tigerhall.names": [
+  "enrere"
+ ],
+ "exit.insects.tigerhall.here": "El camí de tornada porta a la sala de la glaciació.",
+ "exit.insects.aquarium.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.insects.aquarium.here": "Una porta blava porta a l'aquari.",
+ "exit.aquarium.insects.names": [
+  "enrere"
+ ],
+ "exit.aquarium.insects.here": "El camí de tornada porta a la sala dels insectes.",
+ "exit.aquarium.gallery.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.aquarium.gallery.here": "Una porta daurada porta a la pinacoteca.",
+ "exit.gallery.aquarium.names": [
+  "enrere"
+ ],
+ "exit.gallery.aquarium.here": "El camí de tornada porta a l'aquari.",
+ "exit.gallery.machines.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.gallery.machines.here": "Una porta de ferro porta a la sala de màquines.",
+ "exit.machines.gallery.names": [
+  "enrere"
+ ],
+ "exit.machines.gallery.here": "El camí de tornada porta a la pinacoteca.",
+ "exit.machines.polar.names": [
+  "endavant",
+  "més enllà",
+  "la sala següent",
+  "sala següent"
+ ],
+ "exit.machines.polar.here": "Una porta blanca porta a la sala polar.",
+ "exit.polar.machines.names": [
+  "enrere"
+ ],
+ "exit.polar.machines.here": "El camí de tornada porta a la sala de màquines.",
+ "exit.polar.office.names": [
+  "endavant",
+  "més enllà",
+  "l'última porta",
+  "la porta de la directora",
+  "última porta",
+  "porta de la directora"
+ ],
+ "exit.polar.office.here": "L'última porta, amb una placa de llautó, porta al despatx de la directora.",
+ "flag.entrance:trex_calm": "El T. rex està arraulit com un gos, feliç i cansat.",
+ "flag.egypt:mummy_calm": "La mòmia descansa tranquil·la al seu sarcòfag.",
+ "flag.vikinghall:vikings_calm": "Els víkings estan enfeinats i contents al seu drakkar.",
+ "flag.wax:waxworks_calm": "Les figures de cera estan fresques i immòbils a la seva filera.",
+ "flag.stoneage:caveman_calm": "L'home de les cavernes ara està tranquil.",
+ "flag.knighthall:knights_calm": "Les espases dels cavallers estan abaixades.",
+ "flag.napoleonhall:napoleon_calm": "L'emperador està enfeinat amb els seus plans.",
+ "flag.space:astronaut_calm": "L'astronauta està sana i estàlvia a terra.",
+ "flag.tigerhall:tiger_calm": "El tigre ronca a terra.",
+ "flag.insects:bees_calm": "Les abelles brunzeixen fluixet al seu rusc.",
+ "flag.aquarium:octopus_calm": "El pop juga content al seu tanc.",
+ "flag.gallery:painting_calm": "La dama del quadre somriu d'orella a orella.",
+ "flag.machines:engine_calm": "La màquina de vapor està callada i freda.",
+ "flag.polar:polarbear_calm": "L'ós polar dorm al seu iceberg.",
+ "say.astronaut_blocks": "L'astronauta sura just damunt de l'interruptor de la porta. Tu no hi arribes, i ella no pot baixar.",
+ "say.astronaut_fail": "S'allunya surant, fora del teu abast – i l'astronauta també, que et dona un cop de cap en passar. Marejada, tornes trontollant.",
+ "say.astronaut_magnet": "Aixeques el gran imant. Clinc! Les botes de ferro de l'astronauta baixen de cop, i ella aterra a terra amb un cop sord. «Un petit pas,» diu, i t'obre la porta.",
+ "say.astronaut_rope": "Llances la corda a l'astronauta. Ella l'agafa, i tu l'estires amb compte cap avall. «Gràcies, control de terra!» Enganxa les botes a terra amb un clic i t'obre la porta.",
+ "say.bees_blocks": "Les abelles enfadades brunzeixen en un núvol espès davant de la porta. No pots passar.",
+ "say.bees_fail": "Això a les abelles no els agrada gens. Bzzzz! Tot el núvol et persegueix, i tornes corrents agitant els braços.",
+ "say.bees_scarf": "Agites a poc a poc la bufanda llarga, d'un costat a l'altre com una bandera. Les abelles la segueixen – fins a tornar a entrar al rusc. Bzz... bzz... silenci.",
+ "say.bees_whistle": "Bufes el xiulet – una nota llarga. Les abelles es queden quietes a l'aire, fan mitja volta i tornen al rusc en filera ordenada, com una classe després del timbre.",
+ "say.cave_dark": "La cova és fosca com una gola de llop. Sense llum no hi entres.",
+ "say.caveman_blocks": "L'home de les cavernes agita la porra contra cada ombra. No pots passar.",
+ "say.caveman_fail": "L'home de les cavernes no sap què és això – i el que no coneix, ho pica. Bonk! Surts corrents de la cova.",
+ "say.caveman_glowstick": "Doblegues la barra lluminosa, i brilla de color verd. A l'home de les cavernes se li obren molt els ulls. «Ooh!» L'agafa, l'abraça i somriu. Amb una llum pròpia, ja no té por.",
+ "say.caveman_harmonica": "Toques una melodia suau amb l'harmònica. L'home de les cavernes deixa d'agitar la porra, escolta i s'asseu a poc a poc. Quan s'acaba la melodia, ronca al costat de la llar freda.",
+ "say.engine_blocks": "Vapor bullent xiula pel tub esquerdat, just davant de la porta. No pots passar.",
+ "say.engine_fail": "La màquina xiula, trontolla i et llança un núvol de sutge a la cara. Tossint, tornes corrents.",
+ "say.engine_gum": "Mastegues el xiclet i l'enganxes sobre l'esquerda del tub. El xiulet s'atura. La màquina esbufega, va més a poc a poc i s'atura amb un sospir satisfet.",
+ "say.engine_ice": "Llances els glaçons dins la màquina. Psssss! Un gran núvol de vapor, i la màquina es refreda, va més a poc a poc i s'atura.",
+ "say.flashlight_no": "Ho il·lumines amb la llanterna. Parpelleja, però no passa res més. Millor que et quedis la llanterna – la necessitaràs.",
+ "say.hint_astronaut": "L'astronauta s'allunya surant. Fes-la baixar.",
+ "say.hint_astronaut_2": "Utilitza la corda o l'imant amb l'astronauta.",
+ "say.hint_bees": "Les abelles volen que algú els ensenyi el camí de casa.",
+ "say.hint_bees_2": "Utilitza la bufanda o el xiulet amb les abelles.",
+ "say.hint_caveman": "L'home de les cavernes té por de la foscor – o necessita calmar-se.",
+ "say.hint_caveman_2": "Utilitza la barra lluminosa o l'harmònica amb l'home de les cavernes.",
+ "say.hint_engine": "La màquina està massa calenta, i surt vapor per una esquerda.",
+ "say.hint_engine_2": "Utilitza el xiclet o els glaçons amb la màquina de vapor.",
+ "say.hint_flashlight": "Agafa la llanterna – i mira a la caixa d'objectes perduts, al menjador, al guarda-roba i a la botiga. Necessitaràs moltes coses.",
+ "say.hint_knights": "Els cavallers volen una contrasenya – o la fanfara del rei.",
+ "say.hint_knights_2": "Utilitza la guia o la trompeta amb els cavallers.",
+ "say.hint_mummy": "La mòmia s'avorreix, i s'està desfent.",
+ "say.hint_mummy_2": "Utilitza el cabdell o el còmic amb la mòmia.",
+ "say.hint_napoleon": "L'emperador vol planejar la seva conquesta – o guanyar.",
+ "say.hint_napoleon_2": "Utilitza el plànol o la banderola blanca amb l'emperador.",
+ "say.hint_octopus": "El pop s'avorreix i vol alguna cosa per agafar.",
+ "say.hint_octopus_2": "Utilitza l'aneguet de goma o la bola de neu amb el pop.",
+ "say.hint_onward": "Ves endavant, a la sala següent.",
+ "say.hint_painting": "La dama del quadre vol riure – o sentir una cançó.",
+ "say.hint_painting_2": "Utilitza el còmic o l'harmònica amb el quadre.",
+ "say.hint_polarbear": "L'ós polar enyora la neu.",
+ "say.hint_polarbear_2": "Utilitza la bola de neu o els glaçons amb l'ós polar.",
+ "say.hint_start": "Mira la nota de la directora que hi ha sobre la taula.",
+ "say.hint_tiger": "El tigre té gana.",
+ "say.hint_tiger_2": "Utilitza l'entrepà o la galeta per a gossos amb el tigre.",
+ "say.hint_trex": "El T. rex només vol jugar. Què li agrada perseguir a un cadell?",
+ "say.hint_trex_2": "Utilitza l'os o la pilota amb el T. rex.",
+ "say.hint_vikings": "Els víkings s'han perdut. Han de trobar el camí.",
+ "say.hint_vikings_2": "Utilitza la brúixola o el plànol amb els víkings.",
+ "say.hint_waxworks": "Les figures de cera es fonen sota els focus calents.",
+ "say.hint_waxworks_2": "Utilitza els glaçons o el paraigua amb les figures de cera.",
+ "say.knights_blocks": "«Alto!» diuen els cavallers, creuant les espases. «Ningú no passa!»",
+ "say.knights_fail": "«Aquesta no és la contrasenya!» criden els cavallers, i et persegueixen amb estrèpit. Tornes corrents tan ràpid com pots.",
+ "say.knights_guidebook": "Llegeixes a la guia: «Excalibur!» Els cavallers abaixen les espases a l'instant. «Passa, amiga,» diu el primer, i s'aparten contra la paret.",
+ "say.knights_trumpet": "Bufes la trompeta de joguina: ta-ta-taaa! Els cavallers es posen ferms. «La fanfara del rei!» Se'n van desfilant en filera ordenada a buscar el rei.",
+ "say.lostbox_look": "A la caixa d'objectes perduts: un còmic, una brúixola i una harmònica. Agafa el que vulguis – ningú no ha tornat a buscar-los.",
+ "say.mummy_blocks": "La mòmia et barra el pas, remugant i arrossegant benes. No et deixa passar.",
+ "say.mummy_comic": "Dones a la mòmia el còmic. Comença a llegir – i riu, amb un riure sec i polsós. «Un gat que vol ser pirata!» S'asseu al seu sarcòfag a llegir i s'oblida de tu.",
+ "say.mummy_fail": "La mòmia ho mira, ho ensuma i ho llança per sobre l'espatlla. «Avorrit!» Et persegueix amb els braços estirats, i tornes corrents per on has vingut.",
+ "say.mummy_yarn": "Dones a la mòmia el cabdell de llana. «Oh! Just el que necessitava!» Es torna a embolicar, ben estreta, i s'estira al seu sarcòfag mil anys més.",
+ "say.napoleon_blocks": "«Ningú no travessa les meves línies!» diu el petit emperador. Els seus soldadets de plom bloquegen la porta.",
+ "say.napoleon_fail": "«Un atac!» crida l'emperador. «A la càrrega!» Els seus soldats et fan recular per on has vingut.",
+ "say.napoleon_flag": "Agites la banderola blanca. «Et rendeixes? Excel·lent!» L'emperador està tan content amb la seva victòria que et deixa passar com una convidada d'honor.",
+ "say.napoleon_map": "Dones el plànol a l'emperador. Se li il·luminen els ulls. «Un plànol de tot el museu!» S'asseu al seu calaix a planejar la campanya – i planejarà fins a l'alba.",
+ "say.note_read": "«Benvolguda nova vigilant de nit. A la nit, les coses d'aquest museu es tornen una mica... animades. Arriba al meu despatx abans de l'alba i la feina és teva. Cada peça exposada vol alguna cosa – troba el que la calma. I recorda: el que regalis, no ho recuperaràs. Sort! La directora.»",
+ "say.octopus_blocks": "El pop agafa amb força el pom de la porta. No el vol deixar anar.",
+ "say.octopus_duck": "Dones al pop l'aneguet de goma. L'estreny – piu! – i el torna a estrènyer, encantat. Deixa anar el pom per jugar amb la seva joguina nova.",
+ "say.octopus_fail": "El pop ho agafa, ho deixa caure i et ruixa de tinta. Splash! A cegues, tornes a les palpentes.",
+ "say.octopus_snowglobe": "Dones al pop la bola de neu. La sacseja amb tres braços i mira caure la neu, hipnotitzat. Deixa anar el pom sense adonar-se'n.",
+ "say.painting_blocks": "«No fins que em facis riure,» diu la dama del quadre. «O em cantis alguna cosa.» La porta continua tancada.",
+ "say.painting_comic": "Aguantes el còmic perquè la dama pugui llegir. Pàgina a pàgina, el seu somriure petit creix – fins que esclata a riure. «Un gat pirata! Ai, cinc-cents anys i per fi un acudit!» La porta s'obre amb un clic.",
+ "say.painting_fail": "La dama del quadre deixa de somriure. «Quin avorriment,» diu, i tots els quadres de la sala comencen a cridar-te. Tornes corrents amb les mans a les orelles.",
+ "say.painting_harmonica": "Toques a la dama una melodia amb l'harmònica. Ella tanca els ulls i taral·leja. «Que bonic. Ningú no m'havia cantat res en cinc-cents anys.» La porta s'obre amb un clic.",
+ "say.polarbear_blocks": "L'ós polar rondinaire és assegut davant de l'última porta. Rondina quan t'hi acostes.",
+ "say.polarbear_fail": "L'ós polar rugeix – això no és gens fred! Et persegueix tot el camí de tornada.",
+ "say.polarbear_ice": "Aboques els glaçons pel cap de l'ós polar. «Ahh! Fred! Quin gust!» Es rebolca per l'iceberg de guix, feliç per fi, i et deixa passar.",
+ "say.polarbear_snowglobe": "Dones a l'ós polar la bola de neu. La sacseja i mira l'osset a la neu. «Casa,» xiuxiueja, l'abraça i s'adorm somrient.",
+ "say.radio_1": "La ràdio espetega. «Aquí la vella Bertha, la vigilant de dia. Tingues la llanterna a mà, novata.»",
+ "say.radio_2": "«Recorda,» espetega la ràdio, «cada peça vol alguna cosa. I mai no n'hi ha prou per a tothom.»",
+ "say.radio_3": "«Compte amb el T. rex,» diu la ràdio. «En el fons, només és un cadell grandot.»",
+ "say.radio_4": "«La botiga és plena d'andròmines útils,» espetega la ràdio. «No li diguis a la directora que t'ho he dit.»",
+ "say.radio_5": "«Si surt malament, corre,» diu la ràdio. «Però només tens tres oportunitats. Després et fan fora.»",
+ "say.tiger_biscuit": "Dones al tigre la galeta per a gossos. La cruspeix, ronca i es posa panxa enlaire. Qui havia de dir que als tigres de dents de sabre els agradaven les galetes per a gossos?",
+ "say.tiger_blocks": "El tigre de dents de sabre va i ve davant de la porta, llepant-se els morros. Millor que no ho provis.",
+ "say.tiger_fail": "El tigre ho ensuma i grunyeix – això no és menjar! Salta, i tornes corrents més ràpid que mai.",
+ "say.tiger_sandwich": "Llances l'entrepà. El tigre se l'empassa d'un mos, es llepa els bigotis i s'estira roncant com un gat enorme.",
+ "say.trex_ball": "Llances la pilota. Boing, boing! El T. rex la persegueix per tot el vestíbul, l'atrapa i s'estira, cansat i feliç, amb la pilota entre les dents. El camí és lliure.",
+ "say.trex_blocks": "El T. rex salta davant de l'arc movent la cua. No et deixa passar – primer vol jugar!",
+ "say.trex_bone": "Llances l'os de brou. El T. rex el persegueix per tot el vestíbul amb un rugit alegre, te'l porta – i després s'estira com un gos a rosegar-lo. El camí és lliure.",
+ "say.trex_fail": "El T. rex ho ensuma, s'ho cruspeix – i en vol més! Et persegueix amb un rugit alegre, i corres fins al final del camí de tornada.",
+ "say.vikings_blocks": "Els víkings aixequen els escuts i criden. No pots passar el drakkar.",
+ "say.vikings_compass": "Dones la brúixola al cap víking. Ell mira fixament l'agulla. «Nord! Casa és al nord!» Els víkings ho celebren, salten al drakkar i es posen a remar – sense moure's del lloc, feliços, la resta de la nit.",
+ "say.vikings_fail": "Els víkings ho agafen. «Botí!» criden – i en volen més. Et fan recular picant els escuts.",
+ "say.vikings_map": "Ensenyes el plànol als víkings. «Mireu – el mar és per allà,» dius assenyalant l'aquari. Els víkings ho celebren i s'asseuen a planejar un llarg viatge. Passaran tota la nit planejant.",
+ "say.waxworks_blocks": "Les figures de cera degoten per tot el terra davant del teló. És massa relliscós per passar.",
+ "say.waxworks_fail": "No serveix de res – i ara les figures de cera, calentes i enganxoses, estan enfadades amb tu. Et persegueixen degotant, i rellisques i patines tot el camí de tornada.",
+ "say.waxworks_ice": "Reparteixes els glaçons. Les figures de cera se'ls posen a la cara i sospiren alleujades. Els nassos s'endureixen, les barbetes deixen de relliscar. Tornen a la seva filera, fresques i agraïdes.",
+ "say.waxworks_umbrella": "Obres el paraigua entre els focus i les figures de cera. A l'ombra, es refreden de seguida. «Ah, així millor,» diu el rei, col·locant-se el nas."
+}

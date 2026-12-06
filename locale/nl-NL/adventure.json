@@ -1,0 +1,849 @@
+{
+ "title": "De Nachtwacht",
+ "names": [
+  "de nachtwacht",
+  "nachtwacht",
+  "een nacht in het museum",
+  "nacht in het museum",
+  "het museum"
+ ],
+ "about": "Je eerste nacht als nachtwaker in het museum – en om middernacht worden de tentoonstellingen wakker. Kom door alle veertien zalen naar het kantoor van de directeur voor het ochtend wordt, met het juiste ding voor elk van hen.",
+ "intro": [
+  "Het is je eerste nacht als nachtwaker in het Grote Museum. De directeur is naar huis, de deuren zijn op slot en de zalen zijn donker en stil.",
+  "Dan slaat de klok twaalf. Ergens rammelt een bot. Ergens begint een trommel te slaan. Het museum wordt wakker.",
+  "Op het bureau in de wachtkamer ligt een briefje van de directeur, en de portofoon aan de muur kraakt."
+ ],
+ "win": [
+  "Je duwt de deur van het kantoor van de directeur open, net als de eerste zonnestraal door het raam valt. Achter je worden veertien zalen stil: de T. rex rolt zich op, de mummie gaapt, de ijsbeer droomt van ijs.",
+  "Op het bureau liggen een sleutel aan een lint en een kaartje: \"Welkom bij de nachtwacht. Je hebt de baan.\" De portofoon kraakt nog één keer: \"Goed gedaan, groentje. Morgen zelfde tijd?\""
+ ],
+ "lose": [
+  "Dat was je laatste kans. De tentoonstellingen jagen je het hele museum uit en doen de deur achter je op slot. Buiten op de trap komt de zon op. Misschien een andere nacht."
+ ],
+ "room.guardroom.name": "de wachtkamer",
+ "room.guardroom.names": [
+  "wachtkamer",
+  "de wachtkamer",
+  "het wachtlokaal",
+  "bewakingskamer"
+ ],
+ "room.guardroom.description": "De wachtkamer: een klein kamertje met een bureau, een stoel, een rij schermen en een portofoon aan de muur. In de hoek staat de doos met gevonden voorwerpen.",
+ "room.canteen.name": "de kantine",
+ "room.canteen.names": [
+  "kantine",
+  "de kantine",
+  "de keuken",
+  "het café"
+ ],
+ "room.canteen.description": "De personeelskantine. Een koelkast bromt, een vriezer vriest, en iemand is zijn lunch op tafel vergeten.",
+ "room.cloakroom.name": "de garderobe",
+ "room.cloakroom.names": [
+  "garderobe",
+  "de garderobe",
+  "de jassenkamer"
+ ],
+ "room.cloakroom.description": "De garderobe, vol dingen die mensen vergeten zijn: jassen, hoeden, een paraplu, een halve sjaal.",
+ "room.giftshop.name": "de museumwinkel",
+ "room.giftshop.names": [
+  "museumwinkel",
+  "de museumwinkel",
+  "winkel",
+  "de winkel",
+  "souvenirwinkel"
+ ],
+ "room.giftshop.description": "De museumwinkel. Planken vol speelgoed, souvenirs en dingen die niemand nodig heeft – vannacht misschien jij wel.",
+ "room.office.name": "het kantoor van de directeur",
+ "room.office.names": [
+  "kantoor van de directeur",
+  "het kantoor van de directeur",
+  "kantoor",
+  "het kantoor",
+  "directiekamer"
+ ],
+ "room.office.description": "Het kantoor van de directeur.",
+ "room.entrance.name": "de hal",
+ "room.entrance.names": [
+  "hal",
+  "de hal",
+  "de grote hal",
+  "de ingang",
+  "ingangshal",
+  "de ingangshal",
+  "dinosaurushal"
+ ],
+ "room.entrance.description": "De grote ingangshal met een marmeren vloer en een kassa. In het midden, onder de koepel, staat het skelet van een Tyrannosaurus rex.",
+ "room.egypt.name": "de Egypte-zaal",
+ "room.egypt.names": [
+  "egypte zaal",
+  "de egypte zaal",
+  "egypte",
+  "de egyptische zaal",
+  "piramidezaal"
+ ],
+ "room.egypt.description": "De Egyptische zaal, warm en zanderig, met beschilderde muren en een stenen sarcofaag waarvan het deksel opzij geschoven is.",
+ "room.vikinghall.name": "de Vikingzaal",
+ "room.vikinghall.names": [
+  "vikingzaal",
+  "de vikingzaal",
+  "de zaal van de vikingen"
+ ],
+ "room.vikinghall.description": "De Vikingzaal. Een drakenschip met een drakenkop vult de ruimte, en ronde schilden hangen langs de zijkant.",
+ "room.wax.name": "het wassenbeeldenmuseum",
+ "room.wax.names": [
+  "wassenbeeldenmuseum",
+  "het wassenbeeldenmuseum",
+  "de wassenbeelden zaal",
+  "wassenbeeldenzaal"
+ ],
+ "room.wax.description": "De zaal met wassen beelden: koningen, zangers, wetenschappers en voetballers, zo levensecht dat het eng is. Grote lampen schijnen op ze.",
+ "room.stoneage.name": "de steentijdgrot",
+ "room.stoneage.names": [
+  "steentijdgrot",
+  "de steentijdgrot",
+  "grot",
+  "de grot",
+  "steentijdzaal"
+ ],
+ "room.stoneage.description": "Een grot die in het museum is gebouwd, met schilderingen van bizons en mammoeten op de rotswanden en een vuurplaats zonder vuur.",
+ "room.knighthall.name": "de ridderzaal",
+ "room.knighthall.names": [
+  "ridderzaal",
+  "de ridderzaal",
+  "de harnassenzaal"
+ ],
+ "room.knighthall.description": "De ridderzaal, met vaandels, zwaarden aan de muren en harnassen op een lange rij.",
+ "room.napoleonhall.name": "de zaal van de keizer",
+ "room.napoleonhall.names": [
+  "zaal van de keizer",
+  "de zaal van de keizer",
+  "keizerzaal",
+  "napoleonzaal",
+  "geschiedeniszaal"
+ ],
+ "room.napoleonhall.description": "Een zaal met oude kaarten, kanonnen en uniformen. Een klein mannetje met een grote hoed staat achterin op een houten kist.",
+ "room.space.name": "de ruimtevaartzaal",
+ "room.space.names": [
+  "ruimtevaartzaal",
+  "de ruimtevaartzaal",
+  "ruimtezaal",
+  "de ruimte",
+  "raketzaal"
+ ],
+ "room.space.description": "De ruimtevaartzaal: een raket, een maansteen en een hemel vol geschilderde sterren. Het is er heel stil – behalve de astronaut.",
+ "room.tigerhall.name": "de ijstijdzaal",
+ "room.tigerhall.names": [
+  "ijstijdzaal",
+  "de ijstijdzaal",
+  "tijgerzaal",
+  "sabeltandzaal"
+ ],
+ "room.tigerhall.description": "De ijstijdzaal, met een wolharige mammoet, een reuzenluiaard – en een sabeltandtijger die zijn lippen likt.",
+ "room.insects.name": "de insectenzaal",
+ "room.insects.names": [
+  "insectenzaal",
+  "de insectenzaal",
+  "insecten",
+  "bijenzaal"
+ ],
+ "room.insects.description": "De insectenzaal: vitrines met kevers en vlinders, en in het midden een enorm model van een bijenkorf. Hij zoemt.",
+ "room.aquarium.name": "het aquarium",
+ "room.aquarium.names": [
+  "aquarium",
+  "het aquarium",
+  "de zeezaal",
+  "viszaal"
+ ],
+ "room.aquarium.description": "Het aquarium, blauw en groen en vol bubbels. In het grootste bassin woont een octopus.",
+ "room.gallery.name": "de schilderijenzaal",
+ "room.gallery.names": [
+  "schilderijenzaal",
+  "de schilderijenzaal",
+  "galerie",
+  "de galerie",
+  "kunstzaal"
+ ],
+ "room.gallery.description": "De schilderijenzaal, met schilderijen in gouden lijsten. Een dame op een schilderij bij de deur kijkt je aan met een geheimzinnige glimlach.",
+ "room.machines.name": "de machinehal",
+ "room.machines.names": [
+  "machinehal",
+  "de machinehal",
+  "machines",
+  "stoomzaal"
+ ],
+ "room.machines.description": "De oude machinehal, vol wielen, zuigers en buizen. In het midden staat een enorme stoommachine.",
+ "room.polar.name": "de poolzaal",
+ "room.polar.names": [
+  "poolzaal",
+  "de poolzaal",
+  "noordpoolzaal",
+  "ijszaal"
+ ],
+ "room.polar.description": "De poolzaal, helemaal wit en blauw, met een ijsberg van gips en een ijsbeer bovenop.",
+ "item.flashlight.name": "de zaklamp",
+ "item.flashlight.names": [
+  "zaklamp",
+  "de zaklamp",
+  "lamp",
+  "de lamp"
+ ],
+ "item.flashlight.description": "Je bewakerszaklamp. Sterk, en handig op donkere plekken.",
+ "item.flashlight.here": "Een zaklamp ligt op het bureau.",
+ "item.whistle.name": "het fluitje",
+ "item.whistle.names": [
+  "fluitje",
+  "het fluitje",
+  "fluit",
+  "de fluit"
+ ],
+ "item.whistle.description": "Een glimmend bewakersfluitje. Het is heel hard.",
+ "item.whistle.here": "Een fluitje hangt aan een haak.",
+ "item.lostbox.name": "de doos met gevonden voorwerpen",
+ "item.lostbox.names": [
+  "doos met gevonden voorwerpen",
+  "de doos met gevonden voorwerpen",
+  "gevonden voorwerpen",
+  "doos",
+  "de doos"
+ ],
+ "item.lostbox.description": "Een doos met dingen die bezoekers vergeten zijn.",
+ "item.comic.name": "het stripboek",
+ "item.comic.names": [
+  "stripboek",
+  "het stripboek",
+  "strip",
+  "de strip"
+ ],
+ "item.comic.description": "Een strip over een kat die piraat wil worden. Hij is heel grappig.",
+ "item.comic.here": "Een stripboek ligt in de doos met gevonden voorwerpen.",
+ "item.compass.name": "het kompas",
+ "item.compass.names": [
+  "kompas",
+  "het kompas"
+ ],
+ "item.compass.description": "Een oud koperen kompas. De naald wijst altijd naar het noorden.",
+ "item.compass.here": "Een kompas ligt in de doos met gevonden voorwerpen.",
+ "item.harmonica.name": "de mondharmonica",
+ "item.harmonica.names": [
+  "mondharmonica",
+  "de mondharmonica"
+ ],
+ "item.harmonica.description": "Een kleine mondharmonica. Hij speelt een lief, slaperig deuntje.",
+ "item.harmonica.here": "Een mondharmonica ligt in de doos met gevonden voorwerpen.",
+ "item.director_note.name": "het briefje van de directeur",
+ "item.director_note.names": [
+  "briefje van de directeur",
+  "het briefje van de directeur",
+  "briefje",
+  "het briefje",
+  "brief",
+  "de brief"
+ ],
+ "item.director_note.description": "Een briefje in keurig handschrift.",
+ "item.director_note.here": "Een briefje van de directeur ligt op het bureau.",
+ "item.sandwich.name": "de boterham",
+ "item.sandwich.names": [
+  "boterham",
+  "de boterham",
+  "broodje",
+  "het broodje",
+  "lunch",
+  "de lunch"
+ ],
+ "item.sandwich.description": "Een grote boterham met ham. Iemands lunch.",
+ "item.sandwich.here": "Iemands vergeten boterham ligt op tafel.",
+ "item.biscuit.name": "het hondenkoekje",
+ "item.biscuit.names": [
+  "hondenkoekje",
+  "het hondenkoekje",
+  "koekje",
+  "het koekje"
+ ],
+ "item.biscuit.description": "Een botvormig hondenkoekje. Voor de waakhond van het museum, die jaren geleden met pensioen ging.",
+ "item.biscuit.here": "Een pak hondenkoekjes ligt op de plank.",
+ "item.ice.name": "de ijsblokjes",
+ "item.ice.names": [
+  "ijsblokjes",
+  "de ijsblokjes",
+  "ijs",
+  "het ijs",
+  "zak ijs"
+ ],
+ "item.ice.description": "Een zak ijsblokjes. Koud, koud, koud.",
+ "item.ice.here": "Een zak ijsblokjes ligt in de vriezer.",
+ "item.gum.name": "de kauwgom",
+ "item.gum.names": [
+  "kauwgom",
+  "de kauwgom"
+ ],
+ "item.gum.description": "Een pakje kauwgom. Heel plakkerig als het gekauwd is.",
+ "item.gum.here": "Een pakje kauwgom ligt bij de kassa.",
+ "item.bone.name": "het soepbot",
+ "item.bone.names": [
+  "soepbot",
+  "het soepbot",
+  "bot",
+  "het bot"
+ ],
+ "item.bone.description": "Een groot soepbot uit de pan van de kok.",
+ "item.bone.here": "Een groot soepbot ligt bij het fornuis.",
+ "item.umbrella.name": "de paraplu",
+ "item.umbrella.names": [
+  "paraplu",
+  "de paraplu"
+ ],
+ "item.umbrella.description": "Een grote zwarte paraplu. Hij gaat open met een zwoesj.",
+ "item.umbrella.here": "Een paraplu staat in de hoek.",
+ "item.scarf.name": "de sjaal",
+ "item.scarf.names": [
+  "sjaal",
+  "de sjaal",
+  "de lange sjaal"
+ ],
+ "item.scarf.description": "Een lange, zachte, gestreepte sjaal.",
+ "item.scarf.here": "Een lange sjaal hangt aan een kapstok.",
+ "item.yarn.name": "de bol wol",
+ "item.yarn.names": [
+  "bol wol",
+  "de bol wol",
+  "wol",
+  "de wol",
+  "garen",
+  "het garen"
+ ],
+ "item.yarn.description": "Een grote bol witte wol. Iemand zat te breien.",
+ "item.yarn.here": "Een bol wol ligt op de toonbank.",
+ "item.rope.name": "het touw",
+ "item.rope.names": [
+  "touw",
+  "het touw",
+  "het lange touw"
+ ],
+ "item.rope.description": "Een lang, sterk touw.",
+ "item.rope.here": "Een rol touw hangt aan een haak.",
+ "item.map.name": "de plattegrond",
+ "item.map.names": [
+  "plattegrond",
+  "de plattegrond",
+  "kaart",
+  "de kaart",
+  "museumkaart"
+ ],
+ "item.map.description": "Een plattegrond van het hele museum met een klein kruisje: \"U bent hier.\"",
+ "item.map.here": "Een plattegrond van het museum ligt op de kassa.",
+ "item.guidebook.name": "de museumgids",
+ "item.guidebook.names": [
+  "museumgids",
+  "de museumgids",
+  "gids",
+  "de gids",
+  "boek",
+  "het boek"
+ ],
+ "item.guidebook.description": "De museumgids. Op de bladzijde over de ridders heeft iemand een woord onderstreept: \"Excalibur\".",
+ "item.guidebook.here": "Een museumgids ligt op de kassa.",
+ "item.ball.name": "de bal",
+ "item.ball.names": [
+  "bal",
+  "de bal",
+  "stuiterbal",
+  "de stuiterbal"
+ ],
+ "item.ball.description": "Een rode stuiterbal.",
+ "item.ball.here": "Een rubberen bal ligt in een mand.",
+ "item.duck.name": "de badeend",
+ "item.duck.names": [
+  "badeend",
+  "de badeend",
+  "eend",
+  "de eend"
+ ],
+ "item.duck.description": "Een gele badeend. Hij piept.",
+ "item.duck.here": "Een badeend zit op een plank.",
+ "item.snowglobe.name": "de sneeuwbol",
+ "item.snowglobe.names": [
+  "sneeuwbol",
+  "de sneeuwbol",
+  "sneeuwglobe"
+ ],
+ "item.snowglobe.description": "Een sneeuwbol met een kleine ijsbeer erin. Schud hem, en het sneeuwt.",
+ "item.snowglobe.here": "Een sneeuwbol staat op een plank.",
+ "item.trumpet.name": "de speelgoedtrompet",
+ "item.trumpet.names": [
+  "speelgoedtrompet",
+  "de speelgoedtrompet",
+  "trompet",
+  "de trompet"
+ ],
+ "item.trumpet.description": "Een glimmende speelgoedtrompet. Hij speelt een fanfare: ta-ta-taaa!",
+ "item.trumpet.here": "Een speelgoedtrompet hangt aan de muur.",
+ "item.flag.name": "het witte vlaggetje",
+ "item.flag.names": [
+  "witte vlaggetje",
+  "het witte vlaggetje",
+  "vlaggetje",
+  "het vlaggetje",
+  "vlag",
+  "de vlag",
+  "witte vlag"
+ ],
+ "item.flag.description": "Een klein wit vlaggetje aan een stokje, zo een waarmee je zwaait als je je overgeeft.",
+ "item.flag.here": "Een wit vlaggetje staat in een potje.",
+ "item.glowstick.name": "de glowstick",
+ "item.glowstick.names": [
+  "glowstick",
+  "de glowstick",
+  "lichtstaaf",
+  "de lichtstaaf"
+ ],
+ "item.glowstick.description": "Een groene lichtstaaf. Knak hem, en hij gloeit urenlang.",
+ "item.glowstick.here": "Een glowstick ligt in een schaaltje.",
+ "item.magnet.name": "de magneet",
+ "item.magnet.names": [
+  "magneet",
+  "de magneet",
+  "de grote magneet"
+ ],
+ "item.magnet.description": "Een grote hoefijzermagneet. Hij trekt alles van ijzer aan.",
+ "item.magnet.here": "Een grote magneet zit op de kassa.",
+ "item.trex.name": "de T. rex",
+ "item.trex.names": [
+  "t rex",
+  "de t rex",
+  "tyrannosaurus",
+  "de tyrannosaurus",
+  "dinosaurus",
+  "de dinosaurus",
+  "skelet",
+  "het skelet",
+  "rex"
+ ],
+ "item.trex.description": "De T. rex is wakker! Hij huppelt van de ene poot op de andere, kwispelt met zijn bottenstaart en snuffelt aan je. Hij lijkt op een heel grote puppy die wil spelen.",
+ "item.trex.here": "Het skelet van een T. rex torent boven de hal uit.",
+ "item.mummy.name": "de mummie",
+ "item.mummy.names": [
+  "mummie",
+  "de mummie",
+  "farao",
+  "de farao"
+ ],
+ "item.mummy.description": "De mummie wikkelt zichzelf af, verband na verband, en moppert. \"Drieduizend jaar in een kist,\" klaagt hij. \"Zo saai. En nu ga ik ook nog uit elkaar!\"",
+ "item.mummy.here": "Een mummie staat bij de sarcofaag.",
+ "item.vikings.name": "de Vikingen",
+ "item.vikings.names": [
+  "vikingen",
+  "de vikingen",
+  "viking",
+  "de viking",
+  "bemanning",
+  "de bemanning"
+ ],
+ "item.vikings.description": "De Vikingen zijn wakker en zoeken iets om te plunderen – jou. Maar ze zien er wat verdwaald uit. \"Welke kant is naar huis?\" mompelt er een. \"Ik dacht dat het die kant op was.\"",
+ "item.vikings.here": "Vikingen staan op het drakenschip.",
+ "item.waxworks.name": "de wassen beelden",
+ "item.waxworks.names": [
+  "wassen beelden",
+  "de wassen beelden",
+  "wassen beeld",
+  "beelden",
+  "de beelden"
+ ],
+ "item.waxworks.description": "De wassen beelden zijn wakker – en smelten onder de hete lampen! De neus van een koning hangt naar beneden. \"Help!\" roepen ze. \"Laat het ophouden!\"",
+ "item.waxworks.here": "De wassen beelden staan op hun rij.",
+ "item.caveman.name": "de holbewoner",
+ "item.caveman.names": [
+  "holbewoner",
+  "de holbewoner",
+  "neanderthaler",
+  "de neanderthaler"
+ ],
+ "item.caveman.description": "Een holbewoner met een knots, rillend in de hoek. Hij is niet boos – hij is bang in het donker, en hij zwaait met zijn knots naar alles wat beweegt.",
+ "item.caveman.here": "Een holbewoner zit ineengedoken bij de koude vuurplaats.",
+ "item.knights.name": "de ridders",
+ "item.knights.names": [
+  "ridders",
+  "de ridders",
+  "ridder",
+  "de ridder",
+  "harnassen",
+  "de harnassen"
+ ],
+ "item.knights.description": "De ridders hebben hun zwaarden voor de deur gekruist. \"Halt!\" zegt de eerste. \"Niemand komt erlangs zonder het wachtwoord – of de fanfare van de koning!\"",
+ "item.knights.here": "De ridders staan op een rij dwars voor de deur.",
+ "item.napoleon.name": "de keizer",
+ "item.napoleon.names": [
+  "keizer",
+  "de keizer",
+  "napoleon",
+  "het mannetje",
+  "generaal",
+  "de generaal"
+ ],
+ "item.napoleon.description": "De kleine keizer met de grote hoed is van plan het museum te veroveren. \"Eerst de kantine,\" zegt hij, \"dan de winkel. Dan de wereld!\" Hij laat je niet door zijn linies.",
+ "item.napoleon.here": "De kleine keizer staat op zijn kist.",
+ "item.astronaut.name": "de astronaut",
+ "item.astronaut.names": [
+  "astronaut",
+  "de astronaut",
+  "ruimtevaarder",
+  "de ruimtevaarder"
+ ],
+ "item.astronaut.description": "De astronaut is losgeraakt en zweeft weg, langzaam ronddraaiend. \"Houston, we hebben een probleem!\" Haar ijzeren laarzen zijn net buiten bereik – en de schakelaar van de deur ook.",
+ "item.astronaut.here": "Een astronaut zweeft onder het plafond.",
+ "item.tiger.name": "de sabeltandtijger",
+ "item.tiger.names": [
+  "sabeltandtijger",
+  "de sabeltandtijger",
+  "tijger",
+  "de tijger"
+ ],
+ "item.tiger.description": "De sabeltandtijger heeft honger. Heel veel honger. Hij heeft al tienduizend jaar honger, en hij kijkt naar je alsof je een tussendoortje bent.",
+ "item.tiger.here": "Een sabeltandtijger sluipt heen en weer voor de deur.",
+ "item.bees.name": "de bijen",
+ "item.bees.names": [
+  "bijen",
+  "de bijen",
+  "bij",
+  "bijenkorf",
+  "de bijenkorf",
+  "zwerm",
+  "de zwerm"
+ ],
+ "item.bees.description": "De bijen uit de modelkorf zijn wakker en zoemen in een grote, boze wolk voor de deur. Ze willen de weg naar huis gewezen worden.",
+ "item.bees.here": "Een zwerm bijen zoemt rond de korf.",
+ "item.octopus.name": "de octopus",
+ "item.octopus.names": [
+  "octopus",
+  "de octopus",
+  "inktvis",
+  "de inktvis"
+ ],
+ "item.octopus.description": "De octopus heeft uit zijn bassin gereikt en een arm om de deurklink geslagen. Met de andere zeven speelt hij – hij verveelt zich, en hij wil iets om vast te houden.",
+ "item.octopus.here": "De octopus zweeft in zijn bassin.",
+ "item.painting.name": "de dame op het schilderij",
+ "item.painting.names": [
+  "dame op het schilderij",
+  "de dame op het schilderij",
+  "schilderij",
+  "het schilderij",
+  "dame",
+  "de dame",
+  "mona"
+ ],
+ "item.painting.description": "De dame op het schilderij glimlacht al vijfhonderd jaar hetzelfde kleine glimlachje. \"Ik doe de deur niet open,\" zegt ze, \"tenzij je me aan het lachen maakt. Of iets voor me zingt.\"",
+ "item.painting.here": "De dame op het schilderij kijkt naar je.",
+ "item.engine.name": "de stoommachine",
+ "item.engine.names": [
+  "stoommachine",
+  "de stoommachine",
+  "machine",
+  "de machine"
+ ],
+ "item.engine.description": "De stoommachine is helemaal uit zichzelf gestart en wordt heter en heter. Stoom sist uit een scheur in een buis, recht voor de deur. Hij kan ontploffen!",
+ "item.engine.here": "De stoommachine puft en rammelt.",
+ "item.polarbear.name": "de ijsbeer",
+ "item.polarbear.names": [
+  "ijsbeer",
+  "de ijsbeer",
+  "beer",
+  "de beer"
+ ],
+ "item.polarbear.description": "De ijsbeer is wakker, veel te warm en heel chagrijnig. Hij blokkeert de laatste deur. \"Het is nooit koud in dit museum,\" bromt hij. \"Ik mis de sneeuw.\"",
+ "item.polarbear.here": "De ijsbeer zit bovenop de ijsberg.",
+ "exit.guardroom.entrance.names": [
+  "naar buiten",
+  "de deur",
+  "de haldeur"
+ ],
+ "exit.guardroom.entrance.here": "Een deur leidt naar de grote hal.",
+ "exit.guardroom.canteen.names": [
+  "de kantinedeur"
+ ],
+ "exit.guardroom.canteen.here": "Een deur leidt naar de kantine.",
+ "exit.guardroom.cloakroom.names": [
+  "de garderobedeur"
+ ],
+ "exit.guardroom.cloakroom.here": "Een deur leidt naar de garderobe.",
+ "exit.canteen.guardroom.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.canteen.guardroom.here": "De deur leidt terug naar de wachtkamer.",
+ "exit.cloakroom.guardroom.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.cloakroom.guardroom.here": "De deur leidt terug naar de wachtkamer.",
+ "exit.giftshop.entrance.names": [
+  "terug",
+  "naar buiten"
+ ],
+ "exit.giftshop.entrance.here": "De deur leidt terug naar de hal.",
+ "exit.entrance.guardroom.names": [
+  "terug"
+ ],
+ "exit.entrance.guardroom.here": "Een klein deurtje leidt terug naar de wachtkamer.",
+ "exit.entrance.egypt.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.entrance.egypt.here": "Een boog met een piramide leidt verder naar de Egypte-zaal.",
+ "exit.entrance.giftshop.names": [
+  "de winkeldeur"
+ ],
+ "exit.entrance.giftshop.here": "Een glazen deur leidt naar de museumwinkel.",
+ "exit.egypt.entrance.names": [
+  "terug"
+ ],
+ "exit.egypt.entrance.here": "De weg terug leidt naar de hal.",
+ "exit.egypt.vikinghall.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.egypt.vikinghall.here": "Een deur met uitgesneden draken leidt verder naar de Vikingzaal.",
+ "exit.vikinghall.egypt.names": [
+  "terug"
+ ],
+ "exit.vikinghall.egypt.here": "De weg terug leidt naar de Egypte-zaal.",
+ "exit.vikinghall.wax.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.vikinghall.wax.here": "Een rood gordijn leidt verder naar het wassenbeeldenmuseum.",
+ "exit.wax.vikinghall.names": [
+  "terug"
+ ],
+ "exit.wax.vikinghall.here": "De weg terug leidt naar de Vikingzaal.",
+ "exit.wax.stoneage.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.wax.stoneage.here": "Een rotsopening leidt verder een donkere grot in.",
+ "exit.stoneage.wax.names": [
+  "terug"
+ ],
+ "exit.stoneage.wax.here": "De weg terug leidt naar het wassenbeeldenmuseum.",
+ "exit.stoneage.knighthall.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.stoneage.knighthall.here": "Een kasteelpoort leidt verder naar de ridderzaal.",
+ "exit.knighthall.stoneage.names": [
+  "terug"
+ ],
+ "exit.knighthall.stoneage.here": "De weg terug leidt naar de grot.",
+ "exit.knighthall.napoleonhall.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.knighthall.napoleonhall.here": "Een deur met gouden adelaars leidt verder naar de zaal van de keizer.",
+ "exit.napoleonhall.knighthall.names": [
+  "terug"
+ ],
+ "exit.napoleonhall.knighthall.here": "De weg terug leidt naar de ridderzaal.",
+ "exit.napoleonhall.space.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.napoleonhall.space.here": "Een rond luik leidt verder naar de ruimtevaartzaal.",
+ "exit.space.napoleonhall.names": [
+  "terug"
+ ],
+ "exit.space.napoleonhall.here": "De weg terug leidt naar de zaal van de keizer.",
+ "exit.space.tigerhall.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.space.tigerhall.here": "Een berijpte deur leidt verder naar de ijstijdzaal.",
+ "exit.tigerhall.space.names": [
+  "terug"
+ ],
+ "exit.tigerhall.space.here": "De weg terug leidt naar de ruimtevaartzaal.",
+ "exit.tigerhall.insects.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.tigerhall.insects.here": "Een deur met een lieveheersbeestje leidt verder naar de insectenzaal.",
+ "exit.insects.tigerhall.names": [
+  "terug"
+ ],
+ "exit.insects.tigerhall.here": "De weg terug leidt naar de ijstijdzaal.",
+ "exit.insects.aquarium.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.insects.aquarium.here": "Een blauwe deur leidt verder naar het aquarium.",
+ "exit.aquarium.insects.names": [
+  "terug"
+ ],
+ "exit.aquarium.insects.here": "De weg terug leidt naar de insectenzaal.",
+ "exit.aquarium.gallery.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.aquarium.gallery.here": "Een gouden deur leidt verder naar de schilderijenzaal.",
+ "exit.gallery.aquarium.names": [
+  "terug"
+ ],
+ "exit.gallery.aquarium.here": "De weg terug leidt naar het aquarium.",
+ "exit.gallery.machines.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.gallery.machines.here": "Een ijzeren deur leidt verder naar de machinehal.",
+ "exit.machines.gallery.names": [
+  "terug"
+ ],
+ "exit.machines.gallery.here": "De weg terug leidt naar de schilderijenzaal.",
+ "exit.machines.polar.names": [
+  "verder",
+  "vooruit",
+  "volgende zaal",
+  "de volgende zaal"
+ ],
+ "exit.machines.polar.here": "Een witte deur leidt verder naar de poolzaal.",
+ "exit.polar.machines.names": [
+  "terug"
+ ],
+ "exit.polar.machines.here": "De weg terug leidt naar de machinehal.",
+ "exit.polar.office.names": [
+  "verder",
+  "vooruit",
+  "de laatste deur",
+  "de deur van de directeur"
+ ],
+ "exit.polar.office.here": "De laatste deur, met een koperen bordje, leidt naar het kantoor van de directeur.",
+ "flag.entrance:trex_calm": "De T. rex ligt opgerold als een hond, blij en moe.",
+ "flag.egypt:mummy_calm": "De mummie rust stil in zijn sarcofaag.",
+ "flag.vikinghall:vikings_calm": "De Vikingen zijn druk en vrolijk op hun schip.",
+ "flag.wax:waxworks_calm": "De wassen beelden staan koel en stil op hun rij.",
+ "flag.stoneage:caveman_calm": "De holbewoner is nu rustig.",
+ "flag.knighthall:knights_calm": "De zwaarden van de ridders zijn omlaag.",
+ "flag.napoleonhall:napoleon_calm": "De keizer is druk met zijn plannen.",
+ "flag.space:astronaut_calm": "De astronaut staat veilig op de vloer.",
+ "flag.tigerhall:tiger_calm": "De tijger spint op de vloer.",
+ "flag.insects:bees_calm": "De bijen zoemen zacht in hun korf.",
+ "flag.aquarium:octopus_calm": "De octopus speelt vrolijk in zijn bassin.",
+ "flag.gallery:painting_calm": "De dame op het schilderij glimlacht breed.",
+ "flag.machines:engine_calm": "De stoommachine is stil en koel.",
+ "flag.polar:polarbear_calm": "De ijsbeer slaapt op zijn ijsberg.",
+ "say.astronaut_blocks": "De astronaut zweeft precies boven de schakelaar van de deur. Jij kunt er niet bij, en zij kan niet naar beneden.",
+ "say.astronaut_fail": "Het zweeft weg, buiten bereik – en de astronaut ook, die je onderweg tegen je hoofd stoot. Duizelig wankel je terug.",
+ "say.astronaut_magnet": "Je houdt de grote magneet omhoog. Klink! De ijzeren laarzen van de astronaut worden naar beneden getrokken, en ze landt met een plof op de vloer. \"Een kleine stap,\" zegt ze, en ze doet de deur voor je open.",
+ "say.astronaut_rope": "Je gooit het touw omhoog naar de astronaut. Ze vangt het, en je trekt haar voorzichtig naar beneden. \"Bedankt, grondcontrole!\" Ze klikt haar laarzen aan de vloer vast en doet de deur voor je open.",
+ "say.bees_blocks": "De boze bijen zoemen in een dichte wolk voor de deur. Je komt er niet door.",
+ "say.bees_fail": "Dat vinden de bijen helemaal niet leuk. Bzzzz! De hele wolk komt achter je aan, en je rent terug, zwaaiend met je armen.",
+ "say.bees_scarf": "Je zwaait langzaam met de lange sjaal, heen en weer als een vlag. De bijen volgen hem – helemaal terug hun korf in. Zoem... zoem... stil.",
+ "say.bees_whistle": "Je blaast op het fluitje – één lange toon. De bijen hangen stil in de lucht, draaien om en vliegen in een keurige rij naar huis, de korf in, als een schoolklas na de bel.",
+ "say.cave_dark": "De grot is pikdonker. Zonder licht ga je er niet in.",
+ "say.caveman_blocks": "De holbewoner zwaait met zijn knots naar elke schaduw. Je komt niet langs hem.",
+ "say.caveman_fail": "De holbewoner weet niet wat dat is – en wat hij niet kent, daar slaat hij op. Bonk! Je rent de grot weer uit.",
+ "say.caveman_glowstick": "Je knakt de glowstick, en hij gloeit groen. De ogen van de holbewoner worden groot. \"Ooh!\" Hij pakt hem, houdt hem dicht bij zich en glimlacht. Met een eigen lichtje is hij niet meer bang.",
+ "say.caveman_harmonica": "Je speelt een zacht deuntje op de mondharmonica. De holbewoner stopt met zwaaien, luistert en gaat langzaam zitten. Aan het eind van het deuntje snurkt hij bij de koude vuurplaats.",
+ "say.engine_blocks": "Hete stoom sist uit de gescheurde buis, recht voor de deur langs. Je komt er niet langs.",
+ "say.engine_fail": "De machine sist en rammelt en blaast een wolk roet in je gezicht. Hoestend ren je terug.",
+ "say.engine_gum": "Je kauwt de kauwgom en plakt hem over de scheur in de buis. Het sissen houdt op. De machine puft, gaat langzamer en stopt met een tevreden zucht.",
+ "say.engine_ice": "Je gooit de ijsblokjes in de machine. Sssss! Een grote stoomwolk, en de machine koelt af, gaat langzamer en stopt.",
+ "say.flashlight_no": "Je schijnt er met de zaklamp op. Het knippert, maar verder gebeurt er niets. Houd de zaklamp maar – die heb je nog nodig.",
+ "say.hint_astronaut": "De astronaut zweeft weg. Haal haar naar beneden.",
+ "say.hint_astronaut_2": "Gebruik het touw of de magneet op de astronaut.",
+ "say.hint_bees": "De bijen willen de weg naar huis gewezen worden.",
+ "say.hint_bees_2": "Gebruik de sjaal of het fluitje op de bijen.",
+ "say.hint_caveman": "De holbewoner is bang in het donker – of hij moet tot rust komen.",
+ "say.hint_caveman_2": "Gebruik de glowstick of de mondharmonica op de holbewoner.",
+ "say.hint_engine": "De machine is te heet, en er lekt stoom uit een scheur.",
+ "say.hint_engine_2": "Gebruik de kauwgom of de ijsblokjes op de stoommachine.",
+ "say.hint_flashlight": "Pak de zaklamp – en kijk in de doos met gevonden voorwerpen, in de kantine, in de garderobe en in de museumwinkel. Je hebt veel dingen nodig.",
+ "say.hint_knights": "De ridders willen een wachtwoord – of de fanfare van de koning.",
+ "say.hint_knights_2": "Gebruik de museumgids of de trompet op de ridders.",
+ "say.hint_mummy": "De mummie verveelt zich, en hij valt uit elkaar.",
+ "say.hint_mummy_2": "Gebruik de bol wol of het stripboek op de mummie.",
+ "say.hint_napoleon": "De keizer wil zijn verovering plannen – of winnen.",
+ "say.hint_napoleon_2": "Gebruik de plattegrond of het witte vlaggetje op de keizer.",
+ "say.hint_octopus": "De octopus verveelt zich en wil iets om vast te houden.",
+ "say.hint_octopus_2": "Gebruik de badeend of de sneeuwbol op de octopus.",
+ "say.hint_onward": "Ga verder naar de volgende zaal.",
+ "say.hint_painting": "De dame op het schilderij wil lachen – of een liedje horen.",
+ "say.hint_painting_2": "Gebruik het stripboek of de mondharmonica op het schilderij.",
+ "say.hint_polarbear": "De ijsbeer mist de sneeuw.",
+ "say.hint_polarbear_2": "Gebruik de sneeuwbol of de ijsblokjes op de ijsbeer.",
+ "say.hint_start": "Lees het briefje van de directeur op het bureau.",
+ "say.hint_tiger": "De tijger heeft honger.",
+ "say.hint_tiger_2": "Gebruik de boterham of het hondenkoekje op de tijger.",
+ "say.hint_trex": "De T. rex wil alleen maar spelen. Waar rent een puppy graag achteraan?",
+ "say.hint_trex_2": "Gebruik het bot of de bal op de T. rex.",
+ "say.hint_vikings": "De Vikingen zijn verdwaald. Ze moeten de weg vinden.",
+ "say.hint_vikings_2": "Gebruik het kompas of de plattegrond op de Vikingen.",
+ "say.hint_waxworks": "De wassen beelden smelten onder de hete lampen.",
+ "say.hint_waxworks_2": "Gebruik de ijsblokjes of de paraplu op de wassen beelden.",
+ "say.knights_blocks": "\"Halt!\" zeggen de ridders, en ze kruisen hun zwaarden. \"Niemand komt erlangs!\"",
+ "say.knights_fail": "\"Dat is het wachtwoord niet!\" roepen de ridders, en ze komen rammelend achter je aan. Je rent zo snel als je kunt terug.",
+ "say.knights_guidebook": "Je leest voor uit de museumgids: \"Excalibur!\" De ridders laten meteen hun zwaarden zakken. \"Ga je gang, vriend,\" zegt de eerste, en ze stappen terug tegen de muur.",
+ "say.knights_trumpet": "Je blaast op de speelgoedtrompet: ta-ta-taaa! De ridders springen in de houding. \"De fanfare van de koning!\" Ze marcheren in een keurige rij weg om de koning te zoeken.",
+ "say.lostbox_look": "In de doos met gevonden voorwerpen: een stripboek, een kompas en een mondharmonica. Pak wat je wilt – niemand is ze komen halen.",
+ "say.mummy_blocks": "De mummie staat in de weg, mopperend en verband achter zich aan slepend. Hij laat je er niet langs.",
+ "say.mummy_comic": "Je geeft de mummie het stripboek. Hij begint te lezen – en lacht, een droge, stoffige lach. \"Een kat die piraat wil worden!\" Hij gaat lezend in zijn sarcofaag zitten en vergeet jou helemaal.",
+ "say.mummy_fail": "De mummie bekijkt het, snuffelt en gooit het over zijn schouder. \"Saai!\" Hij komt met uitgestrekte armen achter je aan, en je rent terug waar je vandaan kwam.",
+ "say.mummy_yarn": "Je geeft de mummie de bol wol. \"O! Precies wat ik nodig had!\" Hij wikkelt zichzelf weer in, netjes en strak, en gaat nog duizend jaar in zijn sarcofaag liggen.",
+ "say.napoleon_blocks": "\"Niemand komt door mijn linies!\" zegt de kleine keizer. Zijn tinnen soldaatjes versperren de deur.",
+ "say.napoleon_fail": "\"Een aanval!\" roept de keizer. \"Chargeren!\" Zijn soldaten jagen je terug waar je vandaan kwam.",
+ "say.napoleon_flag": "Je zwaait met het witte vlaggetje. \"Je geeft je over? Uitstekend!\" De keizer is zo blij met zijn overwinning dat hij je als eregast doorwuift.",
+ "say.napoleon_map": "Je geeft de keizer de plattegrond. Zijn ogen lichten op. \"Een kaart van het hele museum!\" Hij gaat op zijn kist zitten om zijn veldtocht te plannen – en hij plant tot de ochtend.",
+ "say.note_read": "\"Beste nieuwe nachtwaker. De dingen in dit museum worden 's nachts een beetje... levendig. Haal mijn kantoor voor de ochtend, en de baan is van jou. Elke tentoonstelling wil iets – zoek wat haar kalmeert. En onthoud: wat je weggeeft, krijg je niet terug. Succes! De directeur.\"",
+ "say.octopus_blocks": "De octopus houdt de deurklink stevig vast. Hij laat niet los.",
+ "say.octopus_duck": "Je geeft de octopus de badeend. Hij knijpt erin – piep! – en knijpt nog eens, verrukt. Hij laat de deurklink los om met zijn nieuwe speelgoed te spelen.",
+ "say.octopus_fail": "De octopus grijpt het, laat het vallen en spuit inkt over je heen. Spat! Verblind tast je de weg terug.",
+ "say.octopus_snowglobe": "Je geeft de octopus de sneeuwbol. Hij schudt hem met drie armen en kijkt betoverd naar de vallende sneeuw. Hij laat de deurklink los zonder het te merken.",
+ "say.painting_blocks": "\"Niet voordat je me aan het lachen maakt,\" zegt de dame op het schilderij. \"Of zingt.\" De deur blijft dicht.",
+ "say.painting_comic": "Je houdt het stripboek omhoog zodat de dame kan lezen. Bladzijde na bladzijde wordt haar glimlachje groter – tot ze in lachen uitbarst. \"Een piratenkat! O, vijfhonderd jaar, en eindelijk een grap!\" De deur klikt open.",
+ "say.painting_fail": "De dame op het schilderij houdt op met glimlachen. \"Wat saai,\" zegt ze, en alle schilderijen in de zaal beginnen tegen je te schreeuwen. Je rent terug met je handen over je oren.",
+ "say.painting_harmonica": "Je speelt de dame een deuntje voor op de mondharmonica. Ze sluit haar ogen en neuriet mee. \"Wat mooi. Niemand heeft in vijfhonderd jaar voor me gezongen.\" De deur klikt open.",
+ "say.polarbear_blocks": "De chagrijnige ijsbeer zit voor de laatste deur. Hij bromt als je dichterbij komt.",
+ "say.polarbear_fail": "De ijsbeer brult – dat is helemaal niet koud! Hij jaagt je helemaal terug.",
+ "say.polarbear_ice": "Je giet de ijsblokjes over de kop van de ijsbeer. \"Ahh! Koud! Heerlijk!\" Hij rolt over de gipsen ijsberg, eindelijk blij, en laat je erlangs.",
+ "say.polarbear_snowglobe": "Je geeft de ijsbeer de sneeuwbol. Hij schudt hem en kijkt naar het beertje in de sneeuw. \"Thuis,\" fluistert hij, en hij knuffelt de bol en valt glimlachend in slaap.",
+ "say.radio_1": "De portofoon kraakt. \"Met de oude Bertha, de dagwaker. Houd je zaklamp bij de hand, groentje.\"",
+ "say.radio_2": "\"Onthoud,\" kraakt de portofoon, \"elke tentoonstelling wil iets. En er is nooit genoeg voor iedereen.\"",
+ "say.radio_3": "\"Pas op voor de T. rex,\" zegt de portofoon. \"Eigenlijk is hij gewoon een grote puppy.\"",
+ "say.radio_4": "\"De museumwinkel heeft allerlei handige rommel,\" kraakt de portofoon. \"Zeg niet tegen de directeur dat ik dat zei.\"",
+ "say.radio_5": "\"Als het misgaat, rennen,\" zegt de portofoon. \"Maar je hebt maar drie kansen. Dan gooien ze je eruit.\"",
+ "say.tiger_biscuit": "Je geeft de tijger het hondenkoekje. Hij knabbelt het op, spint en rolt op zijn rug. Wie had gedacht dat sabeltandtijgers van hondenkoekjes hielden?",
+ "say.tiger_blocks": "De sabeltandtijger loopt heen en weer voor de deur en likt zijn lippen. Dat kun je beter niet proberen.",
+ "say.tiger_fail": "De tijger snuffelt eraan en gromt – dat is geen eten! Hij springt, en je rent sneller terug dan je ooit gerend hebt.",
+ "say.tiger_sandwich": "Je gooit de boterham. De tijger schrokt hem in één hap op, likt zijn snorharen en gaat spinnend liggen als een heel grote kat.",
+ "say.trex_ball": "Je gooit de bal. Boing, boing! De T. rex jaagt hem door de hele hal, vangt hem en gaat moe en blij liggen, met de bal tussen zijn tanden. De weg is vrij.",
+ "say.trex_blocks": "De T. rex huppelt voor de boog en kwispelt met zijn staart. Hij laat je er niet langs – hij wil eerst spelen!",
+ "say.trex_bone": "Je gooit het soepbot. De T. rex rent er met een blij gebrul dwars door de hal achteraan, brengt het terug – en gaat dan liggen als een hond, knagend. De weg is vrij.",
+ "say.trex_fail": "De T. rex snuffelt eraan, hapt het weg – en wil meer! Hij zit je met een blij gebrul achterna, en je rent helemaal terug.",
+ "say.vikings_blocks": "De Vikingen heffen hun schilden en schreeuwen. Je komt niet langs het drakenschip.",
+ "say.vikings_compass": "Je geeft het Vikinghoofd het kompas. Hij staart naar de naald. \"Noord! Thuis is in het noorden!\" De Vikingen juichen, springen in hun schip en beginnen te roeien – op de plek, vrolijk, de rest van de nacht.",
+ "say.vikings_fail": "De Vikingen grijpen het. \"Buit!\" roepen ze – en willen meer. Ze jagen je terug met bonkende schilden.",
+ "say.vikings_map": "Je laat de Vikingen de plattegrond zien. \"Kijk – de zee is die kant op,\" zeg je, wijzend naar het aquarium. De Vikingen juichen en gaan zitten om een lange reis te plannen. Ze plannen de hele nacht.",
+ "say.waxworks_blocks": "De wassen beelden druipen over de hele vloer voor het gordijn. Het is te glad om erlangs te komen.",
+ "say.waxworks_fail": "Het helpt geen zier – en nu zijn de hete, plakkerige wassen beelden boos op je. Ze komen druipend achter je aan, en je glijdt en glibbert helemaal terug.",
+ "say.waxworks_ice": "Je deelt de ijsblokjes uit. De wassen beelden houden ze tegen hun gezicht en zuchten opgelucht. Neuzen worden stevig, kinnen houden op met glijden. Ze gaan weer op hun rij staan, koel en dankbaar.",
+ "say.waxworks_umbrella": "Je klapt de paraplu open tussen de lampen en de wassen beelden. In de schaduw koelen ze meteen af. \"Ah, dat is beter,\" zegt de koning, en hij zet zijn neus recht."
+}

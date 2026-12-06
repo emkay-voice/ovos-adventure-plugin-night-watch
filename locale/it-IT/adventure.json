@@ -1,0 +1,899 @@
+{
+ "title": "La Guardia Notturna",
+ "names": [
+  "la guardia notturna",
+  "guardia notturna",
+  "una notte al museo",
+  "notte al museo",
+  "il museo"
+ ],
+ "about": "La tua prima notte come guardiana notturna del museo – e a mezzanotte i reperti si svegliano. Attraversa tutte e quattordici le sale fino all'ufficio della direttrice prima del mattino, con la cosa giusta per ognuno di loro.",
+ "intro": [
+  "È la tua prima notte come guardiana notturna del Grande Museo. La direttrice è tornata a casa, le porte sono chiuse a chiave e le sale sono buie e silenziose.",
+  "Poi l'orologio batte la mezzanotte. Da qualche parte un osso tintinna. Da qualche parte un tamburo comincia a suonare. Il museo si sta svegliando.",
+  "Sulla scrivania della guardiola c'è un biglietto della direttrice, e la radio sulla parete gracchia."
+ ],
+ "win": [
+  "Spingi la porta dell'ufficio della direttrice proprio mentre il primo raggio di sole entra dalla finestra. Dietro di te, quattordici sale tornano silenziose: il T. rex si acciambella, la mummia sbadiglia, l'orso polare sogna il ghiaccio.",
+  "Sulla scrivania ci sono una chiave appesa a un nastro e un biglietto: «Benvenuta nella guardia notturna. Il posto è tuo.» La radio gracchia un'ultima volta: «Brava, novellina. Stessa ora domani?»"
+ ],
+ "lose": [
+  "Era la tua ultima possibilità. I reperti ti inseguono fino fuori dal museo e chiudono la porta a chiave dietro di te. Fuori, sui gradini, sorge il sole. Magari un'altra notte."
+ ],
+ "room.guardroom.name": "la guardiola",
+ "room.guardroom.names": [
+  "guardiola",
+  "la guardiola",
+  "la stanza delle guardie",
+  "il posto di guardia",
+  "stanza delle guardie",
+  "posto di guardia"
+ ],
+ "room.guardroom.description": "La guardiola: una stanzetta con una scrivania, una sedia, una fila di schermi e una radio sulla parete. In un angolo c'è la scatola degli oggetti smarriti.",
+ "room.canteen.name": "la mensa",
+ "room.canteen.names": [
+  "mensa",
+  "la mensa",
+  "la cucina",
+  "il bar",
+  "cucina",
+  "bar"
+ ],
+ "room.canteen.description": "La mensa del personale. Un frigorifero ronza, un congelatore brina, e qualcuno ha dimenticato il pranzo sul tavolo.",
+ "room.cloakroom.name": "il guardaroba",
+ "room.cloakroom.names": [
+  "guardaroba",
+  "il guardaroba"
+ ],
+ "room.cloakroom.description": "Il guardaroba, pieno di cose che la gente ha dimenticato: cappotti, cappelli, un ombrello, mezza sciarpa.",
+ "room.giftshop.name": "il negozio",
+ "room.giftshop.names": [
+  "negozio",
+  "il negozio",
+  "il negozio del museo",
+  "il negozio di souvenir",
+  "negozio del museo",
+  "negozio di souvenir"
+ ],
+ "room.giftshop.description": "Il negozio del museo. Scaffali di giocattoli, souvenir e cose che non servono a nessuno – stanotte, forse a te sì.",
+ "room.office.name": "l'ufficio della direttrice",
+ "room.office.names": [
+  "ufficio della direttrice",
+  "l'ufficio della direttrice",
+  "l'ufficio",
+  "ufficio"
+ ],
+ "room.office.description": "L'ufficio della direttrice.",
+ "room.entrance.name": "l'atrio",
+ "room.entrance.names": [
+  "atrio",
+  "l'atrio",
+  "l'ingresso",
+  "la sala dei dinosauri",
+  "il grande atrio",
+  "ingresso",
+  "sala dei dinosauri",
+  "grande atrio"
+ ],
+ "room.entrance.description": "Il grande atrio d'ingresso, con il pavimento di marmo e la biglietteria. Al centro, sotto la cupola, c'è lo scheletro di un Tirannosauro.",
+ "room.egypt.name": "la sala egizia",
+ "room.egypt.names": [
+  "sala egizia",
+  "la sala egizia",
+  "l'egitto",
+  "la sala delle piramidi",
+  "egitto",
+  "sala delle piramidi"
+ ],
+ "room.egypt.description": "La sala egizia, calda e sabbiosa, con le pareti dipinte e un sarcofago di pietra con il coperchio spostato di lato.",
+ "room.vikinghall.name": "la sala dei vichinghi",
+ "room.vikinghall.names": [
+  "sala dei vichinghi",
+  "la sala dei vichinghi",
+  "la sala vichinga",
+  "sala vichinga"
+ ],
+ "room.vikinghall.description": "La sala dei vichinghi. Una nave lunga con una testa di drago riempie la stanza, e scudi rotondi pendono lungo il fianco.",
+ "room.wax.name": "il museo delle cere",
+ "room.wax.names": [
+  "museo delle cere",
+  "il museo delle cere",
+  "la sala delle cere",
+  "sala delle cere"
+ ],
+ "room.wax.description": "La sala delle statue di cera: re, cantanti, scienziati e calciatori, così realistici da fare paura. Grosse lampade li illuminano.",
+ "room.stoneage.name": "la grotta preistorica",
+ "room.stoneage.names": [
+  "grotta preistorica",
+  "la grotta preistorica",
+  "la grotta",
+  "la sala preistorica",
+  "grotta",
+  "sala preistorica"
+ ],
+ "room.stoneage.description": "Una grotta costruita dentro il museo, con pitture di bisonti e mammut sulle pareti di roccia e un focolare senza fuoco.",
+ "room.knighthall.name": "la sala dei cavalieri",
+ "room.knighthall.names": [
+  "sala dei cavalieri",
+  "la sala dei cavalieri",
+  "la sala delle armature",
+  "sala delle armature"
+ ],
+ "room.knighthall.description": "La sala dei cavalieri, con stendardi, spade alle pareti e armature in una lunga fila.",
+ "room.napoleonhall.name": "la sala dell'imperatore",
+ "room.napoleonhall.names": [
+  "sala dell'imperatore",
+  "la sala dell'imperatore",
+  "la sala di napoleone",
+  "la sala della storia",
+  "sala di napoleone",
+  "sala della storia"
+ ],
+ "room.napoleonhall.description": "Una sala di vecchie carte, cannoni e uniformi. Un ometto con un grande cappello sta in piedi su una cassa di legno in fondo.",
+ "room.space.name": "la sala dello spazio",
+ "room.space.names": [
+  "sala dello spazio",
+  "la sala dello spazio",
+  "lo spazio",
+  "la sala dei razzi",
+  "spazio",
+  "sala dei razzi"
+ ],
+ "room.space.description": "La sala dello spazio: un razzo, una roccia lunare e un cielo pieno di stelle dipinte. È tutto silenzioso – tranne l'astronauta.",
+ "room.tigerhall.name": "la sala dell'era glaciale",
+ "room.tigerhall.names": [
+  "sala dell'era glaciale",
+  "la sala dell'era glaciale",
+  "la sala della tigre",
+  "la sala glaciale",
+  "sala della tigre",
+  "sala glaciale"
+ ],
+ "room.tigerhall.description": "La sala dell'era glaciale, con un mammut lanoso, un bradipo gigante – e una tigre dai denti a sciabola che si lecca i baffi.",
+ "room.insects.name": "la sala degli insetti",
+ "room.insects.names": [
+  "sala degli insetti",
+  "la sala degli insetti",
+  "gli insetti",
+  "la sala delle api",
+  "insetti",
+  "sala delle api"
+ ],
+ "room.insects.description": "La sala degli insetti: vetrine di coleotteri e farfalle, e al centro un enorme modello di alveare. Ronza.",
+ "room.aquarium.name": "l'acquario",
+ "room.aquarium.names": [
+  "acquario",
+  "l'acquario",
+  "la sala del mare",
+  "la sala dei pesci",
+  "sala del mare",
+  "sala dei pesci"
+ ],
+ "room.aquarium.description": "L'acquario, blu e verde e pieno di bolle. Nella vasca più grande vive un polpo.",
+ "room.gallery.name": "la pinacoteca",
+ "room.gallery.names": [
+  "pinacoteca",
+  "la pinacoteca",
+  "la galleria",
+  "la sala dei quadri",
+  "galleria",
+  "sala dei quadri"
+ ],
+ "room.gallery.description": "La pinacoteca, con quadri in cornici dorate. Una dama in un quadro accanto alla porta ti osserva con un sorriso misterioso.",
+ "room.machines.name": "la sala delle macchine",
+ "room.machines.names": [
+  "sala delle macchine",
+  "la sala delle macchine",
+  "le macchine",
+  "la sala del vapore",
+  "macchine",
+  "sala del vapore"
+ ],
+ "room.machines.description": "La vecchia sala delle macchine, piena di ruote, pistoni e tubi. Al centro c'è un'enorme macchina a vapore.",
+ "room.polar.name": "la sala polare",
+ "room.polar.names": [
+  "sala polare",
+  "la sala polare",
+  "la sala artica",
+  "la sala del ghiaccio",
+  "sala artica",
+  "sala del ghiaccio"
+ ],
+ "room.polar.description": "La sala polare, tutta bianca e azzurra, con un iceberg di gesso e un orso polare in cima.",
+ "item.flashlight.name": "la torcia",
+ "item.flashlight.names": [
+  "torcia",
+  "la torcia",
+  "lampada",
+  "la lampada",
+  "pila",
+  "la pila"
+ ],
+ "item.flashlight.description": "La tua torcia da guardiana. Potente, e utile nei posti bui.",
+ "item.flashlight.here": "Una torcia è sulla scrivania.",
+ "item.whistle.name": "il fischietto",
+ "item.whistle.names": [
+  "fischietto",
+  "il fischietto"
+ ],
+ "item.whistle.description": "Un fischietto da guardia lucido. È fortissimo.",
+ "item.whistle.here": "Un fischietto è appeso a un gancio.",
+ "item.lostbox.name": "la scatola degli oggetti smarriti",
+ "item.lostbox.names": [
+  "scatola degli oggetti smarriti",
+  "la scatola degli oggetti smarriti",
+  "oggetti smarriti",
+  "la scatola",
+  "scatola"
+ ],
+ "item.lostbox.description": "Una scatola di cose dimenticate dai visitatori.",
+ "item.comic.name": "il fumetto",
+ "item.comic.names": [
+  "fumetto",
+  "il fumetto",
+  "giornalino",
+  "il giornalino"
+ ],
+ "item.comic.description": "Un fumetto su un gatto che vuole diventare pirata. È divertentissimo.",
+ "item.comic.here": "Un fumetto è nella scatola degli oggetti smarriti.",
+ "item.compass.name": "la bussola",
+ "item.compass.names": [
+  "bussola",
+  "la bussola"
+ ],
+ "item.compass.description": "Una vecchia bussola d'ottone. L'ago indica sempre il nord.",
+ "item.compass.here": "Una bussola è nella scatola degli oggetti smarriti.",
+ "item.harmonica.name": "l'armonica",
+ "item.harmonica.names": [
+  "armonica",
+  "l'armonica",
+  "armonica a bocca",
+  "l'armonica a bocca"
+ ],
+ "item.harmonica.description": "Una piccola armonica a bocca. Suona una melodia dolce e sonnolenta.",
+ "item.harmonica.here": "Un'armonica è nella scatola degli oggetti smarriti.",
+ "item.director_note.name": "il biglietto della direttrice",
+ "item.director_note.names": [
+  "biglietto della direttrice",
+  "il biglietto della direttrice",
+  "il biglietto",
+  "biglietto",
+  "la lettera",
+  "lettera"
+ ],
+ "item.director_note.description": "Un biglietto scritto con calligrafia ordinata.",
+ "item.director_note.here": "Un biglietto della direttrice è sulla scrivania.",
+ "item.sandwich.name": "il panino",
+ "item.sandwich.names": [
+  "panino",
+  "il panino",
+  "il pranzo",
+  "tramezzino",
+  "il tramezzino",
+  "pranzo"
+ ],
+ "item.sandwich.description": "Un grosso panino al prosciutto. Il pranzo di qualcuno.",
+ "item.sandwich.here": "Il panino dimenticato di qualcuno è sul tavolo.",
+ "item.biscuit.name": "il biscotto per cani",
+ "item.biscuit.names": [
+  "biscotto per cani",
+  "il biscotto per cani",
+  "biscotto",
+  "il biscotto"
+ ],
+ "item.biscuit.description": "Un biscotto per cani a forma di osso. Per il cane da guardia del museo, andato in pensione anni fa.",
+ "item.biscuit.here": "Un pacco di biscotti per cani è sullo scaffale.",
+ "item.ice.name": "i cubetti di ghiaccio",
+ "item.ice.names": [
+  "cubetti di ghiaccio",
+  "i cubetti di ghiaccio",
+  "cubetti",
+  "i cubetti",
+  "ghiaccio",
+  "il ghiaccio"
+ ],
+ "item.ice.description": "Un sacchetto di cubetti di ghiaccio. Freddo, freddo, freddo.",
+ "item.ice.here": "Un sacchetto di cubetti di ghiaccio è nel congelatore.",
+ "item.gum.name": "la gomma da masticare",
+ "item.gum.names": [
+  "gomma da masticare",
+  "la gomma da masticare",
+  "gomma",
+  "la gomma",
+  "chewing gum"
+ ],
+ "item.gum.description": "Un pacchetto di gomme da masticare. Molto appiccicose una volta masticate.",
+ "item.gum.here": "Un pacchetto di gomme da masticare è vicino alla cassa.",
+ "item.bone.name": "l'osso da brodo",
+ "item.bone.names": [
+  "osso da brodo",
+  "l'osso da brodo",
+  "osso",
+  "l'osso"
+ ],
+ "item.bone.description": "Un grosso osso da brodo dalla pentola della cuoca.",
+ "item.bone.here": "Un grosso osso da brodo è vicino ai fornelli.",
+ "item.umbrella.name": "l'ombrello",
+ "item.umbrella.names": [
+  "ombrello",
+  "l'ombrello"
+ ],
+ "item.umbrella.description": "Un grande ombrello nero. Si apre con un fruscio.",
+ "item.umbrella.here": "Un ombrello è appoggiato nell'angolo.",
+ "item.scarf.name": "la sciarpa",
+ "item.scarf.names": [
+  "sciarpa",
+  "la sciarpa",
+  "la sciarpa lunga",
+  "sciarpa lunga"
+ ],
+ "item.scarf.description": "Una sciarpa lunga, morbida, a righe.",
+ "item.scarf.here": "Una lunga sciarpa è appesa a un attaccapanni.",
+ "item.yarn.name": "il gomitolo di lana",
+ "item.yarn.names": [
+  "gomitolo di lana",
+  "il gomitolo di lana",
+  "gomitolo",
+  "il gomitolo",
+  "lana",
+  "la lana"
+ ],
+ "item.yarn.description": "Un grosso gomitolo di lana bianca. Qualcuno stava lavorando a maglia.",
+ "item.yarn.here": "Un gomitolo di lana è sul bancone.",
+ "item.rope.name": "la corda",
+ "item.rope.names": [
+  "corda",
+  "la corda",
+  "la corda lunga",
+  "corda lunga"
+ ],
+ "item.rope.description": "Una corda lunga e robusta.",
+ "item.rope.here": "Un rotolo di corda è appeso a un gancio.",
+ "item.map.name": "la piantina",
+ "item.map.names": [
+  "piantina",
+  "la piantina",
+  "mappa",
+  "la mappa",
+  "la piantina del museo",
+  "piantina del museo"
+ ],
+ "item.map.description": "Una piantina di tutto il museo, con una piccola croce: «Voi siete qui.»",
+ "item.map.here": "Una piantina del museo è sulla biglietteria.",
+ "item.guidebook.name": "la guida",
+ "item.guidebook.names": [
+  "guida",
+  "la guida",
+  "la guida del museo",
+  "il libro",
+  "libro",
+  "guida del museo"
+ ],
+ "item.guidebook.description": "La guida del museo. Alla pagina dei cavalieri, qualcuno ha sottolineato una parola: «Excalibur».",
+ "item.guidebook.here": "Una guida del museo è sulla biglietteria.",
+ "item.ball.name": "la palla",
+ "item.ball.names": [
+  "palla",
+  "la palla",
+  "pallina",
+  "la pallina",
+  "palla di gomma"
+ ],
+ "item.ball.description": "Una pallina rimbalzante rossa.",
+ "item.ball.here": "Una palla di gomma è in un cesto.",
+ "item.duck.name": "la paperella",
+ "item.duck.names": [
+  "paperella",
+  "la paperella",
+  "papera",
+  "la papera",
+  "paperella di gomma"
+ ],
+ "item.duck.description": "Una paperella gialla di gomma. Squittisce.",
+ "item.duck.here": "Una paperella di gomma è su uno scaffale.",
+ "item.snowglobe.name": "la palla di neve",
+ "item.snowglobe.names": [
+  "palla di neve",
+  "la palla di neve",
+  "sfera di neve",
+  "la sfera di neve",
+  "boccia di vetro"
+ ],
+ "item.snowglobe.description": "Una palla di neve con dentro un piccolo orso polare. Scuotila, e nevica.",
+ "item.snowglobe.here": "Una palla di neve è su uno scaffale.",
+ "item.trumpet.name": "la trombetta giocattolo",
+ "item.trumpet.names": [
+  "trombetta giocattolo",
+  "la trombetta giocattolo",
+  "trombetta",
+  "la trombetta",
+  "tromba",
+  "la tromba"
+ ],
+ "item.trumpet.description": "Una trombetta giocattolo lucida. Suona una fanfara: ta-ta-taaa!",
+ "item.trumpet.here": "Una trombetta giocattolo è appesa alla parete.",
+ "item.flag.name": "la bandierina bianca",
+ "item.flag.names": [
+  "bandierina bianca",
+  "la bandierina bianca",
+  "bandierina",
+  "la bandierina",
+  "bandiera bianca",
+  "la bandiera bianca",
+  "bandiera",
+  "la bandiera"
+ ],
+ "item.flag.description": "Una bandierina bianca su un bastoncino, quella che si sventola quando ci si arrende.",
+ "item.flag.here": "Una bandierina bianca è infilata in un vasetto.",
+ "item.glowstick.name": "il bastoncino luminoso",
+ "item.glowstick.names": [
+  "bastoncino luminoso",
+  "il bastoncino luminoso",
+  "bastoncino",
+  "il bastoncino"
+ ],
+ "item.glowstick.description": "Un bastoncino luminoso verde. Piegalo, e brilla per ore.",
+ "item.glowstick.here": "Un bastoncino luminoso è in una ciotola.",
+ "item.magnet.name": "la calamita",
+ "item.magnet.names": [
+  "calamita",
+  "la calamita",
+  "magnete",
+  "il magnete",
+  "la grande calamita",
+  "grande calamita"
+ ],
+ "item.magnet.description": "Una grande calamita a ferro di cavallo. Attira tutto ciò che è di ferro.",
+ "item.magnet.here": "Una grande calamita è attaccata alla cassa.",
+ "item.trex.name": "il T. rex",
+ "item.trex.names": [
+  "t rex",
+  "il t rex",
+  "tirannosauro",
+  "il tirannosauro",
+  "dinosauro",
+  "il dinosauro",
+  "scheletro",
+  "lo scheletro",
+  "rex"
+ ],
+ "item.trex.description": "Il T. rex è sveglio! Saltella da una zampa all'altra, scodinzola con la coda di ossa e ti annusa. Sembra un cucciolone enorme che vuole giocare.",
+ "item.trex.here": "Lo scheletro di un T. rex domina l'atrio.",
+ "item.mummy.name": "la mummia",
+ "item.mummy.names": [
+  "mummia",
+  "la mummia",
+  "faraone",
+  "il faraone"
+ ],
+ "item.mummy.description": "La mummia si sta srotolando, benda dopo benda, e brontola. «Tremila anni in una scatola,» si lamenta. «Che noia. E adesso mi sto pure disfacendo!»",
+ "item.mummy.here": "Una mummia è in piedi vicino al sarcofago.",
+ "item.vikings.name": "i vichinghi",
+ "item.vikings.names": [
+  "vichinghi",
+  "i vichinghi",
+  "vichingo",
+  "il vichingo",
+  "l'equipaggio",
+  "equipaggio"
+ ],
+ "item.vikings.description": "I vichinghi sono svegli e cercano qualcosa da saccheggiare – te. Ma sembrano un po' smarriti. «Da che parte è casa?» borbotta uno. «Credevo fosse di qua.»",
+ "item.vikings.here": "Dei vichinghi stanno sulla nave.",
+ "item.waxworks.name": "le statue di cera",
+ "item.waxworks.names": [
+  "statue di cera",
+  "le statue di cera",
+  "statua di cera",
+  "statue",
+  "le statue"
+ ],
+ "item.waxworks.description": "Le statue di cera sono sveglie – e si stanno sciogliendo sotto le lampade calde! Il naso di un re cola. «Aiuto!» gridano. «Fate che smetta!»",
+ "item.waxworks.here": "Le statue di cera stanno in fila.",
+ "item.caveman.name": "l'uomo delle caverne",
+ "item.caveman.names": [
+  "uomo delle caverne",
+  "l'uomo delle caverne",
+  "cavernicolo",
+  "il cavernicolo",
+  "neandertaliano"
+ ],
+ "item.caveman.description": "Un uomo delle caverne con una clava, che trema in un angolo. Non è arrabbiato – ha paura del buio, e agita la clava contro tutto ciò che si muove.",
+ "item.caveman.here": "Un uomo delle caverne è accovacciato accanto al focolare freddo.",
+ "item.knights.name": "i cavalieri",
+ "item.knights.names": [
+  "cavalieri",
+  "i cavalieri",
+  "cavaliere",
+  "il cavaliere",
+  "armature",
+  "le armature"
+ ],
+ "item.knights.description": "I cavalieri hanno incrociato le spade davanti alla porta. «Alt!» dice il primo. «Nessuno passa senza la parola d'ordine – o la fanfara del re!»",
+ "item.knights.here": "I cavalieri sono schierati di traverso davanti alla porta.",
+ "item.napoleon.name": "l'imperatore",
+ "item.napoleon.names": [
+  "imperatore",
+  "l'imperatore",
+  "napoleone",
+  "l'ometto",
+  "generale",
+  "il generale",
+  "ometto"
+ ],
+ "item.napoleon.description": "Il piccolo imperatore dal grande cappello progetta di conquistare il museo. «Prima la mensa,» dice, «poi il negozio. Poi il mondo!» Non ti lascia passare le sue linee.",
+ "item.napoleon.here": "Il piccolo imperatore sta sulla sua cassa.",
+ "item.astronaut.name": "l'astronauta",
+ "item.astronaut.names": [
+  "astronauta",
+  "l'astronauta"
+ ],
+ "item.astronaut.description": "L'astronauta si è staccata e se ne va fluttuando, girando lentamente su se stessa. «Houston, abbiamo un problema!» I suoi stivali di ferro sono appena fuori portata – e anche l'interruttore della porta.",
+ "item.astronaut.here": "Un'astronauta fluttua sotto il soffitto.",
+ "item.tiger.name": "la tigre dai denti a sciabola",
+ "item.tiger.names": [
+  "tigre dai denti a sciabola",
+  "la tigre dai denti a sciabola",
+  "tigre",
+  "la tigre",
+  "smilodonte"
+ ],
+ "item.tiger.description": "La tigre dai denti a sciabola ha fame. Tanta fame. Ha fame da diecimila anni, e ti guarda come se fossi una merenda.",
+ "item.tiger.here": "Una tigre dai denti a sciabola si aggira davanti alla porta.",
+ "item.bees.name": "le api",
+ "item.bees.names": [
+  "api",
+  "le api",
+  "ape",
+  "l'ape",
+  "alveare",
+  "l'alveare",
+  "sciame",
+  "lo sciame"
+ ],
+ "item.bees.description": "Le api dell'alveare modello sono sveglie e ronzano in una grande nuvola arrabbiata davanti alla porta. Vogliono che qualcuno mostri loro la strada di casa.",
+ "item.bees.here": "Uno sciame di api ronza intorno all'alveare.",
+ "item.octopus.name": "il polpo",
+ "item.octopus.names": [
+  "polpo",
+  "il polpo",
+  "piovra",
+  "la piovra"
+ ],
+ "item.octopus.description": "Il polpo ha allungato un braccio fuori dalla vasca e l'ha avvolto attorno alla maniglia della porta. Con gli altri sette gioca – si annoia, e vuole qualcosa da tenere.",
+ "item.octopus.here": "Il polpo fluttua nella sua vasca.",
+ "item.painting.name": "la dama del quadro",
+ "item.painting.names": [
+  "dama del quadro",
+  "la dama del quadro",
+  "quadro",
+  "il quadro",
+  "dama",
+  "la dama",
+  "dipinto",
+  "il dipinto",
+  "mona"
+ ],
+ "item.painting.description": "La dama del quadro sorride lo stesso piccolo sorriso da cinquecento anni. «Non aprirò la porta,» dice, «a meno che tu non mi faccia ridere. O mi canti qualcosa.»",
+ "item.painting.here": "La dama del quadro ti osserva.",
+ "item.engine.name": "la macchina a vapore",
+ "item.engine.names": [
+  "macchina a vapore",
+  "la macchina a vapore",
+  "macchina",
+  "la macchina",
+  "locomotiva"
+ ],
+ "item.engine.description": "La macchina a vapore si è avviata da sola e diventa sempre più calda. Il vapore fischia da una crepa in un tubo, proprio davanti alla porta. Potrebbe scoppiare!",
+ "item.engine.here": "La macchina a vapore sbuffa e sferraglia.",
+ "item.polarbear.name": "l'orso polare",
+ "item.polarbear.names": [
+  "orso polare",
+  "l'orso polare",
+  "orso",
+  "l'orso"
+ ],
+ "item.polarbear.description": "L'orso polare è sveglio, ha troppo caldo ed è molto scontroso. Blocca l'ultima porta. «In questo museo non fa mai freddo,» brontola. «Mi manca la neve.»",
+ "item.polarbear.here": "L'orso polare è seduto in cima all'iceberg.",
+ "exit.guardroom.entrance.names": [
+  "fuori",
+  "la porta dell'atrio",
+  "porta dell'atrio"
+ ],
+ "exit.guardroom.entrance.here": "Una porta dà sull'atrio.",
+ "exit.guardroom.canteen.names": [
+  "la porta della mensa",
+  "porta della mensa"
+ ],
+ "exit.guardroom.canteen.here": "Una porta conduce alla mensa.",
+ "exit.guardroom.cloakroom.names": [
+  "la porta del guardaroba",
+  "porta del guardaroba"
+ ],
+ "exit.guardroom.cloakroom.here": "Una porta conduce al guardaroba.",
+ "exit.canteen.guardroom.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.canteen.guardroom.here": "La porta riporta alla guardiola.",
+ "exit.cloakroom.guardroom.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.cloakroom.guardroom.here": "La porta riporta alla guardiola.",
+ "exit.giftshop.entrance.names": [
+  "indietro",
+  "fuori"
+ ],
+ "exit.giftshop.entrance.here": "La porta riporta all'atrio.",
+ "exit.entrance.guardroom.names": [
+  "indietro"
+ ],
+ "exit.entrance.guardroom.here": "Una porticina riporta alla guardiola.",
+ "exit.entrance.egypt.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.entrance.egypt.here": "Un arco con una piramide conduce alla sala egizia.",
+ "exit.entrance.giftshop.names": [
+  "la porta del negozio",
+  "porta del negozio"
+ ],
+ "exit.entrance.giftshop.here": "Una porta a vetri conduce al negozio.",
+ "exit.egypt.entrance.names": [
+  "indietro"
+ ],
+ "exit.egypt.entrance.here": "La strada del ritorno porta all'atrio.",
+ "exit.egypt.vikinghall.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.egypt.vikinghall.here": "Una porta intagliata con draghi conduce alla sala dei vichinghi.",
+ "exit.vikinghall.egypt.names": [
+  "indietro"
+ ],
+ "exit.vikinghall.egypt.here": "La strada del ritorno porta alla sala egizia.",
+ "exit.vikinghall.wax.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.vikinghall.wax.here": "Una tenda rossa conduce al museo delle cere.",
+ "exit.wax.vikinghall.names": [
+  "indietro"
+ ],
+ "exit.wax.vikinghall.here": "La strada del ritorno porta alla sala dei vichinghi.",
+ "exit.wax.stoneage.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.wax.stoneage.here": "Un'apertura nella roccia conduce in una grotta buia.",
+ "exit.stoneage.wax.names": [
+  "indietro"
+ ],
+ "exit.stoneage.wax.here": "La strada del ritorno porta al museo delle cere.",
+ "exit.stoneage.knighthall.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.stoneage.knighthall.here": "Un portone di castello conduce alla sala dei cavalieri.",
+ "exit.knighthall.stoneage.names": [
+  "indietro"
+ ],
+ "exit.knighthall.stoneage.here": "La strada del ritorno porta alla grotta.",
+ "exit.knighthall.napoleonhall.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.knighthall.napoleonhall.here": "Una porta con aquile dorate conduce alla sala dell'imperatore.",
+ "exit.napoleonhall.knighthall.names": [
+  "indietro"
+ ],
+ "exit.napoleonhall.knighthall.here": "La strada del ritorno porta alla sala dei cavalieri.",
+ "exit.napoleonhall.space.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.napoleonhall.space.here": "Un portello rotondo conduce alla sala dello spazio.",
+ "exit.space.napoleonhall.names": [
+  "indietro"
+ ],
+ "exit.space.napoleonhall.here": "La strada del ritorno porta alla sala dell'imperatore.",
+ "exit.space.tigerhall.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.space.tigerhall.here": "Una porta coperta di brina conduce alla sala dell'era glaciale.",
+ "exit.tigerhall.space.names": [
+  "indietro"
+ ],
+ "exit.tigerhall.space.here": "La strada del ritorno porta alla sala dello spazio.",
+ "exit.tigerhall.insects.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.tigerhall.insects.here": "Una porta con una coccinella conduce alla sala degli insetti.",
+ "exit.insects.tigerhall.names": [
+  "indietro"
+ ],
+ "exit.insects.tigerhall.here": "La strada del ritorno porta alla sala dell'era glaciale.",
+ "exit.insects.aquarium.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.insects.aquarium.here": "Una porta azzurra conduce all'acquario.",
+ "exit.aquarium.insects.names": [
+  "indietro"
+ ],
+ "exit.aquarium.insects.here": "La strada del ritorno porta alla sala degli insetti.",
+ "exit.aquarium.gallery.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.aquarium.gallery.here": "Una porta dorata conduce alla pinacoteca.",
+ "exit.gallery.aquarium.names": [
+  "indietro"
+ ],
+ "exit.gallery.aquarium.here": "La strada del ritorno porta all'acquario.",
+ "exit.gallery.machines.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.gallery.machines.here": "Una porta di ferro conduce alla sala delle macchine.",
+ "exit.machines.gallery.names": [
+  "indietro"
+ ],
+ "exit.machines.gallery.here": "La strada del ritorno porta alla pinacoteca.",
+ "exit.machines.polar.names": [
+  "avanti",
+  "oltre",
+  "sala successiva",
+  "la sala successiva"
+ ],
+ "exit.machines.polar.here": "Una porta bianca conduce alla sala polare.",
+ "exit.polar.machines.names": [
+  "indietro"
+ ],
+ "exit.polar.machines.here": "La strada del ritorno porta alla sala delle macchine.",
+ "exit.polar.office.names": [
+  "avanti",
+  "oltre",
+  "l'ultima porta",
+  "la porta della direttrice",
+  "ultima porta",
+  "porta della direttrice"
+ ],
+ "exit.polar.office.here": "L'ultima porta, con una targa d'ottone, conduce all'ufficio della direttrice.",
+ "flag.entrance:trex_calm": "Il T. rex è acciambellato come un cane, felice e stanco.",
+ "flag.egypt:mummy_calm": "La mummia riposa tranquilla nel suo sarcofago.",
+ "flag.vikinghall:vikings_calm": "I vichinghi sono indaffarati e felici sulla loro nave.",
+ "flag.wax:waxworks_calm": "Le statue di cera stanno fresche e immobili in fila.",
+ "flag.stoneage:caveman_calm": "L'uomo delle caverne ora è calmo.",
+ "flag.knighthall:knights_calm": "Le spade dei cavalieri sono abbassate.",
+ "flag.napoleonhall:napoleon_calm": "L'imperatore è occupato con i suoi piani.",
+ "flag.space:astronaut_calm": "L'astronauta sta al sicuro sul pavimento.",
+ "flag.tigerhall:tiger_calm": "La tigre fa le fusa sul pavimento.",
+ "flag.insects:bees_calm": "Le api ronzano piano nel loro alveare.",
+ "flag.aquarium:octopus_calm": "Il polpo gioca felice nella sua vasca.",
+ "flag.gallery:painting_calm": "La dama del quadro sorride apertamente.",
+ "flag.machines:engine_calm": "La macchina a vapore è silenziosa e fredda.",
+ "flag.polar:polarbear_calm": "L'orso polare dorme sul suo iceberg.",
+ "say.astronaut_blocks": "L'astronauta fluttua proprio sopra l'interruttore della porta. Tu non ci arrivi, e lei non riesce a scendere.",
+ "say.astronaut_fail": "Se ne va fluttuando, fuori portata – e anche l'astronauta, che ti dà una testata passando. Stordita, torni indietro barcollando.",
+ "say.astronaut_magnet": "Sollevi la grande calamita. Clink! Gli stivali di ferro dell'astronauta vengono tirati giù, e lei atterra sul pavimento con un tonfo. «Un piccolo passo,» dice, e ti apre la porta.",
+ "say.astronaut_rope": "Lanci la corda all'astronauta. Lei la afferra, e tu la tiri giù piano piano. «Grazie, controllo a terra!» Aggancia gli stivali al pavimento con un clic e ti apre la porta.",
+ "say.bees_blocks": "Le api arrabbiate ronzano in una nuvola fitta davanti alla porta. Non riesci a passare.",
+ "say.bees_fail": "Alle api questo non piace per niente. Bzzzz! Tutta la nuvola ti insegue, e tu torni indietro di corsa agitando le braccia.",
+ "say.bees_scarf": "Sventoli lentamente la lunga sciarpa, avanti e indietro come una bandiera. Le api la seguono – fino a rientrare nell'alveare. Bzz... bzz... silenzio.",
+ "say.bees_whistle": "Soffi nel fischietto – una nota lunga. Le api si fermano a mezz'aria, si girano e tornano nell'alveare in fila ordinata, come una classe dopo la campanella.",
+ "say.cave_dark": "La grotta è buia pesto. Senza luce non ci entri.",
+ "say.caveman_blocks": "L'uomo delle caverne agita la clava contro ogni ombra. Non riesci a passare.",
+ "say.caveman_fail": "L'uomo delle caverne non sa cosa sia – e quello che non conosce, lo colpisce. Bonk! Esci di corsa dalla grotta.",
+ "say.caveman_glowstick": "Pieghi il bastoncino luminoso, e brilla di verde. Gli occhi dell'uomo delle caverne si spalancano. «Ooh!» Lo prende, lo stringe a sé e sorride. Con una luce tutta sua, non ha più paura.",
+ "say.caveman_harmonica": "Suoni una melodia dolce con l'armonica. L'uomo delle caverne smette di agitare la clava, ascolta e si siede piano piano. Alla fine della melodia russa accanto al focolare freddo.",
+ "say.engine_blocks": "Il vapore bollente fischia dal tubo crepato, proprio di traverso davanti alla porta. Non riesci a passare.",
+ "say.engine_fail": "La macchina fischia, sferraglia e ti soffia in faccia una nuvola di fuliggine. Tossendo, torni indietro di corsa.",
+ "say.engine_gum": "Mastichi la gomma e la appiccichi sulla crepa del tubo. Il fischio cessa. La macchina sbuffa, rallenta e si ferma con un sospiro soddisfatto.",
+ "say.engine_ice": "Butti i cubetti di ghiaccio nella macchina. Pssss! Una grande nuvola di vapore, e la macchina si raffredda, rallenta e si ferma.",
+ "say.flashlight_no": "Lo illumini con la torcia. Sbatte le palpebre, ma non succede nient'altro. Meglio tenere la torcia – ti servirà.",
+ "say.hint_astronaut": "L'astronauta se ne va fluttuando. Falla scendere.",
+ "say.hint_astronaut_2": "Usa la corda o la calamita sull'astronauta.",
+ "say.hint_bees": "Le api vogliono che qualcuno mostri loro la strada di casa.",
+ "say.hint_bees_2": "Usa la sciarpa o il fischietto sulle api.",
+ "say.hint_caveman": "L'uomo delle caverne ha paura del buio – o ha bisogno di calmarsi.",
+ "say.hint_caveman_2": "Usa il bastoncino luminoso o l'armonica sull'uomo delle caverne.",
+ "say.hint_engine": "La macchina è troppo calda, e il vapore esce da una crepa.",
+ "say.hint_engine_2": "Usa la gomma da masticare o i cubetti di ghiaccio sulla macchina a vapore.",
+ "say.hint_flashlight": "Prendi la torcia – e guarda nella scatola degli oggetti smarriti, in mensa, nel guardaroba e nel negozio. Ti serviranno tante cose.",
+ "say.hint_knights": "I cavalieri vogliono una parola d'ordine – o la fanfara del re.",
+ "say.hint_knights_2": "Usa la guida o la trombetta sui cavalieri.",
+ "say.hint_mummy": "La mummia si annoia, e si sta disfacendo.",
+ "say.hint_mummy_2": "Usa il gomitolo o il fumetto sulla mummia.",
+ "say.hint_napoleon": "L'imperatore vuole pianificare la sua conquista – o vincere.",
+ "say.hint_napoleon_2": "Usa la piantina o la bandierina bianca sull'imperatore.",
+ "say.hint_octopus": "Il polpo si annoia e vuole qualcosa da tenere.",
+ "say.hint_octopus_2": "Usa la paperella o la palla di neve sul polpo.",
+ "say.hint_onward": "Vai avanti, nella sala successiva.",
+ "say.hint_painting": "La dama del quadro vuole ridere – o sentire una canzone.",
+ "say.hint_painting_2": "Usa il fumetto o l'armonica sul quadro.",
+ "say.hint_polarbear": "All'orso polare manca la neve.",
+ "say.hint_polarbear_2": "Usa la palla di neve o i cubetti di ghiaccio sull'orso polare.",
+ "say.hint_start": "Leggi il biglietto della direttrice sulla scrivania.",
+ "say.hint_tiger": "La tigre ha fame.",
+ "say.hint_tiger_2": "Usa il panino o il biscotto per cani sulla tigre.",
+ "say.hint_trex": "Il T. rex vuole solo giocare. Cosa piace inseguire a un cucciolo?",
+ "say.hint_trex_2": "Usa l'osso o la palla sul T. rex.",
+ "say.hint_vikings": "I vichinghi si sono persi. Devono trovare la strada.",
+ "say.hint_vikings_2": "Usa la bussola o la piantina sui vichinghi.",
+ "say.hint_waxworks": "Le statue di cera si sciolgono sotto le lampade calde.",
+ "say.hint_waxworks_2": "Usa i cubetti di ghiaccio o l'ombrello sulle statue di cera.",
+ "say.knights_blocks": "«Alt!» dicono i cavalieri, incrociando le spade. «Nessuno passa!»",
+ "say.knights_fail": "«Questa non è la parola d'ordine!» gridano i cavalieri, e ti inseguono sferragliando. Corri indietro più veloce che puoi.",
+ "say.knights_guidebook": "Leggi dalla guida: «Excalibur!» I cavalieri abbassano subito le spade. «Passa, amica,» dice il primo, e si fanno da parte contro la parete.",
+ "say.knights_trumpet": "Soffi nella trombetta giocattolo: ta-ta-taaa! I cavalieri scattano sull'attenti. «La fanfara del re!» Se ne vanno marciando in fila ordinata a cercare il re.",
+ "say.lostbox_look": "Nella scatola degli oggetti smarriti: un fumetto, una bussola e un'armonica. Prendi quello che vuoi – nessuno è mai tornato a riprenderli.",
+ "say.mummy_blocks": "La mummia ti sbarra la strada, brontolando e trascinandosi dietro le bende. Non ti lascia passare.",
+ "say.mummy_comic": "Dai alla mummia il fumetto. Comincia a leggere – e ride, una risata secca e polverosa. «Un gatto che vuole fare il pirata!» Si siede nel sarcofago a leggere e si dimentica di te.",
+ "say.mummy_fail": "La mummia lo guarda, lo annusa e lo butta dietro le spalle. «Noioso!» Ti viene dietro con le braccia tese, e tu torni indietro di corsa.",
+ "say.mummy_yarn": "Dai alla mummia il gomitolo di lana. «Oh! Proprio quello che mi serviva!» Si riavvolge per bene, stretta stretta, e si sdraia nel suo sarcofago per altri mille anni.",
+ "say.napoleon_blocks": "«Nessuno passa le mie linee!» dice il piccolo imperatore. I suoi soldatini di piombo bloccano la porta.",
+ "say.napoleon_fail": "«Un attacco!» grida l'imperatore. «Alla carica!» I suoi soldati ti ricacciano da dove sei venuta.",
+ "say.napoleon_flag": "Sventoli la bandierina bianca. «Ti arrendi? Eccellente!» L'imperatore è così contento della sua vittoria che ti fa passare come un'ospite d'onore.",
+ "say.napoleon_map": "Dai la piantina all'imperatore. Gli si illuminano gli occhi. «Una mappa di tutto il museo!» Si siede sulla sua cassa a pianificare la campagna – e pianificherà fino al mattino.",
+ "say.note_read": "«Cara nuova guardiana notturna. Di notte, le cose in questo museo diventano un po'... vivaci. Arriva al mio ufficio prima del mattino, e il posto è tuo. Ogni reperto vuole qualcosa – trova ciò che lo calma. E ricorda: quello che dai via, non lo riavrai. Buona fortuna! La direttrice.»",
+ "say.octopus_blocks": "Il polpo tiene stretta la maniglia della porta. Non vuole mollarla.",
+ "say.octopus_duck": "Dai al polpo la paperella di gomma. La stringe – squit! – e la stringe ancora, felicissimo. Molla la maniglia per giocare con il suo nuovo giocattolo.",
+ "say.octopus_fail": "Il polpo lo afferra, lo lascia cadere e ti spruzza d'inchiostro. Splash! Accecata, torni indietro a tentoni.",
+ "say.octopus_snowglobe": "Dai al polpo la palla di neve. La scuote con tre braccia e guarda cadere la neve, incantato. Molla la maniglia senza nemmeno accorgersene.",
+ "say.painting_blocks": "«Non prima che tu mi abbia fatto ridere,» dice la dama del quadro. «O cantato qualcosa.» La porta resta chiusa.",
+ "say.painting_comic": "Tieni su il fumetto perché la dama possa leggere. Pagina dopo pagina il suo piccolo sorriso si allarga – finché scoppia a ridere. «Un gatto pirata! Oh, cinquecento anni e finalmente una barzelletta!» La porta si apre con uno scatto.",
+ "say.painting_fail": "La dama del quadro smette di sorridere. «Che noia,» dice, e tutti i quadri della sala cominciano a urlarti contro. Torni indietro di corsa con le mani sulle orecchie.",
+ "say.painting_harmonica": "Suoni alla dama una melodia con l'armonica. Lei chiude gli occhi e canticchia. «Che bello. Nessuno mi ha più cantato niente da cinquecento anni.» La porta si apre con uno scatto.",
+ "say.polarbear_blocks": "L'orso polare scontroso è seduto davanti all'ultima porta. Brontola quando ti avvicini.",
+ "say.polarbear_fail": "L'orso polare ruggisce – non è per niente freddo! Ti insegue fino in fondo.",
+ "say.polarbear_ice": "Versi i cubetti di ghiaccio sulla testa dell'orso polare. «Ahh! Freddo! Che bello!» Si rotola sull'iceberg di gesso, finalmente felice, e ti lascia passare.",
+ "say.polarbear_snowglobe": "Dai all'orso polare la palla di neve. La scuote e guarda il piccolo orso nella neve. «Casa,» sussurra, la stringe a sé e si addormenta sorridendo.",
+ "say.radio_1": "La radio gracchia. «Sono la vecchia Bertha, la guardia di giorno. Tieni la torcia a portata di mano, novellina.»",
+ "say.radio_2": "«Ricorda,» gracchia la radio, «ogni reperto vuole qualcosa. E non ce n'è mai abbastanza per tutti.»",
+ "say.radio_3": "«Occhio al T. rex,» dice la radio. «In fondo è solo un cucciolone.»",
+ "say.radio_4": "«Il negozio è pieno di cianfrusaglie utili,» gracchia la radio. «Non dire alla direttrice che te l'ho detto.»",
+ "say.radio_5": "«Se va male, scappa,» dice la radio. «Ma hai solo tre possibilità. Poi ti buttano fuori.»",
+ "say.tiger_biscuit": "Dai alla tigre il biscotto per cani. Lo sgranocchia, fa le fusa e si rotola sulla schiena. Chi l'avrebbe detto che le tigri dai denti a sciabola amassero i biscotti per cani?",
+ "say.tiger_blocks": "La tigre dai denti a sciabola va avanti e indietro davanti alla porta leccandosi i baffi. Meglio di no.",
+ "say.tiger_fail": "La tigre lo annusa e ringhia – non è cibo! Balza, e tu torni indietro più veloce di quanto tu abbia mai corso.",
+ "say.tiger_sandwich": "Lanci il panino. La tigre lo divora in un boccone, si lecca i baffi e si sdraia facendo le fusa come un gattone enorme.",
+ "say.trex_ball": "Lanci la palla. Boing, boing! Il T. rex la insegue per tutto l'atrio, la prende e si sdraia, stanco e felice, con la palla tra i denti. La strada è libera.",
+ "say.trex_blocks": "Il T. rex saltella davanti all'arco scodinzolando. Non ti lascia passare – prima vuole giocare!",
+ "say.trex_bone": "Lanci l'osso da brodo. Il T. rex lo insegue attraverso l'atrio con un ruggito felice, te lo riporta – e poi si sdraia come un cane a rosicchiarlo. La strada è libera.",
+ "say.trex_fail": "Il T. rex lo annusa, lo addenta – e ne vuole ancora! Ti insegue con un ruggito felice, e tu corri indietro fino in fondo.",
+ "say.vikings_blocks": "I vichinghi alzano gli scudi e gridano. Non riesci a superare la nave.",
+ "say.vikings_compass": "Dai la bussola al capo vichingo. Lui fissa l'ago. «Nord! Casa è a nord!» I vichinghi esultano, saltano sulla nave e cominciano a remare – sul posto, felici, per il resto della notte.",
+ "say.vikings_fail": "I vichinghi lo afferrano. «Bottino!» gridano – e ne vogliono ancora. Ti ricacciano indietro sbattendo gli scudi.",
+ "say.vikings_map": "Mostri la piantina ai vichinghi. «Guardate – il mare è da quella parte,» dici indicando l'acquario. I vichinghi esultano e si siedono a pianificare un lungo viaggio. Pianificheranno tutta la notte.",
+ "say.waxworks_blocks": "Le statue di cera colano su tutto il pavimento davanti alla tenda. È troppo scivoloso per passare.",
+ "say.waxworks_fail": "Non serve a niente – e adesso le statue di cera, calde e appiccicose, ce l'hanno con te. Ti inseguono gocciolando, e tu scivoli e slitti fino in fondo.",
+ "say.waxworks_ice": "Distribuisci i cubetti di ghiaccio. Le statue di cera se li premono sul viso e sospirano di sollievo. I nasi si rassodano, i menti smettono di scivolare. Tornano in fila, fresche e riconoscenti.",
+ "say.waxworks_umbrella": "Apri l'ombrello tra le lampade e le statue di cera. All'ombra si raffreddano subito. «Ah, così va meglio,» dice il re, raddrizzandosi il naso."
+}

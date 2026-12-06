@@ -1,0 +1,889 @@
+{
+ "title": "Gaueko Zaindaria",
+ "names": [
+  "gaueko zaindaria",
+  "gaueko zaintza",
+  "gau bat museoan",
+  "museoa"
+ ],
+ "about": "Museoko gaueko zaindari gisa zure lehen gaua – eta gauerdian erakusketako piezak esnatzen dira. Zeharkatu hamalau aretoak zuzendariaren bulegoraino egunsentia baino lehen, bakoitzarentzat gauza egokiarekin.",
+ "intro": [
+  "Museo Handiko gaueko zaindari gisa zure lehen gaua da. Zuzendaria etxera joan da, ateak giltzaz itxita daude, eta aretoak ilun eta isilik daude.",
+  "Orduan erlojuak gauerdia jotzen du. Nonbait, hezur batek kriskitin egiten du. Nonbait, danbor bat jotzen hasten da. Museoa esnatzen ari da.",
+  "Zaindarien gelako mahaian zuzendariaren ohar bat dago, eta hormako irratiak karraska egiten du."
+ ],
+ "win": [
+  "Zuzendariaren bulegoko atea bultzatzen duzu, eguzkiaren lehen izpia leihotik sartzen den unean bertan. Zure atzean, hamalau areto isiltzen dira: T. rexa kiribiltzen da, momiak aharrausi egiten du, hartz zuriak izotzarekin amets egiten du.",
+  "Mahaian giltza bat dago zinta batean, eta txartel bat: «Ongi etorri gaueko txandara. Lana zurea da.» Irratiak azken aldiz karraska egiten du: «Oso ondo, berria. Bihar, ordu berean?»"
+ ],
+ "lose": [
+  "Hori zen zure azken aukera. Erakusketako piezek museotik kanpora jazartzen zaituzte eta atea ixten dute zure atzetik. Kanpoan, eskaileretan, eguzkia ateratzen da. Agian beste gau batean."
+ ],
+ "room.guardroom.name": "zaindarien gela",
+ "room.guardroom.names": [
+  "zaindarien gela",
+  "zaindarien gelara",
+  "segurtasun gela",
+  "segurtasun gelara"
+ ],
+ "room.guardroom.description": "Zaindarien gela: gela txiki bat mahai batekin, aulki batekin, pantaila ilara batekin eta hormako irrati batekin. Txoko batean galdutako gauzen kutxa dago.",
+ "room.canteen.name": "jangela",
+ "room.canteen.names": [
+  "jangela",
+  "jangelara",
+  "sukaldea",
+  "sukaldera",
+  "kafetegia",
+  "kafetegira"
+ ],
+ "room.canteen.description": "Langileen jangela. Hozkailu batek burrunba egiten du, izozkailu batek izozten du, eta norbaitek bazkaria ahaztu du mahaian.",
+ "room.cloakroom.name": "arropategia",
+ "room.cloakroom.names": [
+  "arropategia",
+  "arropategira",
+  "aldagela",
+  "aldagelara"
+ ],
+ "room.cloakroom.description": "Arropategia, jendeak ahaztutako gauzez betea: berokiak, txapelak, aterki bat, bufanda erdi bat.",
+ "room.giftshop.name": "denda",
+ "room.giftshop.names": [
+  "denda",
+  "dendara",
+  "museoko denda",
+  "museoko dendara",
+  "oroigarri denda",
+  "oroigarri dendara"
+ ],
+ "room.giftshop.description": "Museoko denda. Jostailuz, oroigarriz eta inork behar ez dituen gauzez betetako apalak – gaur gauean, agian zuk behar dituzu.",
+ "room.office.name": "zuzendariaren bulegoa",
+ "room.office.names": [
+  "zuzendariaren bulegoa",
+  "zuzendariaren bulegora",
+  "bulegoa",
+  "bulegora"
+ ],
+ "room.office.description": "Zuzendariaren bulegoa.",
+ "room.entrance.name": "sarrera aretoa",
+ "room.entrance.names": [
+  "sarrera aretoa",
+  "sarrera aretora",
+  "sarrera",
+  "sarrerara",
+  "areto nagusia",
+  "areto nagusira",
+  "dinosauroen aretoa",
+  "dinosauroen aretora"
+ ],
+ "room.entrance.description": "Sarrera areto handia, marmolezko zoruarekin eta txarteldegiarekin. Erdian, kupularen azpian, Tiranosauro baten eskeletoa altxatzen da.",
+ "room.egypt.name": "Egiptoko aretoa",
+ "room.egypt.names": [
+  "egiptoko aretoa",
+  "egiptoko aretora",
+  "egipto",
+  "egiptora",
+  "piramideen aretoa",
+  "piramideen aretora"
+ ],
+ "room.egypt.description": "Egiptoko aretoa, bero eta hareatsua, horma margotuekin eta estalkia alde batera bultzatuta duen harrizko sarkofago batekin.",
+ "room.vikinghall.name": "bikingoen aretoa",
+ "room.vikinghall.names": [
+  "bikingoen aretoa",
+  "bikingoen aretora",
+  "bikingo aretoa",
+  "bikingo aretora"
+ ],
+ "room.vikinghall.description": "Bikingoen aretoa. Herensuge-buruko itsasontzi batek aretoa betetzen du, eta ezkutu biribilak daude zintzilik bere saihetsetan.",
+ "room.wax.name": "argizari museoa",
+ "room.wax.names": [
+  "argizari museoa",
+  "argizari museora",
+  "argizarizko aretoa",
+  "argizarizko aretora"
+ ],
+ "room.wax.description": "Argizarizko irudien aretoa: erregeak, abeslariak, zientzialariak eta futbolariak, hain errealak non beldurra ematen duten. Fokuak handiek argitzen dituzte.",
+ "room.stoneage.name": "kobazuloa",
+ "room.stoneage.names": [
+  "kobazuloa",
+  "kobazulora",
+  "haitzuloa",
+  "haitzulora",
+  "historiaurreko aretoa",
+  "historiaurreko aretora"
+ ],
+ "room.stoneage.description": "Museoaren barruan eraikitako kobazulo bat, harrizko hormetan bisonte eta mamut margoekin eta surik gabeko su-leku batekin.",
+ "room.knighthall.name": "zaldunen aretoa",
+ "room.knighthall.names": [
+  "zaldunen aretoa",
+  "zaldunen aretora",
+  "armaduren aretoa",
+  "armaduren aretora"
+ ],
+ "room.knighthall.description": "Zaldunen aretoa, banderekin, hormetako ezpatekin eta ilara luze batean dauden armadurekin.",
+ "room.napoleonhall.name": "enperadorearen aretoa",
+ "room.napoleonhall.names": [
+  "enperadorearen aretoa",
+  "enperadorearen aretora",
+  "historia aretoa",
+  "historia aretora"
+ ],
+ "room.napoleonhall.description": "Mapa zaharren, kanoien eta uniformeen aretoa. Txapel handiko gizontxo bat zurezko kaxa baten gainean dago zutik atzealdean.",
+ "room.space.name": "espazio aretoa",
+ "room.space.names": [
+  "espazio aretoa",
+  "espazio aretora",
+  "espazioa",
+  "espaziora",
+  "suzirien aretoa",
+  "suzirien aretora"
+ ],
+ "room.space.description": "Espazio aretoa: suziri bat, ilargiko harri bat eta izar margotuz betetako zeru bat. Dena oso isilik dago – astronauta izan ezik.",
+ "room.tigerhall.name": "izotz aroko aretoa",
+ "room.tigerhall.names": [
+  "izotz aroko aretoa",
+  "izotz aroko aretora",
+  "tigrearen aretoa",
+  "tigrearen aretora"
+ ],
+ "room.tigerhall.description": "Izotz aroko aretoa, mamut iletsu batekin, nagi erraldoi batekin – eta ezpainak miazkatzen dituen sable-hortzeko tigre batekin.",
+ "room.insects.name": "intsektuen aretoa",
+ "room.insects.names": [
+  "intsektuen aretoa",
+  "intsektuen aretora",
+  "erleen aretoa",
+  "erleen aretora"
+ ],
+ "room.insects.description": "Intsektuen aretoa: kakalardo eta tximeleta erakusleihoak, eta erdian erlauntza baten eredu erraldoi bat. Burrunba egiten du.",
+ "room.aquarium.name": "akuarioa",
+ "room.aquarium.names": [
+  "akuarioa",
+  "akuariora",
+  "itsasoaren aretoa",
+  "itsasoaren aretora"
+ ],
+ "room.aquarium.description": "Akuarioa, urdin eta berde eta burbuilaz betea. Ontzi handienean olagarro bat bizi da.",
+ "room.gallery.name": "pinakoteka",
+ "room.gallery.names": [
+  "pinakoteka",
+  "pinakotekara",
+  "galeria",
+  "galeriara",
+  "margolanen aretoa",
+  "margolanen aretora"
+ ],
+ "room.gallery.description": "Pinakoteka, urrezko markoetako koadroekin. Atearen ondoko koadro bateko dama batek irribarre misteriotsu batez begiratzen zaitu.",
+ "room.machines.name": "makinen aretoa",
+ "room.machines.names": [
+  "makinen aretoa",
+  "makinen aretora",
+  "lurrunaren aretoa",
+  "lurrunaren aretora"
+ ],
+ "room.machines.description": "Makinen areto zaharra, gurpilez, pistoiz eta hodiz betea. Erdian lurrun makina erraldoi bat dago.",
+ "room.polar.name": "polo aretoa",
+ "room.polar.names": [
+  "polo aretoa",
+  "polo aretora",
+  "artikoko aretoa",
+  "artikoko aretora"
+ ],
+ "room.polar.description": "Polo aretoa, zuri eta urdin osoa, igeltsuzko izozmendi batekin eta goian hartz zuri batekin.",
+ "item.flashlight.name": "linterna",
+ "item.flashlight.names": [
+  "linterna",
+  "linternari"
+ ],
+ "item.flashlight.description": "Zure zaindari linterna. Indartsua, eta erabilgarria leku ilunetan.",
+ "item.flashlight.here": "Linterna bat dago mahaian.",
+ "item.whistle.name": "txistua",
+ "item.whistle.names": [
+  "txistua",
+  "pita",
+  "txistuari",
+  "pitari"
+ ],
+ "item.whistle.description": "Zaindari txistu distiratsu bat. Oso ozena da.",
+ "item.whistle.here": "Txistu bat dago kako batean zintzilik.",
+ "item.lostbox.name": "galdutako gauzen kutxa",
+ "item.lostbox.names": [
+  "galdutako gauzen kutxa",
+  "galdutakoen kutxa",
+  "kutxa",
+  "galdutako gauzen kutxari",
+  "galdutakoen kutxari",
+  "kutxari"
+ ],
+ "item.lostbox.description": "Bisitariek ahaztutako gauzen kutxa bat.",
+ "item.comic.name": "komikia",
+ "item.comic.names": [
+  "komikia",
+  "komiki liburua",
+  "tebeoa",
+  "komikiari",
+  "komiki liburuari",
+  "tebeoari"
+ ],
+ "item.comic.description": "Pirata izan nahi duen katu bati buruzko komiki bat. Oso dibertigarria da.",
+ "item.comic.here": "Komiki bat dago galdutako gauzen kutxan.",
+ "item.compass.name": "iparrorratza",
+ "item.compass.names": [
+  "iparrorratza",
+  "brujula",
+  "iparrorratzari",
+  "brujulari"
+ ],
+ "item.compass.description": "Letoizko iparrorratz zahar bat. Orratzak beti iparraldera seinalatzen du.",
+ "item.compass.here": "Iparrorratz bat dago galdutako gauzen kutxan.",
+ "item.harmonica.name": "ahoko soinua",
+ "item.harmonica.names": [
+  "ahoko soinua",
+  "armonika",
+  "ahoko musika",
+  "ahoko soinuari",
+  "armonikari",
+  "ahoko musikari"
+ ],
+ "item.harmonica.description": "Ahoko soinu txiki bat. Doinu goxo eta loguratsua jotzen du.",
+ "item.harmonica.here": "Ahoko soinu bat dago galdutako gauzen kutxan.",
+ "item.director_note.name": "zuzendariaren oharra",
+ "item.director_note.names": [
+  "zuzendariaren oharra",
+  "oharra",
+  "gutuna",
+  "zuzendariaren oharrari",
+  "oharrari",
+  "gutunari"
+ ],
+ "item.director_note.description": "Letra txukuneko ohar bat.",
+ "item.director_note.here": "Zuzendariaren ohar bat dago mahaian.",
+ "item.sandwich.name": "ogitartekoa",
+ "item.sandwich.names": [
+  "ogitartekoa",
+  "bokadiloa",
+  "sandwicha",
+  "ogitartekoari",
+  "bokadiloari",
+  "sandwichari"
+ ],
+ "item.sandwich.description": "Urdaiazpiko ogitarteko handi bat. Norbaiten bazkaria.",
+ "item.sandwich.here": "Norbaitek ahaztutako ogitarteko bat dago mahaian.",
+ "item.biscuit.name": "txakur gaileta",
+ "item.biscuit.names": [
+  "txakur gaileta",
+  "gaileta",
+  "txakur galleta",
+  "txakur gailetari",
+  "gailetari",
+  "txakur galletari"
+ ],
+ "item.biscuit.description": "Hezur itxurako txakur gaileta bat. Duela urte asko erretiratu zen museoko zaintza-txakurrarentzat.",
+ "item.biscuit.here": "Txakur gaileta pakete bat dago apalean.",
+ "item.ice.name": "izotz kuboak",
+ "item.ice.names": [
+  "izotz kuboak",
+  "izotza",
+  "izotz poltsa",
+  "izotz kuboei",
+  "izotzari",
+  "izotz poltsari"
+ ],
+ "item.ice.description": "Izotz kubo poltsa bat. Hotza, hotza, hotza.",
+ "item.ice.here": "Izotz kubo poltsa bat dago izozkailuan.",
+ "item.gum.name": "txiklea",
+ "item.gum.names": [
+  "txiklea",
+  "txikle",
+  "txikleari",
+  "txikleri"
+ ],
+ "item.gum.description": "Txikle pakete bat. Oso itsaskorra mastekatu ondoren.",
+ "item.gum.here": "Txikle pakete bat dago kutxa erregistratzailearen ondoan.",
+ "item.bone.name": "zopa hezurra",
+ "item.bone.names": [
+  "zopa hezurra",
+  "hezurra",
+  "zopa hezurrari",
+  "hezurrari"
+ ],
+ "item.bone.description": "Sukaldariaren lapikoko zopa hezur handi bat.",
+ "item.bone.here": "Zopa hezur handi bat dago sukaldearen ondoan.",
+ "item.umbrella.name": "aterkia",
+ "item.umbrella.names": [
+  "aterkia",
+  "euritakoa",
+  "aterkiari",
+  "euritakoari"
+ ],
+ "item.umbrella.description": "Aterki beltz handi bat. Fuuus batekin irekitzen da.",
+ "item.umbrella.here": "Aterki bat dago txokoan bermatuta.",
+ "item.scarf.name": "bufanda",
+ "item.scarf.names": [
+  "bufanda",
+  "lepoko zapia",
+  "bufanda luzea",
+  "bufandari",
+  "lepoko zapiari",
+  "bufanda luzeari"
+ ],
+ "item.scarf.description": "Bufanda luze, leun eta marraduna.",
+ "item.scarf.here": "Bufanda luze bat dago esekigailu batean.",
+ "item.yarn.name": "artile mataza",
+ "item.yarn.names": [
+  "artile mataza",
+  "mataza",
+  "artilea",
+  "artile bola",
+  "artile matazari",
+  "matazari",
+  "artileari",
+  "artile bolari"
+ ],
+ "item.yarn.description": "Artile zuri mataza handi bat. Norbait puntua egiten ari zen.",
+ "item.yarn.here": "Artile mataza bat dago mostradorean.",
+ "item.rope.name": "soka",
+ "item.rope.names": [
+  "soka",
+  "soka luzea",
+  "sokari",
+  "soka luzeari"
+ ],
+ "item.rope.description": "Soka luze eta sendo bat.",
+ "item.rope.here": "Soka kiribil bat dago kako batean zintzilik.",
+ "item.map.name": "mapa",
+ "item.map.names": [
+  "mapa",
+  "museoaren mapa",
+  "planoa",
+  "mapari",
+  "museoaren mapari",
+  "planoari"
+ ],
+ "item.map.description": "Museo osoaren mapa, x txiki batekin: «Hemen zaude.»",
+ "item.map.here": "Museoaren mapa bat dago txarteldegian.",
+ "item.guidebook.name": "gida",
+ "item.guidebook.names": [
+  "gida",
+  "museoaren gida",
+  "gida liburua",
+  "gidari",
+  "museoaren gidari",
+  "gida liburuari"
+ ],
+ "item.guidebook.description": "Museoaren gida. Zaldunen orrian, norbaitek hitz bat azpimarratu du: «Excalibur».",
+ "item.guidebook.here": "Museoaren gida bat dago txarteldegian.",
+ "item.ball.name": "pilota",
+ "item.ball.names": [
+  "pilota",
+  "gomazko pilota",
+  "pilota gorria",
+  "pilotari",
+  "gomazko pilotari",
+  "pilota gorriari"
+ ],
+ "item.ball.description": "Salto egiten duen pilota gorri txiki bat.",
+ "item.ball.here": "Gomazko pilota bat dago saski batean.",
+ "item.duck.name": "gomazko ahatea",
+ "item.duck.names": [
+  "gomazko ahatea",
+  "ahatea",
+  "ahatetxoa",
+  "gomazko ahateari",
+  "ahateari",
+  "ahatetxoari"
+ ],
+ "item.duck.description": "Gomazko ahate hori bat. Txistu egiten du.",
+ "item.duck.here": "Gomazko ahate bat dago apal batean.",
+ "item.snowglobe.name": "elur bola",
+ "item.snowglobe.names": [
+  "elur bola",
+  "elur globoa",
+  "kristalezko bola",
+  "elur bolari",
+  "elur globoari",
+  "kristalezko bolari"
+ ],
+ "item.snowglobe.description": "Barruan hartz zuri txiki bat duen elur bola. Astindu, eta elurra egiten du.",
+ "item.snowglobe.here": "Elur bola bat dago apal batean.",
+ "item.trumpet.name": "tronpeta",
+ "item.trumpet.names": [
+  "tronpeta",
+  "turuta",
+  "jostailuzko tronpeta",
+  "tronpetari",
+  "turutari",
+  "jostailuzko tronpetari"
+ ],
+ "item.trumpet.description": "Jostailuzko tronpeta distiratsu bat. Fanfarria bat jotzen du: ta-ta-taaa!",
+ "item.trumpet.here": "Jostailuzko tronpeta bat dago horman zintzilik.",
+ "item.flag.name": "bandera zuria",
+ "item.flag.names": [
+  "bandera zuria",
+  "bandera",
+  "bandera txikia",
+  "bandera zuriari",
+  "banderari",
+  "bandera txikiari"
+ ],
+ "item.flag.description": "Makila bateko bandera zuri txiki bat, errenditzean astintzen den horietakoa.",
+ "item.flag.here": "Bandera zuri txiki bat dago ontzi batean.",
+ "item.glowstick.name": "argi makila",
+ "item.glowstick.names": [
+  "argi makila",
+  "makila distiratsua",
+  "neon makila",
+  "argi makilari",
+  "makila distiratsuari",
+  "neon makilari"
+ ],
+ "item.glowstick.description": "Argi makila berde bat. Tolestu, eta orduz distiratzen du.",
+ "item.glowstick.here": "Argi makila bat dago ontzi batean.",
+ "item.magnet.name": "imana",
+ "item.magnet.names": [
+  "imana",
+  "iman handia",
+  "imana handia",
+  "imanari",
+  "iman handiari",
+  "imana handiari"
+ ],
+ "item.magnet.description": "Ferra itxurako iman handi bat. Burdinazko guztia erakartzen du.",
+ "item.magnet.here": "Iman handi bat dago kutxa erregistratzaileari itsatsita.",
+ "item.trex.name": "T. rexa",
+ "item.trex.names": [
+  "t rexa",
+  "t rex",
+  "tiranosauroa",
+  "dinosauroa",
+  "eskeletoa",
+  "t rexari",
+  "t rexi",
+  "tiranosauroari",
+  "dinosauroari",
+  "eskeletoari"
+ ],
+ "item.trex.description": "T. rexa esna dago! Hanka batetik bestera saltoka dabil, hezurrezko buztana astintzen du eta usaina hartzen dizu. Jolastu nahi duen txakurkume erraldoi baten itxura du.",
+ "item.trex.here": "T. rex baten eskeletoa altxatzen da sarrera aretoaren gainean.",
+ "item.mummy.name": "momia",
+ "item.mummy.names": [
+  "momia",
+  "faraoia",
+  "momiari",
+  "faraoiari"
+ ],
+ "item.mummy.description": "Momia benda bat bestearen atzetik askatzen ari da, eta marmarka dabil. «Hiru mila urte kutxa batean,» kexatzen da. «Zer aspergarria. Eta orain desegiten ari naiz!»",
+ "item.mummy.here": "Momia bat dago sarkofagoaren ondoan.",
+ "item.vikings.name": "bikingoak",
+ "item.vikings.names": [
+  "bikingoak",
+  "bikingoa",
+  "tripulazioa",
+  "bikingoei",
+  "bikingoari",
+  "tripulazioari"
+ ],
+ "item.vikings.description": "Bikingoak esna daude eta zerbait arpilatzeko bila dabiltza – zu. Baina galduta daudela dirudi. «Zein aldetan dago gure etxea?» marmar egiten du batek. «Hemendik zela uste nuen.»",
+ "item.vikings.here": "Bikingoak itsasontzian daude.",
+ "item.waxworks.name": "argizarizko irudiak",
+ "item.waxworks.names": [
+  "argizarizko irudiak",
+  "argizarizko irudia",
+  "irudiak",
+  "argizarizko irudiei",
+  "argizarizko irudiari",
+  "irudiei"
+ ],
+ "item.waxworks.description": "Argizarizko irudiak esna daude – eta foku beroen azpian urtzen ari dira! Errege baten sudurra erortzen ari da. «Lagundu!» oihu egiten dute. «Geldiarazi hau!»",
+ "item.waxworks.here": "Argizarizko irudiak ilaran daude.",
+ "item.caveman.name": "kobazuloko gizona",
+ "item.caveman.names": [
+  "kobazuloko gizona",
+  "haitzuloko gizona",
+  "gizon primitiboa",
+  "kobazuloko gizonari",
+  "haitzuloko gizonari",
+  "gizon primitiboari"
+ ],
+ "item.caveman.description": "Makila handi bat duen kobazuloko gizon bat, txoko batean dardarka. Ez dago haserre – iluntasunari beldur dio, eta mugitzen den guztiari makila astintzen dio.",
+ "item.caveman.here": "Kobazuloko gizon bat dago su-leku hotzaren ondoan makurtuta.",
+ "item.knights.name": "zaldunak",
+ "item.knights.names": [
+  "zaldunak",
+  "zalduna",
+  "armadurak",
+  "zaldunei",
+  "zaldunari",
+  "armadurei"
+ ],
+ "item.knights.description": "Zaldunek ezpatak gurutzatu dituzte atearen aurrean. «Gelditu!» dio lehenengoak. «Inor ez da pasatzen pasahitzik gabe – edo erregearen fanfarriarik gabe!»",
+ "item.knights.here": "Zaldunak ilaran daude atearen aurrean.",
+ "item.napoleon.name": "enperadorea",
+ "item.napoleon.names": [
+  "enperadorea",
+  "napoleon",
+  "gizontxoa",
+  "jenerala",
+  "enperadoreari",
+  "napoleoni",
+  "gizontxoari",
+  "jeneralari"
+ ],
+ "item.napoleon.description": "Txapel handiko enperadore txikiak museoa konkistatzeko asmoa du. «Lehenik jangela,» dio, «gero denda. Gero mundua!» Ez dizu bere lerroak zeharkatzen uzten.",
+ "item.napoleon.here": "Enperadore txikia bere kaxaren gainean dago.",
+ "item.astronaut.name": "astronauta",
+ "item.astronaut.names": [
+  "astronauta",
+  "astronautari"
+ ],
+ "item.astronaut.description": "Astronauta askatu egin da eta urruntzen ari da flotatzen, poliki-poliki biraka. «Houston, arazo bat dugu!» Bere burdinazko botak zure eskuetatik kanpo daude – eta atearen etengailua ere bai.",
+ "item.astronaut.here": "Astronauta bat flotatzen ari da sabaiaren azpian.",
+ "item.tiger.name": "sable hortzeko tigrea",
+ "item.tiger.names": [
+  "sable hortzeko tigrea",
+  "tigrea",
+  "smilodona",
+  "sable hortzeko tigreari",
+  "tigreari",
+  "smilodonari"
+ ],
+ "item.tiger.description": "Sable hortzeko tigrea goseak dago. Oso goseak. Hamar mila urte daramatza goseak, eta mokadutxo bat bazina bezala begiratzen dizu.",
+ "item.tiger.here": "Sable hortzeko tigre bat atzera eta aurrera dabil atearen aurrean.",
+ "item.bees.name": "erleak",
+ "item.bees.names": [
+  "erleak",
+  "erlea",
+  "erlauntza",
+  "erle taldea",
+  "erleei",
+  "erleari",
+  "erlauntzari",
+  "erle taldeari"
+ ],
+ "item.bees.description": "Erlauntzaren eredutik ateratako erleak esna daude eta hodei handi eta haserre batean burrunbaka dabiltza atearen aurrean. Norbaitek etxerako bidea erakustea nahi dute.",
+ "item.bees.here": "Erle talde bat burrunbaka dabil erlauntzaren inguruan.",
+ "item.octopus.name": "olagarroa",
+ "item.octopus.names": [
+  "olagarroa",
+  "pulpoa",
+  "olagarroari",
+  "pulpoari"
+ ],
+ "item.octopus.description": "Olagarroak beso bat atera du ontzitik eta atearen heldulekuan kiribildu du. Beste zazpiekin jolasten ari da – aspertuta dago, eta zerbait eskuan izan nahi du.",
+ "item.octopus.here": "Olagarroa bere ontzian flotatzen ari da.",
+ "item.painting.name": "koadroko dama",
+ "item.painting.names": [
+  "koadroko dama",
+  "koadroa",
+  "dama",
+  "margolana",
+  "mona",
+  "koadroko damari",
+  "koadroari",
+  "damari",
+  "margolanari",
+  "monari"
+ ],
+ "item.painting.description": "Koadroko damak bostehun urte daramatza irribarre txiki bera egiten. «Ez dut atea irekiko,» dio, «barre eragiten ez badidazu. Edo zerbait abesten ez badidazu.»",
+ "item.painting.here": "Koadroko damak begiratzen zaitu.",
+ "item.engine.name": "lurrun makina",
+ "item.engine.names": [
+  "lurrun makina",
+  "makina",
+  "lurrun makinari",
+  "makinari"
+ ],
+ "item.engine.description": "Lurrun makina bere kabuz piztu da eta gero eta beroago dago. Lurruna txistuka ateratzen da hodi bateko arrakala batetik, atearen aurrean bertan. Lehertu egin daiteke!",
+ "item.engine.here": "Lurrun makinak putz eta zarata egiten du.",
+ "item.polarbear.name": "hartz zuria",
+ "item.polarbear.names": [
+  "hartz zuria",
+  "hartza",
+  "hartz polarra",
+  "hartz zuriari",
+  "hartzari",
+  "hartz polarrari"
+ ],
+ "item.polarbear.description": "Hartz zuria esna dago, beroegi eta oso haserre. Azken atea blokeatzen du. «Museo honetan ez du inoiz hotzik egiten,» marmar egiten du. «Elurra faltan botatzen dut.»",
+ "item.polarbear.here": "Hartz zuria izozmendiaren goialdean eserita dago.",
+ "exit.guardroom.entrance.names": [
+  "kanpora",
+  "sarrerako atea"
+ ],
+ "exit.guardroom.entrance.here": "Ate batek sarrera aretora ematen du.",
+ "exit.guardroom.canteen.names": [
+  "jangelako atea"
+ ],
+ "exit.guardroom.canteen.here": "Ate batek jangelara eramaten du.",
+ "exit.guardroom.cloakroom.names": [
+  "arropategiko atea"
+ ],
+ "exit.guardroom.cloakroom.here": "Ate batek arropategira eramaten du.",
+ "exit.canteen.guardroom.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.canteen.guardroom.here": "Ateak zaindarien gelara itzultzen du.",
+ "exit.cloakroom.guardroom.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.cloakroom.guardroom.here": "Ateak zaindarien gelara itzultzen du.",
+ "exit.giftshop.entrance.names": [
+  "atzera",
+  "kanpora"
+ ],
+ "exit.giftshop.entrance.here": "Ateak sarrera aretora itzultzen du.",
+ "exit.entrance.guardroom.names": [
+  "atzera"
+ ],
+ "exit.entrance.guardroom.here": "Ate txiki batek zaindarien gelara itzultzen du.",
+ "exit.entrance.egypt.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.entrance.egypt.here": "Piramide bat duen arku batek Egiptoko aretora eramaten du.",
+ "exit.entrance.giftshop.names": [
+  "dendako atea"
+ ],
+ "exit.entrance.giftshop.here": "Beirazko ate batek dendara eramaten du.",
+ "exit.egypt.entrance.names": [
+  "atzera"
+ ],
+ "exit.egypt.entrance.here": "Itzulerako bideak sarrera aretora eramaten du.",
+ "exit.egypt.vikinghall.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.egypt.vikinghall.here": "Herensugez zizelkatutako ate batek bikingoen aretora eramaten du.",
+ "exit.vikinghall.egypt.names": [
+  "atzera"
+ ],
+ "exit.vikinghall.egypt.here": "Itzulerako bideak Egiptoko aretora eramaten du.",
+ "exit.vikinghall.wax.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.vikinghall.wax.here": "Errezel gorri batek argizari museora eramaten du.",
+ "exit.wax.vikinghall.names": [
+  "atzera"
+ ],
+ "exit.wax.vikinghall.here": "Itzulerako bideak bikingoen aretora eramaten du.",
+ "exit.wax.stoneage.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.wax.stoneage.here": "Harkaitzeko irekidura batek kobazulo ilun batera eramaten du.",
+ "exit.stoneage.wax.names": [
+  "atzera"
+ ],
+ "exit.stoneage.wax.here": "Itzulerako bideak argizari museora eramaten du.",
+ "exit.stoneage.knighthall.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.stoneage.knighthall.here": "Gaztelu-ate batek zaldunen aretora eramaten du.",
+ "exit.knighthall.stoneage.names": [
+  "atzera"
+ ],
+ "exit.knighthall.stoneage.here": "Itzulerako bideak kobazulora eramaten du.",
+ "exit.knighthall.napoleonhall.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.knighthall.napoleonhall.here": "Urrezko arranoak dituen ate batek enperadorearen aretora eramaten du.",
+ "exit.napoleonhall.knighthall.names": [
+  "atzera"
+ ],
+ "exit.napoleonhall.knighthall.here": "Itzulerako bideak zaldunen aretora eramaten du.",
+ "exit.napoleonhall.space.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.napoleonhall.space.here": "Eskotila biribil batek espazio aretora eramaten du.",
+ "exit.space.napoleonhall.names": [
+  "atzera"
+ ],
+ "exit.space.napoleonhall.here": "Itzulerako bideak enperadorearen aretora eramaten du.",
+ "exit.space.tigerhall.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.space.tigerhall.here": "Izotzez estalitako ate batek izotz aroko aretora eramaten du.",
+ "exit.tigerhall.space.names": [
+  "atzera"
+ ],
+ "exit.tigerhall.space.here": "Itzulerako bideak espazio aretora eramaten du.",
+ "exit.tigerhall.insects.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.tigerhall.insects.here": "Marigorringo bat duen ate batek intsektuen aretora eramaten du.",
+ "exit.insects.tigerhall.names": [
+  "atzera"
+ ],
+ "exit.insects.tigerhall.here": "Itzulerako bideak izotz aroko aretora eramaten du.",
+ "exit.insects.aquarium.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.insects.aquarium.here": "Ate urdin batek akuariora eramaten du.",
+ "exit.aquarium.insects.names": [
+  "atzera"
+ ],
+ "exit.aquarium.insects.here": "Itzulerako bideak intsektuen aretora eramaten du.",
+ "exit.aquarium.gallery.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.aquarium.gallery.here": "Urrezko ate batek pinakotekara eramaten du.",
+ "exit.gallery.aquarium.names": [
+  "atzera"
+ ],
+ "exit.gallery.aquarium.here": "Itzulerako bideak akuariora eramaten du.",
+ "exit.gallery.machines.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.gallery.machines.here": "Burdinazko ate batek makinen aretora eramaten du.",
+ "exit.machines.gallery.names": [
+  "atzera"
+ ],
+ "exit.machines.gallery.here": "Itzulerako bideak pinakotekara eramaten du.",
+ "exit.machines.polar.names": [
+  "aurrera",
+  "hurrengo aretora",
+  "hurrengo gelara"
+ ],
+ "exit.machines.polar.here": "Ate zuri batek polo aretora eramaten du.",
+ "exit.polar.machines.names": [
+  "atzera"
+ ],
+ "exit.polar.machines.here": "Itzulerako bideak makinen aretora eramaten du.",
+ "exit.polar.office.names": [
+  "aurrera",
+  "azken atea",
+  "azken atera",
+  "zuzendariaren atea"
+ ],
+ "exit.polar.office.here": "Azken ateak, letoizko plaka batekin, zuzendariaren bulegora eramaten du.",
+ "flag.entrance:trex_calm": "T. rexa txakur bat bezala kiribilduta dago, pozik eta nekatuta.",
+ "flag.egypt:mummy_calm": "Momia lasai atseden hartzen ari da sarkofagoan.",
+ "flag.vikinghall:vikings_calm": "Bikingoak lanpetuta eta pozik daude itsasontzian.",
+ "flag.wax:waxworks_calm": "Argizarizko irudiak fresko eta geldi daude ilaran.",
+ "flag.stoneage:caveman_calm": "Kobazuloko gizona lasai dago orain.",
+ "flag.knighthall:knights_calm": "Zaldunen ezpatak jaitsita daude.",
+ "flag.napoleonhall:napoleon_calm": "Enperadorea bere planekin lanpetuta dago.",
+ "flag.space:astronaut_calm": "Astronauta salbu dago zoruan.",
+ "flag.tigerhall:tiger_calm": "Tigrea zurrunga goxoka dago zoruan.",
+ "flag.insects:bees_calm": "Erleak isil-isilik burrunbaka daude erlauntzan.",
+ "flag.aquarium:octopus_calm": "Olagarroa pozik jolasten ari da ontzian.",
+ "flag.gallery:painting_calm": "Koadroko damak belarritik belarrira irribarre egiten du.",
+ "flag.machines:engine_calm": "Lurrun makina isilik eta hotz dago.",
+ "flag.polar:polarbear_calm": "Hartz zuria lo dago bere izozmendian.",
+ "say.astronaut_blocks": "Astronauta atearen etengailuaren gainean flotatzen ari da. Ez zara iristen, eta bera ezin da jaitsi.",
+ "say.astronaut_fail": "Flotatzen urruntzen da, eskuetatik kanpo – eta baita astronauta ere, bidean buruan jotzen zaituela. Zorabiatuta, kolokan itzultzen zara.",
+ "say.astronaut_magnet": "Iman handia altxatzen duzu. Klink! Astronautaren burdinazko botak beherantz erakartzen dira, eta zoruan lurreratzen da danbateko batekin. «Pauso txiki bat,» dio, eta atea irekitzen dizu.",
+ "say.astronaut_rope": "Soka botatzen diozu astronautari. Harrapatzen du, eta kontu handiz beherantz tiratzen duzu. «Eskerrik asko, lurreko kontrola!» Botak zoruan lotzen ditu klik batekin eta atea irekitzen dizu.",
+ "say.bees_blocks": "Erle haserreak hodei trinko batean burrunbaka dabiltza atearen aurrean. Ezin zara pasatu.",
+ "say.bees_fail": "Erleei ez zaie batere gustatzen hori. Bzzzz! Hodei osoa datorkizu atzetik, eta besoak astinduz itzultzen zara korrika.",
+ "say.bees_scarf": "Bufanda luzea poliki astintzen duzu, alde batetik bestera bandera bat bezala. Erleek bufandari jarraitzen diote – erlauntzaren barrura itzuli arte. Bzz... bzz... isiltasuna.",
+ "say.bees_whistle": "Txistua jotzen duzu – nota luze bat. Erleak airean gelditzen dira, buelta ematen dute eta ilaran itzultzen dira erlauntzara, txirrinaren ondorengo ikasgela bat bezala.",
+ "say.cave_dark": "Kobazuloa ilun-ilun dago. Argirik gabe ezin zara sartu.",
+ "say.caveman_blocks": "Kobazuloko gizonak itzal bakoitzari makila astintzen dio. Ezin zara pasatu.",
+ "say.caveman_fail": "Kobazuloko gizonak ez daki zer den hori – eta ezagutzen ez duena, jo egiten du. Bonk! Kobazulotik korrika ateratzen zara.",
+ "say.caveman_glowstick": "Argi makila tolesten duzu, eta berde distiratzen du. Kobazuloko gizonaren begiak zabaltzen dira. «Oooh!» Hartu, besarkatu eta irribarre egiten du. Bere argi propioarekin, ez du beldurrik gehiago.",
+ "say.caveman_harmonica": "Doinu leun bat jotzen duzu ahoko soinuarekin. Kobazuloko gizonak makila astintzeari uzten dio, entzuten du eta poliki esertzen da. Doinuaren amaieran, zurrungaka dago su-leku hotzaren ondoan.",
+ "say.engine_blocks": "Lurrun erretzailea txistuka ateratzen da hodi pitzatutik, atearen aurrean bertan. Ezin zara pasatu.",
+ "say.engine_fail": "Makinak txistu egiten du, zarata egiten du eta kedarrezko hodei bat botatzen dizu aurpegira. Eztulka, korrika itzultzen zara.",
+ "say.engine_gum": "Txiklea mastekatu eta hodiaren arrakalaren gainean itsasten duzu. Txistua gelditzen da. Makinak putz egiten du, moteltzen da eta hasperen pozik batekin gelditzen da.",
+ "say.engine_ice": "Izotz kuboak makinara botatzen dituzu. Tsssss! Lurrun hodei handi bat, eta makina hozten, moteltzen eta gelditzen da.",
+ "say.flashlight_no": "Linternarekin argitzen duzu. Kliskatzen du, baina ez da ezer gehiago gertatzen. Hobe linterna gordetzea – beharko duzu.",
+ "say.hint_astronaut": "Astronauta urruntzen ari da flotatzen. Ekarri behera.",
+ "say.hint_astronaut_2": "Erabili soka edo imana astronautari.",
+ "say.hint_bees": "Erleek norbaitek etxerako bidea erakustea nahi dute.",
+ "say.hint_bees_2": "Erabili bufanda edo txistua erleei.",
+ "say.hint_caveman": "Kobazuloko gizonak iluntasunari beldur dio – edo lasaitu behar du.",
+ "say.hint_caveman_2": "Erabili argi makila edo ahoko soinua kobazuloko gizonari.",
+ "say.hint_engine": "Makina beroegi dago, eta lurruna ateratzen da arrakala batetik.",
+ "say.hint_engine_2": "Erabili txiklea edo izotz kuboak lurrun makinari.",
+ "say.hint_flashlight": "Hartu linterna – eta begiratu galdutako gauzen kutxan, jangelan, arropategian eta dendan. Gauza asko beharko dituzu.",
+ "say.hint_knights": "Zaldunek pasahitz bat nahi dute – edo erregearen fanfarria.",
+ "say.hint_knights_2": "Erabili gida edo tronpeta zaldunei.",
+ "say.hint_mummy": "Momia aspertuta dago, eta desegiten ari da.",
+ "say.hint_mummy_2": "Erabili mataza edo komikia momiari.",
+ "say.hint_napoleon": "Enperadoreak konkista planifikatu nahi du – edo irabazi.",
+ "say.hint_napoleon_2": "Erabili mapa edo bandera zuria enperadoreari.",
+ "say.hint_octopus": "Olagarroa aspertuta dago eta zerbait eskuan izan nahi du.",
+ "say.hint_octopus_2": "Erabili gomazko ahatea edo elur bola olagarroari.",
+ "say.hint_onward": "Joan aurrera, hurrengo aretora.",
+ "say.hint_painting": "Koadroko damak barre egin nahi du – edo abesti bat entzun.",
+ "say.hint_painting_2": "Erabili komikia edo ahoko soinua koadroari.",
+ "say.hint_polarbear": "Hartz zuriak elurra faltan botatzen du.",
+ "say.hint_polarbear_2": "Erabili elur bola edo izotz kuboak hartz zuriari.",
+ "say.hint_start": "Irakurri mahaiko zuzendariaren oharra.",
+ "say.hint_tiger": "Tigrea goseak dago.",
+ "say.hint_tiger_2": "Erabili ogitartekoa edo txakur gaileta tigreari.",
+ "say.hint_trex": "T. rexak jolastu besterik ez du nahi. Zeren atzetik egiten du korrika txakurkume batek?",
+ "say.hint_trex_2": "Erabili hezurra edo pilota t rexari.",
+ "say.hint_vikings": "Bikingoak galduta daude. Bidea aurkitu behar dute.",
+ "say.hint_vikings_2": "Erabili iparrorratza edo mapa bikingoei.",
+ "say.hint_waxworks": "Argizarizko irudiak foku beroen azpian urtzen ari dira.",
+ "say.hint_waxworks_2": "Erabili izotz kuboak edo aterkia irudiei.",
+ "say.knights_blocks": "«Gelditu!» diote zaldunek, ezpatak gurutzatuz. «Inor ez da pasatzen!»",
+ "say.knights_fail": "«Hori ez da pasahitza!» oihu egiten dute zaldunek, eta lata hotsez datozkizu atzetik. Ahalik eta azkarren itzultzen zara korrika.",
+ "say.knights_guidebook": "Gidan irakurtzen duzu: «Excalibur!» Zaldunek berehala jaisten dituzte ezpatak. «Pasa zaitez, laguna,» dio lehenengoak, eta hormara aldentzen dira.",
+ "say.knights_trumpet": "Tronpeta jotzen duzu: ta-ta-taaa! Zaldunak tente jartzen dira. «Erregearen fanfarria!» Ilaran ateratzen dira martxan erregearen bila.",
+ "say.lostbox_look": "Galdutako gauzen kutxan: komiki bat, iparrorratz bat eta ahoko soinu bat. Hartu nahi duzuna – inor ez da haien bila itzuli.",
+ "say.mummy_blocks": "Momiak bidea blokeatzen du, marmarka eta bendak arrastaka. Ez dizu pasatzen uzten.",
+ "say.mummy_comic": "Komikia ematen diozu momiari. Irakurtzen hasten da – eta barre egiten du, barre lehor eta hautsez betea. «Pirata izan nahi duen katu bat!» Sarkofagoan esertzen da irakurtzeko eta zutaz guztiz ahazten da.",
+ "say.mummy_fail": "Momiak begiratu, usaindu eta sorbaldaren gainetik botatzen du. «Aspergarria!» Besoak luzatuta datorkizu atzetik, eta korrika itzultzen zara etorritako bidetik.",
+ "say.mummy_yarn": "Artile mataza ematen diozu momiari. «Ai! Hori behar nuen hain zuzen!» Berriro biltzen da, estu-estu, eta sarkofagoan etzaten da beste mila urterako.",
+ "say.napoleon_blocks": "«Inork ez ditu nire lerroak zeharkatzen!» dio enperadore txikiak. Bere berunezko soldaduek atea blokeatzen dute.",
+ "say.napoleon_fail": "«Eraso bat!» oihu egiten du enperadoreak. «Aurrera!» Bere soldaduek etorritako bidetik atzera bultzatzen zaituzte.",
+ "say.napoleon_flag": "Bandera zuria astintzen duzu. «Errenditzen zara? Bikain!» Enperadorea hain dago pozik bere garaipenarekin, ezen ohorezko gonbidatu gisa pasatzen uzten dizun.",
+ "say.napoleon_map": "Mapa ematen diozu enperadoreari. Begiak distiratzen zaizkio. «Museo osoaren mapa bat!» Bere kaxan esertzen da kanpaina planifikatzeko – eta egunsentira arte planifikatuko du.",
+ "say.note_read": "«Gaueko zaindari berri maitea. Gauez, museo honetako gauzak pixka bat... biziak bihurtzen dira. Iritsi nire bulegora egunsentia baino lehen, eta lana zurea da. Erakusketako pieza bakoitzak zerbait nahi du – aurkitu zerk lasaitzen duen. Eta gogoratu: ematen duzuna ez da itzultzen. Zorte on! Zuzendaria.»",
+ "say.octopus_blocks": "Olagarroak sendo heltzen dio atearen heldulekuari. Ez du askatu nahi.",
+ "say.octopus_duck": "Gomazko ahatea ematen diozu olagarroari. Estutu egiten du – piii! – eta berriro estutu, liluratuta. Heldulekua askatzen du jostailu berriarekin jolasteko.",
+ "say.octopus_fail": "Olagarroak heldu, erori eta tinta botatzen dizu. Plast! Ezer ikusi gabe, haztaka itzultzen zara.",
+ "say.octopus_snowglobe": "Elur bola ematen diozu olagarroari. Hiru besorekin astintzen du eta elurra erortzen begira geratzen da, hipnotizatuta. Heldulekua askatzen du konturatu ere egin gabe.",
+ "say.painting_blocks": "«Ez barre eragin arte,» dio koadroko damak. «Edo abestu arte.» Ateak itxita jarraitzen du.",
+ "say.painting_comic": "Komikia eusten diozu damari irakur dezan. Orriz orri, bere irribarre txikia handitzen da – barre algaraka lehertu arte. «Katu pirata bat! Ai, bostehun urte eta azkenik txiste bat!» Atea irekitzen da klik batekin.",
+ "say.painting_fail": "Koadroko damak irribarre egiteari uzten dio. «Zer aspergarria,» dio, eta aretoko koadro guztiak oihuka hasten zaizkizu. Belarriak eskuekin estalita itzultzen zara korrika.",
+ "say.painting_harmonica": "Doinu bat jotzen diozu damari ahoko soinuarekin. Begiak ixten ditu eta doinuarekin batera kantatzen du. «Zein ederra. Bostehun urte dira inork niri abestu ez didala.» Atea irekitzen da klik batekin.",
+ "say.polarbear_blocks": "Hartz zuri haserrea azken atearen aurrean dago eserita. Marmar egiten du hurbiltzen zarenean.",
+ "say.polarbear_fail": "Hartz zuriak orro egiten du – hori ez da batere hotza! Bide osoan jazartzen zaizu atzera.",
+ "say.polarbear_ice": "Izotz kuboak hartz zuriaren buruaren gainera isurtzen dituzu. «Aaah! Hotza! Zer gozoa!» Igeltsuzko izozmendian zehar biraka dabil, azkenik pozik, eta pasatzen uzten dizu.",
+ "say.polarbear_snowglobe": "Elur bola ematen diozu hartz zuriari. Astindu eta elurretako hartz txikiari begiratzen dio. «Etxea,» xuxurlatzen du, bola besarkatzen du eta irribarrez lo geratzen da.",
+ "say.radio_1": "Irratiak karraska egiten du. «Hemen Bertha zaharra, eguneko zaindaria. Izan linterna eskura, berria.»",
+ "say.radio_2": "«Gogoratu,» dio irratiak karraskaka, «pieza bakoitzak zerbait nahi du. Eta inoiz ez dago guztientzako nahikoa.»",
+ "say.radio_3": "«Kontuz T. rexarekin,» dio irratiak. «Funtsean, txakurkume handi bat besterik ez da.»",
+ "say.radio_4": "«Dendak era guztietako tramankulu erabilgarriak ditu,» dio irratiak karraskaka. «Ez esan zuzendariari nik esan dizudanik.»",
+ "say.radio_5": "«Gaizki ateratzen bada, egin korrika,» dio irratiak. «Baina hiru aukera besterik ez dituzu. Gero kanpora botatzen zaituzte.»",
+ "say.tiger_biscuit": "Txakur gaileta ematen diozu tigreari. Mastekatzen du, zurrunga goxoa egiten du eta sabelez gora itzultzen da. Nork esango zuen sable hortzeko tigreei txakur gailetak gustatzen zaizkiela?",
+ "say.tiger_blocks": "Sable hortzeko tigrea atzera eta aurrera dabil atearen aurrean, ezpainak miazkatuz. Hobe ez saiatzea.",
+ "say.tiger_fail": "Tigreak usaindu eta marruma egiten du – hori ez da janaria! Jauzi egiten du, eta inoiz baino azkarrago itzultzen zara korrika.",
+ "say.tiger_sandwich": "Ogitartekoa botatzen duzu. Tigreak ahokada bakarrean irensten du, biboteak miazkatzen ditu eta katu erraldoi bat bezala etzaten da, zurrunga goxoka.",
+ "say.trex_ball": "Pilota botatzen duzu. Boing, boing! T. rexa pilotaren atzetik doa areto osoan zehar, harrapatzen du eta etzaten da, nekatuta eta pozik, pilota hortzen artean duela. Bidea libre dago.",
+ "say.trex_blocks": "T. rexa arkuaren aurrera jauzi egiten du buztana astinduz. Ez dizu pasatzen uzten – lehenik jolastu nahi du!",
+ "say.trex_bone": "Zopa hezurra botatzen duzu. T. rexa haren atzetik doa sarrera areto osoan zehar orro alai batekin, itzultzen du – eta gero txakur bat bezala etzaten da marraskatzeko. Bidea libre dago.",
+ "say.trex_fail": "T. rexak usaina hartzen du, kosk egiten du – eta gehiago nahi du! Orro alai batekin jazartzen zaitu, eta bidearen hasieraraino korrika itzultzen zara.",
+ "say.vikings_blocks": "Bikingoek ezkutuak altxatzen dituzte eta oihu egiten dute. Ezin zara itsasontziaren ondotik pasatu.",
+ "say.vikings_compass": "Iparrorratza ematen diozu bikingoen buruzagiari. Orratzari begira geratzen da. «Iparraldea! Gure etxea iparraldean dago!» Bikingoek txalo egiten dute, itsasontzira jauzi egiten dute eta arraunean hasten dira – tokitik mugitu gabe, pozik, gau osoan.",
+ "say.vikings_fail": "Bikingoek harrapatzen dute. «Arpilatzea!» oihu egiten dute – eta gehiago nahi dute. Atzera bultzatzen zaituzte ezkutuak joz.",
+ "say.vikings_map": "Mapa erakusten diezu bikingoei. «Begira – itsasoa hor dago,» diozu, akuariora seinalatuz. Bikingoek txalo egiten dute eta bidaia luze bat planifikatzeko esertzen dira. Gau osoa emango dute planifikatzen.",
+ "say.waxworks_blocks": "Argizarizko irudiek tantaka zikintzen dute errezelaren aurreko zoru osoa. Labainegia dago pasatzeko.",
+ "say.waxworks_fail": "Ez du batere laguntzen – eta orain argizarizko irudi bero eta itsaskorrak haserre daude zurekin. Tantaka datozkizu atzetik, eta irristaka eta labainka itzultzen zara bide osoan.",
+ "say.waxworks_ice": "Izotz kuboak banatzen dituzu. Argizarizko irudiek aurpegira eramaten dituzte eta lasaituta hasperen egiten dute. Sudurrak sendo geratzen dira, kokotsak ez dira gehiago irristatzen. Ilarara itzultzen dira, fresko eta eskertuta.",
+ "say.waxworks_umbrella": "Aterkia irekitzen duzu fokuen eta argizarizko irudien artean. Itzalean, berehala hozten dira. «Ai, hobeto orain,» dio erregeak, sudurra zuzenduz."
+}
