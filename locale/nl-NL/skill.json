@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "De Nachtwacht",
+  "description": "Je eerste nacht als nachtwaker in het museum – en om middernacht worden de tentoonstellingen wakker. Kom door alle veertien zalen naar het kantoor van de directeur voor het ochtend wordt, met het juiste ding voor elk van hen.",
+  "examples": [
+    "speel De Nachtwacht",
+    "pak de zaklamp",
+    "bekijk het briefje",
+    "bekijk de doos",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "avontuur",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

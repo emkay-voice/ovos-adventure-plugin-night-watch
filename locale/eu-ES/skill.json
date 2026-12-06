@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Gaueko Zaindaria",
+  "description": "Museoko gaueko zaindari gisa zure lehen gaua – eta gauerdian erakusketako piezak esnatzen dira. Zeharkatu hamalau aretoak zuzendariaren bulegoraino egunsentia baino lehen, bakoitzarentzat gauza egokiarekin.",
+  "examples": [
+    "jolastu Gaueko Zaindaria",
+    "hartu linterna",
+    "irakurri oharra",
+    "begiratu kutxa",
+    "laguntza"
+  ],
+  "tags": [
+    "emkay",
+    "abentura",
+    "jokoa"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

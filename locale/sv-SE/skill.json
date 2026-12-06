@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Nattvakten",
+  "description": "Din första natt som nattvakt på museet – och vid midnatt vaknar utställningarna. Ta dig genom alla fjorton salar till direktörens kontor före morgonen, med rätt sak till var och en av dem.",
+  "examples": [
+    "spela Nattvakten",
+    "ta ficklampan",
+    "titta på lappen",
+    "titta på lådan",
+    "hjälp"
+  ],
+  "tags": [
+    "emkay",
+    "äventyr",
+    "spel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Garde de Nuit",
+  "description": "Ta première nuit comme gardienne de nuit au musée – et à minuit, les objets exposés se réveillent. Traverse les quatorze salles jusqu'au bureau de la directrice avant le matin, avec la bonne chose pour chacun d'eux.",
+  "examples": [
+    "joue à La Garde de Nuit",
+    "prends la lampe de poche",
+    "lis le mot",
+    "regarde la caisse",
+    "aide"
+  ],
+  "tags": [
+    "emkay",
+    "aventure",
+    "jeu"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Die Nachtwache",
+  "description": "Deine erste Nacht als Nachtwächter im Museum – und um Mitternacht erwachen die Ausstellungsstücke. Schaff es durch alle vierzehn Säle bis ins Büro der Direktorin, bevor es Morgen wird, mit dem richtigen Ding für jeden von ihnen.",
+  "examples": [
+    "spiel Die Nachtwache",
+    "nimm die taschenlampe",
+    "lies den zettel",
+    "untersuche die kiste",
+    "Hilfe"
+  ],
+  "tags": [
+    "emkay",
+    "abenteuer",
+    "spiel"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

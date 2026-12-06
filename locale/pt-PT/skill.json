@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "O Vigilante Nocturno",
+  "description": "A sua primeira noite como vigilante noturna do museu – e à meia-noite as peças em exposição acordam. Atravesse as catorze salas até o escritório da diretora antes do amanhecer, com a coisa certa para cada uma delas.",
+  "examples": [
+    "jogar O Vigilante Nocturno",
+    "apanha a lanterna",
+    "lê o bilhete",
+    "olha a caixa",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "jogo"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

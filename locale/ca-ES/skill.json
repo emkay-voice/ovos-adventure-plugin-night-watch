@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Guàrdia de Nit",
+  "description": "La teva primera nit com a vigilant de nit del museu – i a mitjanit les peces exposades es desperten. Travessa les catorze sales fins al despatx de la directora abans de l'alba, amb la cosa adequada per a cadascuna.",
+  "examples": [
+    "juga a La Guàrdia de Nit",
+    "agafa la llanterna",
+    "mira la nota",
+    "mira la caixa",
+    "ajuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "joc"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

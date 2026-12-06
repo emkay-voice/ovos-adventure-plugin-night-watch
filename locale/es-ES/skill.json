@@ -1,0 +1,26 @@
+{
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pip_spec": "ovos-adventure-plugin-night-watch",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "La Guardia Nocturna",
+  "description": "Tu primera noche como guarda nocturna del museo – y a medianoche las piezas expuestas se despiertan. Cruza las catorce salas hasta el despacho de la directora antes del amanecer, con lo justo para cada una de ellas.",
+  "examples": [
+    "juega a La Guardia Nocturna",
+    "coge la linterna",
+    "lee la nota",
+    "mira la caja",
+    "ayuda"
+  ],
+  "tags": [
+    "emkay",
+    "aventura",
+    "juego"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "requires": [
+    "ovos-skill-adventure"
+  ]
+}

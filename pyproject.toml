@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-adventure-plugin-night-watch"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "The Night Watch: a voice adventure for ovos-skill-adventure - your first night as a museum guard, and at midnight the exhibits wake up. Fourteen halls, two ways to calm each, and things that run out. Made for Emkay."
 readme = "README.md"
 license = {text = "Apache-2.0"}
