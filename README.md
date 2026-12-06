@@ -29,6 +29,8 @@ around the guard room, the canteen, the cloakroom and the gift shop: you'll need
 
 ## Play
 
+Installing this adventure installs [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure) too, which plays it.
+
 Install it next to `ovos-skill-adventure` (0.1.0a6 or newer), and say:
 
 ```
