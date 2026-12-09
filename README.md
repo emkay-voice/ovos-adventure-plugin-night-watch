@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#283A7A' width='50' height='50' style='vertical-align:bottom'/> The Night Watch
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png' card_color='#283A7A' width='50' height='50' style='vertical-align:bottom'/> The Night Watch
 
 **Your first night as the museum's night guard – and at midnight the exhibits wake up.** A voice
 adventure for [ovos-skill-adventure](https://github.com/emkay-voice/ovos-skill-adventure). Made for
